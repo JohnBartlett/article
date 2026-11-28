@@ -2084,6 +2084,6 @@ Note: "Sunday, November 29: a few open items" (`1a21d38745ca8cb7`, Nov 27 8:36 A
 
 | # | Date | From | Item | Status |
 |---|---|---|---|---|
-| 713 | Nov 28 5:54 PM | Judy (`1a2245e1b8195ccc`) | Reply to #704: "Definitely change to Impressive and no hyphen in Karr Schmidt." She will talk to Emma, Ana and Annie about proofing. | ⏳ apply to Susan's column, restage |
-| 714 | Nov 28 5:51 PM | Judy fwd Heritage (`1a2245ba6bda9704`) | "WE SHOULD RUN THIS AD TOMORROW": Heritage Auctions December ad (Heidi Calkins, Nov 17), "Classic Chicago December 2026 (1).png", with Heritage's link. | ⏳ swap homepage ad, restage |
+| 713 | Nov 28 5:54 PM | Judy (`1a2245e1b8195ccc`) | Reply to #704: "Definitely change to Impressive and no hyphen in Karr Schmidt." She will talk to Emma, Ana and Annie about proofing. | ✅ applied (Impressive Textiles, Karr Schmidt in text; Photo 13 printed caption unchanged) |
+| 714 | Nov 28 5:51 PM | Judy fwd Heritage (`1a2245ba6bda9704`) | "WE SHOULD RUN THIS AD TOMORROW": Heritage Auctions December ad (Heidi Calkins, Nov 17), "Classic Chicago December 2026 (1).png", with Heritage's link. | ✅ homepage ad swapped to ads/Classic Chicago December 2026 (1).png with Heritage link |
 | 715 | Nov 28 5:55 PM | Judy (`1a2245f1dcf55d34`) | Reply to the Nutcracker review (#702): "looks very good," photos fine without captions. | Logged; closes #702 |
