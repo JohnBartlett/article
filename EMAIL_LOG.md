@@ -2088,3 +2088,7 @@ Note: "Sunday, November 29: a few open items" (`1a21d38745ca8cb7`, Nov 27 8:36 A
 | 714 | Nov 28 5:51 PM | Judy fwd Heritage (`1a2245ba6bda9704`) | "WE SHOULD RUN THIS AD TOMORROW": Heritage Auctions December ad (Heidi Calkins, Nov 17), "Classic Chicago December 2026 (1).png", with Heritage's link. | ✅ homepage ad swapped to ads/Classic Chicago December 2026 (1).png with Heritage link |
 | 715 | Nov 28 5:55 PM | Judy (`1a2245f1dcf55d34`) | Reply to the Nutcracker review (#702): "looks very good," photos fine without captions. | Logged; closes #702 |
 | 716 | Nov 28 | John → Judy, Sig (`1a22477424ae4508`, SENT; John: "send it") | "November 29 edition ready for production tonight": production at about 8 PM ET; dev2 link (redeployed first so it shows the Heritage ad and Susan fixes); five-point summary of the last two hours. | Logged |
+
+### Check — 2026-11-28 18:40 ET (John: "check"; branch dev2; Gmail after:2026/11/28 compared to internalDate; texts from Judy, Sig and the Judy+Emma group: none; cutoff epoch 1795907691; this check's start epoch 1795909225)
+
+No magazine mail or texts since 6:08 PM.
