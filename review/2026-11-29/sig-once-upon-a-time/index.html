@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- GA4-disabled
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-5J2HWKC0B1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-5J2HWKC0B1');
+  </script>
+  -->
+  <meta charset="UTF-8">
+  <title>Once Upon a Time | Classic Chicago – Sunday Edition</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="../../../favicon.ico" type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;1,400&family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background: #fff;
+      color: #222;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      padding: 20px 0;
+      border-bottom: 1px solid #eee;
+    }
+
+    .logo-container {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .logo-container img {
+      width: 390px;
+      height: auto;
+    }
+
+    nav {
+      border-top: 1px solid #eee;
+      border-bottom: 1px solid #eee;
+      padding: 10px 0;
+    }
+
+    .nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 16px;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .nav-inner a {
+      font-family: 'Lato', sans-serif;
+      font-size: 16px;
+      font-weight: 400;
+      color: #d41f1f;
+      text-decoration: none;
+      text-transform: uppercase;
+      margin: 0 15px;
+      padding: 5px 0;
+      letter-spacing: 0.05em;
+    }
+
+    .nav-inner a:hover {
+      color: #b51c20;
+      text-decoration: underline;
+    }
+
+    .article-wrapper {
+      max-width: 780px;
+      margin: 0 auto 60px;
+      padding: 0 20px;
+    }
+
+    .article-category {
+      font-family: 'Lato', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      color: #b51c20;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      text-align: center;
+      margin: 40px 0 12px;
+    }
+
+    h1.article-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 42px;
+      font-weight: 700;
+      line-height: 1.2;
+      text-align: center;
+      margin: 0 0 14px;
+      color: #111;
+    }
+
+    .article-subtitle {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 20px;
+      font-style: italic;
+      font-weight: 400;
+      text-align: center;
+      color: #666;
+      margin: 0 0 20px;
+      line-height: 1.4;
+    }
+
+    .article-meta {
+      font-family: 'Lato', sans-serif;
+      font-size: 13px;
+      color: #888;
+      text-align: center;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 32px;
+      border-bottom: 1px solid #eee;
+      padding-bottom: 24px;
+    }
+
+    .article-meta a {
+      color: #b51c20;
+      text-decoration: none;
+    }
+
+    .article-intro {
+      font-size: 18px;
+      line-height: 1.75;
+      color: #333;
+      margin-bottom: 32px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid #eee;
+    }
+
+    .article-body p {
+      font-size: 17px;
+      color: #333;
+      margin-bottom: 20px;
+    }
+
+    .article-body h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 24px;
+      font-weight: 700;
+      color: #111;
+      margin: 40px 0 16px;
+      padding-top: 8px;
+      border-top: 1px solid #eee;
+    }
+
+    .article-body .pullquote {
+      font-size: 22px;
+      font-style: italic;
+      color: #555;
+      border-left: 4px solid #b51c20;
+      padding: 10px 20px;
+      margin: 30px 0;
+    }
+
+    /* CCM interviews: each "CCM:" question is <p class="qa-question">, answer paragraphs are plain <p> */
+    .article-body .qa-question {
+      margin-top: 32px;
+      font-weight: 700;
+      border-left: 3px solid #b51c20;
+      padding-left: 12px;
+    }
+
+    .edition-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid #ddd;
+    }
+
+    .back-link {
+      display: inline-block;
+      font-family: 'Lato', sans-serif;
+      font-size: 14px;
+      text-transform: uppercase;
+      color: #b51c20;
+      text-decoration: none;
+      border-bottom: 1px dashed #b51c20;
+    }
+
+    .back-link:hover {
+      color: #d41f1f;
+      border-bottom: 1px solid #d41f1f;
+    }
+
+    .nav-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      max-width: 260px;
+    }
+
+    .nav-thumb {
+      width: 70px;
+      height: 70px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .hero-figure {
+      margin: 0 0 36px;
+    }
+
+    .hero-figure img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    figure {
+      margin: 36px 0;
+    }
+
+    figure img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .hero-figure figcaption,
+    figure figcaption {
+      font-family: 'Lato', sans-serif;
+      font-size: 15px;
+      color: #666;
+      text-align: center;
+      margin-top: 8px;
+      font-style: italic;
+    }
+
+    footer {
+      background: #333;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+      margin-top: 60px;
+    }
+
+    .social-links { margin-bottom: 20px; }
+    .social-links a { display: inline-block; margin: 0 10px; transition: opacity 0.3s; }
+    .social-links a:hover { opacity: 0.7; }
+    .social-links svg { width: 32px; height: 32px; fill: #fff; }
+
+    .copyright {
+      font-family: 'Lato', sans-serif;
+      font-size: 14px;
+      color: #aaa;
+    }
+
+    .hamburger-btn{background:none;border:none;cursor:pointer;font-size:22px;color:#d41f1f;padding:2px 8px;margin-left:10px;line-height:1;font-family:'Lato',sans-serif;}
+    .hamburger-menu{display:none;background:#fff;border-bottom:1px solid #eee;text-align:center;padding:10px 0;}
+    .hamburger-menu.open{display:block;}
+    .hamburger-menu a{font-family:'Lato',sans-serif;font-size:15px;font-weight:400;color:#d41f1f;text-decoration:none;text-transform:uppercase;display:inline-block;margin:0 15px;padding:5px 0;letter-spacing:0.05em;}
+    .internal-nav{background:#f9f5f0;border-bottom:1px solid #e0d8ce;padding:6px 0;text-align:center;font-family:'Lato',sans-serif;font-size:12px;}
+    .internal-nav a{color:#7a5c3a;text-decoration:none;margin:0 10px;text-transform:uppercase;letter-spacing:0.06em;}
+    .internal-nav a:hover{text-decoration:underline;}
+    @media (max-width: 600px) {
+      h1.article-title { font-size: 32px; }
+      .article-subtitle { font-size: 17px; }
+      .article-intro { font-size: 16px; }
+      .article-body p { font-size: 16px; }
+    }
+      .article-body a { overflow-wrap: anywhere; }
+  </style>
+  <script src="../../../dark-mode.js"></script>
+  <script src="../../../read-depth.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <div class="logo-container">
+      <img src="../../../logo.jpg" alt="Classic Chicago Magazine">
+    </div>
+  </header>
+
+  <div style="background:#fdf3e7; border-bottom:1px solid #e8d5bd; padding:12px 16px; text-align:center; font-family:'Lato',sans-serif; font-size:14px; color:#6b4e2e;"><strong>Author&rsquo;s review.</strong> This is your article as it will appear in the 2026-11-29 edition of Classic Chicago Magazine. It is not yet published; please do not share this link.</div>
+
+
+  <main>
+    <div class="article-wrapper">
+
+      <div class="article-category">Arts</div>
+
+      <h1 class="article-title">Once Upon a Time</h1>
+
+      <div class="article-meta">By Sigalit Zetouni &nbsp;&bull;&nbsp; November&nbsp;29, 2026</div>
+
+      <figure class="hero-figure" style="max-width: 500px; margin-left: auto; margin-right: auto;">
+        <img src="../../../editions/2026-11-29/sig-once-upon-a-time/IMG_9964.jpeg" alt="Once Upon a Time in Harlem film poster">
+        <figcaption>“Once Upon a Time in Harlem,”<br>Film poster at the Music Box Theatre,<br>Chicago, November 24, 2026.<br>Photo: S. Zetouni</figcaption>
+      </figure>
+
+      <div class="article-body">
+
+        <p>After the First World War, during the 1920s and 1930s, an awakening in Black culture was happening in New York, known as the Harlem Renaissance. In August of 1972, filmmaker William Greaves (1926-2014) documented living trailblazers, Harlem Renaissance pioneers who gathered at the Harlem home of Duke Ellington for a cocktail party (Ellington was away,) and in 2026 the monumental film entitled “Once Upon a Time in Harlem” was completed by the Greaves family, along with a dedicated team. Greaves captured several hours of striking conversations, debates, memories, and stories, centered on arts, politics, existential topics, and more. Luminaries included Romare Bearden, Eubie Blake, Arna Bontemps, Aaron Douglas, Gerri Major, Richard Bruce Nugent, Louise Thompson Patterson, Noble Sissle, James Van Der Zee, and many other inspiring visionaries. The current release, 100-minute film sourced from the original footage, has become an extraordinary achievement.</p>
+        <figure>
+          <img src="../../../editions/2026-11-29/sig-once-upon-a-time/IMG_9968.jpeg" alt="“Once Upon a Time in Harlem,” Music Box Theatre, Chicago, November 24, 2026. Photo: S. Zetouni">
+          <figcaption>“Once Upon a Time in Harlem,”<br>Music Box Theatre,<br>Chicago, November 24, 2026.<br>Photo: S. Zetouni</figcaption>
+        </figure>
+        <p>An important figure in the Harlem Renaissance was Louise Thompson Patterson. Born in Chicago in 1901, Patterson was a college professor and a social activist known for her work on the rights of Black workers and Black women. In the film Patterson could be watched urging others to reflect on the vital contributions of women, and also evoking her own memories of artist Augusta Savage (1892-1962). Savage, who was born in Florida and had a difficult childhood, moved to New York in 1921, where she worked hard in several jobs, and a few years later settled into a small studio apartment in Harlem. Savage created portrait sculptures, specifically busts of prominent persons including W. E. B. Du Bois and Marcus Garvey. Savage’s work focused on the Black figure, and the piece entitled “Gamin,” awarded her a Chicago-headquartered Julius Rosenwald Fellowship to study in Paris. In “Gamin,” Savage sculpted a bust of a boy wearing a soft hat, slightly tilting the head with a boyhood gaze. Savage added a wrinkled shirt with an open collar, and the entire piece became convincing and charming.</p>
+        <figure style="max-width: 460px; margin-left: auto; margin-right: auto;">
+          <img src="../../../editions/2026-11-29/sig-once-upon-a-time/IMG_0086.JPG" alt="Augusta Savage “Gamin,” 1929, painted plaster, 9 x 5 3⁄4 x 4 3⁄8 in. Gift of Benjamin and Olya Margolin. Courtesy Smiths">
+          <figcaption>Augusta Savage<br>“Gamin,” 1929, painted plaster, 9 x 5 3⁄4 x 4 3⁄8 in. Gift of Benjamin and Olya Margolin. Courtesy Smithsonian American Art Museum.</figcaption>
+        </figure>
+        <p>In Paris, 1929, Savage studied at the Académie de la Grande Chaumière, and exhibited two works in the Salon d'Automne. Afterwards she won a second Rosenwald fellowship, remained in Paris for an additional year, and also visited other countries (through a Carnegie Foundation grant) that included Belgium, and Germany. Upon returning to New York, she founded “Savage Studio of Arts and Crafts,” and in 1934 became the first Black member of the National Association of Women Painters and Sculptors. In 1937 Savage was appointed the first director of the Harlem Community Art Center.</p>
+        <p>Savage, who personally benefitted from grants and scholarships, believed in the power of education. She was active in enrolling Black artists in federal arts projects and became a leading figure in the New York community of Black artists. In 2021, The Art Institute of Chicago added to its permanent collection a circa 1939 work by Savage, entitled “Musician and Dancer,” showing a duo of sculpted figures energizing one another.</p>
+        <figure style="max-width: 600px; margin-left: auto; margin-right: auto;">
+          <img src="../../../editions/2026-11-29/sig-once-upon-a-time/IMG_0087.JPG" alt="Augusta Savage “Musician and Dancer,” 1939, painted plaster, Musician: 13 1/2 × 6 × 6 in., Dancer: 15 1/2 × 6 × 6 in. Ro">
+          <figcaption>Augusta Savage<br>“Musician and Dancer,” 1939, painted plaster, Musician: 13 1/2 × 6 × 6 in., Dancer: 15 1/2 × 6 × 6 in. Roger and J. Peter McCormick Endowment Fund.<br>Courtesy The Art Institute of Chicago.</figcaption>
+        </figure>
+        <p>In the film “Once Upon a Time in Harlem,” influential artist Aaron Douglas (1899-1979,) a close friend of Duke Ellington, could be watched. Douglas was born in Kansas and in 1925 moved to Harlem. In 1938, Douglas was awarded a fellowship from Chicago’s Rosenwald Foundation, and hence visited Haiti, the Dominican Republic, the Virgin Islands, painting his impressions of Black life in these specific Caribbean Islands. Throughout his career, Douglas illustrated major publications and books, painted significant murals, and founded the art department at Fisk University. Douglas painted and drew in a unique style that included geometric forms and silhouettes with Black motifs and jazz rhythms (<a href="https://www.theartstory.org/artist/douglas-aaron/" target="_blank" rel="noopener">https://www.theartstory.org/artist/douglas-aaron/</a>)</p>
+        <p>In 1990 The Art Institute of Chicago added to its permanent collection a 1934 work by Douglas (last exhibited in “Critical Fabulation,” October 2025 - January 2026, and currently off view,) entitled “Study for Aspects of Negro Life: The Negro in an African Setting”. Douglas created the gouache painting for one of five murals intended for the New York Public Library (four murals were actually completed). He employed a hybrid of Western and African styles that defined his process.</p>
+        <figure style="max-width: 600px; margin-left: auto; margin-right: auto;">
+          <img src="../../../editions/2026-11-29/sig-once-upon-a-time/IMG_9984.JPG" alt="Aaron Douglas “Study for Aspects of Negro Life: The Negro in an African Setting,” 1934, Gouache, with touches of graphit">
+          <figcaption>Aaron Douglas<br>“Study for Aspects of Negro Life: The Negro in an African Setting,” 1934, Gouache, with touches of graphite, on illustration board, 14 11/16 × 16 in., Solomon Byron Smith and Margaret Fisher funds.<br>Courtesy The Art Institute of Chicago.</figcaption>
+        </figure>
+        <p>Regarding the 2026 film “Once Upon a Time in Harlem,” recognized in film festivals globally, the documentary won the 2026 Library of Congress Lavine/Ken Burns Prize for Film, and last October critic Jason Bailey wrote for the digital platform “Crooked Marquee,” that “The party is the framework, the main event, supplemented by individual interviews to provide a more complete oral history of the Harlem Renaissance — and the deeper it goes, the more the topic widens, into a fuller cultural and social history of Black America. What begins as a home movie, a scrapbook of a momentous event, soon reveals itself (ever so slyly) to be an impeccably structured, perpetually surprising delight”. (<a href="https://crookedmarquee.com/review-once-upon-a-time-in-harlem/#google_vignette" target="_blank" rel="noopener">https://crookedmarquee.com/review-once-upon-a-time-in-harlem/#google_vignette</a>)</p>
+        <figure>
+          <img src="../../../editions/2026-11-29/sig-once-upon-a-time/IMG_0083.JPG" alt="“Once Upon a Time in Harlem” 2026 Winner. Library of Congress Lavine/Ken Burns Prize for Film. September 2026. Photo: Jo">
+          <figcaption>“Once Upon a Time in Harlem”<br>2026 Winner. Library of Congress Lavine/Ken Burns Prize for Film.<br>September 2026. Photo: Jonathan and Jeannie Lavine, Liani Greaves, David Greaves, Ken Burns, Rachael Stoeltje.<br>Courtesy The Better Angels Society</figcaption>
+        </figure>
+        <p>“Once Upon a Time in Harlem,” was screened in Chicago for about two weeks in November prior to the Thanksgiving holiday, and for one evening this Wednesday in St. Charles, IL, viewers could watch the film in heated reclining seats. Charlestown movie theatre, December 2, 2026, at 7 pm. Tickets are available at <a href="https://www.classiccinemas.com/f/once-upon-a-time-in-harlem/2735?location=charlestowne&amp;date=2026-12-02" target="_blank" rel="noopener">https://www.classiccinemas.com/f/once-upon-a-time-in-harlem/2735?location=charlestowne&amp;date=2026-12-02</a></p>
+        <figure style="max-width: 474px; margin-left: auto; margin-right: auto;">
+          <img src="../../../editions/2026-11-29/sig-once-upon-a-time/IMG_0092.JPG" alt="Luxury heated recliner theater seats A view of Charlestowne 18 XQ St. Charles, IL Courtesy Classic Cinemas">
+          <figcaption>Luxury heated recliner theater seats<br>A view of Charlestowne 18 XQ<br>St. Charles, IL<br>Courtesy Classic Cinemas</figcaption>
+        </figure>
+        <p>You could join the party and become guests watching history!</p>
+
+      </div><!-- end article-body -->
+
+
+
+    </div><!-- end article-wrapper -->
+  </main>
+
+  <footer>
+    <div class="social-links">
+      <a href="https://www.facebook.com/ClassicChicagoMagazine/" target="_blank" title="Facebook">
+        <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+      </a>
+      <a href="https://twitter.com/classicchimag" target="_blank" title="Twitter">
+        <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+      </a>
+      <a href="https://www.instagram.com/classicchicagomagazine/" target="_blank" title="Instagram">
+        <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+      </a>
+      <a href="https://www.pinterest.com/classic_chicago/" target="_blank" title="Pinterest">
+        <svg viewBox="0 0 24 24"><path d="M12 0c-6.627 0-12 5.372-12 12 0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738.098.119.112.224.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.631-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146 1.124.347 2.317.535 3.554.535 6.627 0 12-5.373 12-12 0-6.628-5.373-12-12-12z"/></svg>
+      </a>
+    </div>
+    <div class="copyright">
+      COPYRIGHT &copy; Classic Chicago Magazine.<br>
+      All rights reserved.
+    </div>
+  </footer>
+
+
+
+<script>/* one submission per click: grey out Send once a comment is on its way (Nov 8, 2026) */document.addEventListener("submit",function(e){var f=e.target;if(!f||!f.action||f.action.indexOf("/api/submit-form")<0)return;setTimeout(function(){if(e.defaultPrevented)return;var b=f.querySelector("button[type=submit],input[type=submit]");if(b){b.disabled=true;b.style.opacity="0.6";b.style.cursor="default";if(b.tagName==="BUTTON")b.textContent="Sending\u2026";else b.value="Sending\u2026";}},0);},true);</script>
+</body>
+</html>
