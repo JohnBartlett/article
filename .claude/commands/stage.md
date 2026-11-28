@@ -52,6 +52,8 @@ git rm <conflicted-file>
 - `editions/*/datebook2.html`, `datebook3.html`, `datebook4.html` — draft datebook iterations
 - `future-articles/*/index.html` — unpublished drafts held in future-articles/
 
+**`EMAIL_LOG.md` and anything under `review/` come back as modify/delete conflicts on every stage.** Resolve them with `git rm`: both are dev2-only (`review/` holds the unlinked author's previews).
+
 **Always remove the `editors/` folder from dev — it is internal-only:**
 ```bash
 git rm -rf editors/

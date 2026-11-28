@@ -248,6 +248,7 @@ Ask: "Should I send this?" — do not send until confirmed.
 
 ## Notes
 
+- **Articles already built before prep (Nov 28, 2026):** skip the stubs. Rewrite each article's `edition-nav` block and `prevUrl`/`nextUrl` from the order; make each `navthumb.jpg` as a 140×140 crop of the card photo (`ImageOps.exif_transpose` first; centred for landscape, from 30% down for portrait); update the homepage (date line, hero, cards, Past Editions: add last week, keep five) and the root pages' DateBook/Astrochart links; run `tools/build_edition_landing.py <last week>`. If `about.html` has another session's uncommitted edits, follow CLAUDE.md #88 before `edition_checks.py` writes its popups.
 - Never wait for content before running prep — the skeleton enables parallel work
 - Nav chain must be wired correctly from the start; don't leave it for Build
 - If Judy's list changes after prep (article added, held, or slug renamed): update stubs,
