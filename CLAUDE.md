@@ -7,7 +7,7 @@ A weekly digital magazine about Chicago culture, dining, arts, and society. Stat
 - **Name:** Classic Chicago Magazine
 - **Tagline:** "The Sunday Edition"
 - **Publishes:** Every Sunday
-- **Contact:** editor@classicchicagomagazine.com
+- **Contact:** editor@classicchicagomag.com (changed Nov 20, 2026; editor@classicchicagomagazine.com bounces)
 - **Google Analytics:** G-5J2HWKC0B1 (disabled on dev/dev2; enabled on master only)
 
 ## Team
