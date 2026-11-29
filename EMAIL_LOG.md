@@ -2094,3 +2094,11 @@ Note: "Sunday, November 29: a few open items" (`1a21d38745ca8cb7`, Nov 27 8:36 A
 No magazine mail or texts since 6:08 PM.
 
 | 717 | Nov 28 | John → Judy, Sig (`1a224a6c56f560f0`, SENT; John: "Send") | "An idea for reaching more readers": proposes asking featured organizations (Driehaus, Chicago Shakespeare, Salt Creek Ballet, Mothers Trust) to share their stories with their mailing lists, and offering About the Town / DateBook places a story; asks to talk it over this week. Part of the growth plan (https://claude.ai/artifact/P9kv2tJiGEHbmbnCsdXv8p). | Reply owed by Judy/Sig |
+
+### Check — 2026-11-28 20:00 ET (scheduled publish, John: "Publish it at 8pm"; branch dev2; Gmail from Judy and Sig after:2026/11/28 compared to internalDate; texts from Judy, Sig and the Judy+Emma group: none; cutoff epoch 1795909225)
+
+| # | Date | From | Item | Status |
+|---|---|---|---|---|
+| 718 | Nov 28 6:45 PM | Sig (`1a2248c81ebf847d`) | Reply to #716: add the "e" to Charlestown in the last paragraph: "Charlestowne movie theatre, December 2, 2026, at 7 pm." | ✅ applied on dev2 `8490f0a2` (article and review page), restaged to dev `7e5a95ea`; live on production. Confirmation reply owed (#40) |
+| 719 | Nov 28 6:53 PM | Judy (`1a224948268caad3`) | Reply to #716: "Fabulous work… I think this might be our best issue!" Thanks for the Heritage ad; asks Sig for possible ad candidates. | Logged |
+| 720 | Nov 28 8:01 PM | Code (John: "Publish it at 8pm") | **Published Nov 29 to production:** master `28f4eede` (merge of dev `7e5a95ea` + GA4 re-enabled in 12 files). Guards clean: no images over 25 MB, no submodules, no internal files, DateBook/Astrochart → 2026-11-29, no GA4-disabled or live internal-nav. Live at 8:09 PM, confirmed by title on the homepage, all 9 articles, DateBook and Astrochart (cache-busted); Charlestowne and the December Heritage ad live; EMAIL_LOG.md returns the homepage fallback. Live notice drafted, awaiting John | ✅ live; notice ⏳ |
