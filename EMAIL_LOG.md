@@ -2092,3 +2092,5 @@ Note: "Sunday, November 29: a few open items" (`1a21d38745ca8cb7`, Nov 27 8:36 A
 ### Check — 2026-11-28 18:40 ET (John: "check"; branch dev2; Gmail after:2026/11/28 compared to internalDate; texts from Judy, Sig and the Judy+Emma group: none; cutoff epoch 1795907691; this check's start epoch 1795909225)
 
 No magazine mail or texts since 6:08 PM.
+
+| 717 | Nov 28 | John → Judy, Sig (`1a224a6c56f560f0`, SENT; John: "Send") | "An idea for reaching more readers": proposes asking featured organizations (Driehaus, Chicago Shakespeare, Salt Creek Ballet, Mothers Trust) to share their stories with their mailing lists, and offering About the Town / DateBook places a story; asks to talk it over this week. Part of the growth plan (https://claude.ai/artifact/P9kv2tJiGEHbmbnCsdXv8p). | Reply owed by Judy/Sig |
