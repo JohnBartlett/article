@@ -2131,3 +2131,10 @@ No magazine mail or texts since 6:08 PM.
 | 737 | Dec 1 8:24 AM | Judy (`1a231c762f7dfc5e`) to John, Annie | "Cover for the Hyde Park Ballet's Nutcracker--could anything be cuter?": `Toys MM .jpeg` (1280×730, 363 KB), no body text. Cover for Dec 6 Hyde Park School of Dance (Annie, #725). | ⏳ card image at Dec 6 prep |
 | 738 | Dec 1 8:59 AM | Marcy Carmack (`1a231e7604ba257f`) to Judy, cc John | "Marcy's Picks": blast photo `IMG_1724.JPG` (3.6 MB) and teaser: "Stylist and fashion editor Marcy Carmack shares her annual collection of irresistible finds—with a little help from her friends." Story still due Thu Dec 3 (#732). | ⏳ awaiting story; add to Dec 6 reconcile |
 | 739 | Nov 30 9:10 AM – Dec 1 10:25 AM | Reader forms (14) | 12 Yes votes, all prod: Nov 29 edition 11 (David Sweet 2, Susan 2, Scott, Nutcracker, Sig, Julie, Philip, Ed Hall, Driehaus 1 each); Nov 22 Ray Conniff 1. Comments 2: Julie Mathias "This talented family is an inspiration!"; Susan Aurinko "Love this collection. So many wonderful colorways, it is hard to pick a favorite. Gorgeous!!" | Logged (reader-comments.html on editors branch not updated) |
+
+### Check — 2026-12-01 18:23 ET (John: "check"; branch dev2; Gmail after:2026/12/01 compared to internalDate: Tier 1 addresses plus Marcy, Tier 2 magazine mentions and cc/to Judy, form subjects; texts from Judy, Sig and the Judy+Emma group: none; cutoff epoch 1796146444; this check's start epoch 1796167381)
+
+| # | Date | From | Item | Status |
+|---|---|---|---|---|
+| 740 | Dec 1 6:04 PM | Judy (`1a233daea902178c`) to Emma, John | "Jared Dixon, Ron Dixon: Cover for The Auditorium Theater story for Dec. 6. Thank you!": `Jared Dixon, Rod Dixon.jpeg` (1280×853, 336 KB), no body text. An Auditorium Theater story (Emma's) is not on Judy's Nov 29 draft lineup (#725). | ⏳ Dec 6 reconcile; card image at prep |
+| 741 | Dec 1 12:56 PM – 2:30 PM | Reader forms (3) | 2 Yes votes, prod: Scott Holleran "Song for Kathy" 1; Nov 1 Vito's Vault 1. Comment on Song for Kathy: "Sorry for your loss, Scott. Thank you for sharing your beautiful story about a life well lived!" | Logged (reader-comments.html on editors branch not updated) |
