@@ -1,8 +1,21 @@
 # December 6, 2026 Edition — Status
 
-_Updated: 2026-12-02_
+_Updated: 2026-12-03_
 
-Skeleton rebuilt Dec 2 to match Judy's official schedule, superseding the Nov 29 first draft. Sig's Suzette Gala moved to Dec 13; Jill Lowe and Francesco's "A Soup in Winter" are not on this list — flagged to Judy, not yet dropped from future-articles.
+Skeleton rebuilt Dec 2 to match Judy's official schedule. **Superseded again Dec 3 morning** by a fast-moving round of emails (`1a23b9d0a1d7ed7d`, `1a23c5e7c1ed8cf4`, `1a23c9dc17662628` — EMAIL_LOG #751/#754/#756): Kipper Lance asked for another week on the Georgian Society piece, so Judy is substituting Christophe Legrande/Lagrande's gourmet-shop story (not yet sent — due "tomorrow," Dec 4) into the #2 slot. Christophe's content is **not yet in hand**, so the nav chain/homepage below has not been rebuilt for this — do that once his story arrives. Jill Lowe and Francesco's "A Soup in Winter" are now confirmed for Dec 13 (Jill) / "next week" (Francesco, presumably Dec 13). 1301 Astor Street is also postponed, explicitly tied to the 2027 ad-plan launch Judy wants to discuss. Sig's Suzette Gala remains moved to Dec 13.
+
+**Current best-understanding lineup (per #751, as amended by #756):**
+1. David Sweet — lead, in hand.
+2. Christophe Legrande/Lagrande gourmet shop (Judy) — **replacing Kipper**; story + cover due Dec 4. Georgian Society Dinner (Kipper Lance) drops out of Dec 6, no new date yet.
+3. Aimee Laberge, Ottawa (Ana) — bio requested today (#752), not yet received.
+4. Auditorium Theater Gala (Judy, via Emma).
+5. History of Tea, Minnie Marie Hayes (Ana) — confirmed running; bio requested today (#753), not yet received.
+6. Hyde Park School of Dance (Judy, via Annie).
+7. Marcy Carmack's gift ideas.
+8. Fabrizio's Potawatomi piece.
+9. Drake Boehm, Jane Addams Hull-House Museum.
+
+This supersedes the "official" 9-item list below (from `1a236a8570d4dcea`), which still named Kipper in slot 2 and did not include Minnie Marie Hayes.
 
 ## Judy's official lineup (`1a236a8570d4dcea`, received 2026-12-02, "Here is the new schedule for December 6")
 
@@ -53,16 +66,21 @@ Nav chain order (hero → last):
 - **Jane Addams Hull-House Museum** (Drake Boehm) — not received; due to John by Friday Dec 5 (Judy asked for email format, photos in the same email, captions inline).
 - **Aimee Laberge, Ottawa** (via Ana) — Ana has the article; not yet forwarded to John. New author: no bio/anchor.
 - **Marcy's Picks** — story and photos due Thu Dec 3 (#732); blast photo and teaser already in hand.
-- **Victoria's December Astrochart** — promised by Fri Dec 4 (#721); `daily-star-december` currently holds the November page (runs out Dec 5).
+- **Victoria's December Astrochart** — corrected file in hand Dec 3 (#758, `DEC 2026 CCM.docx`); `daily-star-december` still holds the November page (runs out Dec 5) — not yet built.
 - **Annie's DateBook update** — copied forward from Nov 29; no December additions yet. The copied page still carries a full November month block (`edition_checks.py` flags it) with several ongoing multi-week listings inside it (Theater of the Mind through Dec 27, Abbott Pattison through Jan 3, Holiday Magic, A Revolution of Values through Jan 3) that should move into the December block rather than be deleted outright &mdash; needs a curation pass, not a mechanical prune. Left as-is pending Annie's update.
 
 ## Blockers
 
-- **Jill Lowe and Francesco's "A Soup in Winter" are missing from Judy's new schedule.** Both were confirmed for Dec 6 earlier (Francesco explicitly, #678; Jill was on Judy's Nov 29 first draft). Neither appears in the Dec 2 "new schedule" email. Need to ask Judy directly whether both moved, and if so to when — don't assume either is simply dropped.
-- **Christophe Legrande / Lagrande spelling** — Judy's Dec 1 email to Ana/Emma/Annie/John spelled it "Legrande"; her Dec 2 schedule spells it "Lagrande." Flag, don't silently pick one (mistake #18).
-- **Breakthrough Ball and 1301 Astor Street** — confirmed as Dec 13 items, not Dec 6; no stubs built.
+- **Resolved Dec 3:** Jill Lowe → confirmed Dec 13. Francesco's "A Soup in Winter" → postponed "to next week" (presumably Dec 13, not stated explicitly — confirm before Dec 13 prep).
+- **Christophe Legrande / Lagrande spelling** — still inconsistent across Judy's emails (Dec 1 "Legrande," Dec 2 schedule "Lagrande," Dec 3 both "Legrande" and "Lagrande" in the same thread). Flag, don't silently pick one (mistake #18) — ask Judy once his story arrives.
+- **Christophe's story not yet in hand** (due Dec 4 per #756) — do not rebuild the nav chain/homepage for the #2 slot until it arrives.
+- **Georgian Society Dinner (Kipper Lance)** — out of Dec 6 as of Dec 3 (#756); no new date given. Remove from Dec 6 build once the Dec 6 skeleton is next touched; keep for a future edition.
+- **Minnie Marie Hayes (History of Tea)** — now confirmed for Dec 6, coordinated by Ana (#751); new author, no about.html bio yet (requested #753, not yet received); needs a new stub (not yet built — the existing skeleton still only has the Nov 29-era 9 slugs).
+- **Breakthrough Ball and 1301 Astor Street** — Dec 13 items, not Dec 6; 1301 Astor explicitly tied to the 2027 ad-plan launch Judy wants to discuss with John (#751) — no stubs built.
 - **Sig's Suzette Gala** — confirmed moved to Dec 13 (Sig's Dec 1 reply, Judy's Dec 2 "Schedule" reply, `1a2360eaaf13fe31`): she needs another week for credits and a proper essay.
-- **Francesco's AI illustrations question** (#678) — unanswered by Judy; moot for Dec 6 if the piece has moved, but needs resolving whenever it runs.
+- **Francesco's AI illustrations question** (#678) — still unanswered by Judy.
+- **Marcy's teaser complaint** (#757, `1a23cbc13ccc6ba1`) — she says she never receives the homepage teasers Judy asks her for. Not investigated yet; needs John's input on who's supposed to send them.
+- **Victoria's December Astrochart** — corrected file in hand (#758, `DEC 2026 CCM.docx`), not yet built into `daily-star-december`.
 
 ## Articles
 
