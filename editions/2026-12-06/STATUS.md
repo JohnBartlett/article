@@ -1,6 +1,8 @@
 # December 6, 2026 Edition — Status
 
-_Updated: 2026-12-04_
+_Updated: 2026-12-04 evening_
+
+**Dec 4 evening update (EMAIL_LOG #783-786):** Minnie Marie Hayes' byline is **"MinnieMarie Mitchell Hayes"**, not "MMMHayes" as earlier thought — she changed her mind, said 4 names (MMMHayes + full name) would be too much (#783). Her bio text is in hand, to be trimmed as needed. Judy sent Fabrizio Sig's wording edits plus John's "tribes represented in" guess for confirmation (#784) — still waiting on his reply before building. Christophe Lagrange's story is still with Christophe himself for review; not yet in hand (#786).
 
 **Dec 4 afternoon update (EMAIL_LOG #775-782):** Both Aimee Laberge's Ottawa piece and Minnie Marie Hayes' tea piece arrived **complete** from Ana — full text, covers, and photos (8 for Aimee, 32 for Minnie Marie) — and are ready to build. Aimee's bio arrived (#777); Minnie Marie's is still pending from Judy. The Aimee cover photo question (#770) is resolved — Ana and Judy settled on `IMG_1325.jpeg` directly (#779), no John decision needed after all. Joe Daddezio replied on the subscribe-link email (#778): he'll add it at the bottom of the blast template, plain format, and confirms Marcy Carmack has been subscribed since 2020 (tell her to check Junk) — this may be the real explanation for her "I never get the teaser" complaint, not a sending problem. Marcy's gift guide is confirmed out of Dec 6, pushed to Dec 14; Judy will try to remove the already-scheduled teaser from the Sunday blast and wants to talk to John about how to move forward (#776) — open, needs a conversation, not an email reply.
 
@@ -69,7 +71,7 @@ Nav chain order (hero → last):
 - **Irish Georgian Society Dinner (Kipper Lance)** — out of Dec 6 as of Dec 3 (#756); no new date given. Remove from the skeleton below next time it's touched.
 - **Jane Addams Hull-House Museum** (Drake Boehm) — not received; due to John by Friday Dec 5 (Judy asked for email format, photos in the same email, captions inline).
 - **Aimee Laberge, Ottawa** — complete: full text, cover (`IMG_1325.jpeg`, confirmed #779), 8 numbered photos, bio (#777), all in hand direct from Ana (#781). Ready to build.
-- **Minnie Marie Hayes, History of Tea** — complete: full text, cover, 32 numbered photos, in hand direct from Ana (#782). Byline confirmed "MMMHayes" (#762); bio still pending from Judy. High photo count — do the sequential placement check (mistake #31) after building.
+- **Minnie Marie Hayes, History of Tea** — complete: full text, cover, 32 numbered photos, in hand direct from Ana (#782). Byline is **"MinnieMarie Mitchell Hayes"** (superseded #762's "MMMHayes" — see #783); bio text in hand (#783), to be trimmed. High photo count — do the sequential placement check (mistake #31) after building.
 - **Marcy's gift guide — OUT of Dec 6, pushed to Dec 14** (#767, #771). Remove from the skeleton below next time it's touched.
 - **Marcy's Picks** — story and photos due Thu Dec 3 (#732); blast photo and teaser already in hand.
 - **Victoria's December Astrochart** — corrected file in hand Dec 3 (#758, `DEC 2026 CCM.docx`); `daily-star-december` still holds the November page (runs out Dec 5) — not yet built.
@@ -81,7 +83,8 @@ Nav chain order (hero → last):
 - **Christophe Legrande / Lagrande spelling** — still inconsistent across Judy's emails (Dec 1 "Legrande," Dec 2 schedule "Lagrande," Dec 3 both "Legrande" and "Lagrande" in the same thread). Flag, don't silently pick one (mistake #18) — ask Judy once his story arrives.
 - **Christophe's story not yet in hand** (due Dec 4 per #756) — do not rebuild the nav chain/homepage for the #2 slot until it arrives.
 - **Georgian Society Dinner (Kipper Lance)** — out of Dec 6 as of Dec 3 (#756); no new date given. Remove from Dec 6 build once the Dec 6 skeleton is next touched; keep for a future edition.
-- **Minnie Marie Hayes (History of Tea)** — now confirmed for Dec 6, coordinated by Ana (#751); new author, no about.html bio yet (requested #753, not yet received); needs a new stub (not yet built — the existing skeleton still only has the Nov 29-era 9 slugs).
+- **Minnie Marie Hayes (History of Tea)** — now confirmed for Dec 6, coordinated by Ana (#751); byline "MinnieMarie Mitchell Hayes" (#783), bio in hand; needs a new stub (not yet built — the existing skeleton still only has the Nov 29-era 9 slugs).
+- **Fabrizio's wording edits** — sent to him for confirmation (#784); build only after his reply, since John's "represented in" guess is unconfirmed.
 - **Breakthrough Ball and 1301 Astor Street** — Dec 13 items, not Dec 6; 1301 Astor explicitly tied to the 2027 ad-plan launch Judy wants to discuss with John (#751) — no stubs built.
 - **Sig's Suzette Gala** — confirmed moved to Dec 13 (Sig's Dec 1 reply, Judy's Dec 2 "Schedule" reply, `1a2360eaaf13fe31`): she needs another week for credits and a proper essay.
 - **Francesco's AI illustrations question** (#678) — still unanswered by Judy.
@@ -101,7 +104,7 @@ Nav chain order (hero → last):
 | irish-georgian-society-dinner | Irish Georgian Society Dinner | Kipper Lance | Placeholder | — | New author, no bio |
 | drake-boehm-jane-addams | Jane Addams Hull-House Museum | Drake Boehm | Placeholder | — | Due Fri Dec 5 |
 | marcy-gift-guide | Marcy's Picks | Marcy Carmack | — | — | **OUT of Dec 6**, pushed to Dec 14 (#771, #775); remove from skeleton |
-| minnie-marie-hayes-tea | How Tea Changed the World | Minnie Marie Hayes | Not built | cover + 32 | Full text, cover, 32 photos in hand (#782); byline "MMMHayes"; bio pending; no stub yet |
+| minnie-marie-hayes-tea | How Tea Changed the World | MinnieMarie Mitchell Hayes | Not built | cover + 32 | Full text, cover, 32 photos, bio all in hand (#782, #783); no stub yet |
 | datebook | DateBook | Annie Delfosse | Copied | — | Title Dec 6 |
 | daily-star-december | Astrochart | Victoria Martin | Copied | — | November page as placeholder until Victoria's December file |
 

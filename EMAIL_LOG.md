@@ -2204,3 +2204,12 @@ No magazine mail or texts since 6:08 PM.
 | 780 | Dec 4 12:03 PM | Victoria Martin (`1a24202b27845b7b`) | Follow-up confirming John received the Dec 3 corrected Astrochart file (#758). | ✅ no action, confirms receipt |
 | 781 | Dec 4 12:53 PM | Ana Baca (`1a2423104f9d5a59`) | **Full Aimee Laberge "Ottawa" article**, complete text + cover + 8 numbered photos (`1 Gallery.jpg` through `8 Window.heic`). Ready to build. | ⏳ ready to build |
 | 782 | Dec 4 2:15 PM | Ana Baca (`1a2427ba20eddc81`) | **Full Minnie Marie Hayes "How Tea Changed the World" article**, complete text + cover + 32 numbered photos. High photo count — needs the sequential placement-order check (mistake #31) once built. | ⏳ ready to build |
+
+### Check — 2026-12-04 18:22 ET (John: "check"; branch dev2; Gmail after:2026/12/04 compared to internalDate; texts from Judy, Sig and the Judy+Emma group: none; cutoff epoch 1796414346; this check's start epoch 1796426520)
+
+| # | Date | From | Item | Status |
+|---|---|---|---|---|
+| 783 | Dec 4 3:27 PM | Judy fwd Minnie Marie Hayes (`1a242bdf5cc95c50`) | Minnie Marie's actual bio text, plus a byline correction: she wants **"MinnieMarie Mitchell Hayes"** (not "MMMHayes" as she first suggested) — "doesn't run on 4 names." Judy: "you can shave what you would want off this bio." | ✅ byline updated to MinnieMarie Mitchell Hayes; bio ready to add at build |
+| 784 | Dec 4 3:54 PM | Judy → Fabrizio (`1a242d6c857b7466`) | Judy sent Fabrizio Sig's three wording edits plus John's missing-word flag (quoting #774 directly), asking him to confirm the "tribes represented in" guess and told him the piece "shows" the work he put in. | ⏳ awaiting Fabrizio's reply |
+| 785 | Dec 4 3:55 PM | Judy (`1a242d7b68c4bf3e`) | Reply to #778 (Joe's subscribe-link reply): enthusiastic, wants to push readers to share articles and recommend subscribing to friends. | Logged |
+| 786 | Dec 4 3:56 PM | Judy (`1a242d8c4e794a0d`) | Christophe Lagrange's story is still with Christophe for his own review; Judy told him to return it "right away." Still not in hand. | 🔁 still awaiting Christophe's story |
