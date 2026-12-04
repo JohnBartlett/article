@@ -2191,3 +2191,16 @@ No magazine mail or texts since 6:08 PM.
 | 772 | Dec 4 9:22 AM | Sig (`1a2416fb4cf1a889`) to Judy, John | Replies to #769 with specific line edits: delete the "direct reaction" sentence in paragraph 2; replace "pressured" with "guided" in paragraph 3; reword the following sentence to "New federal rules in 2024 guided the Field Museum..." | ✅ John signed off, see #774 |
 | 773 | Dec 4 9:35 AM | Judy (`1a2418dac31a6b99`) to Sig, John | Reply to #772: "I think your changes are just right. John, anything to add?" Will tell Fabrizio about the changes once John weighs in. | ✅ closes with #774 |
 | 774 | Dec 4 | John → Judy, cc Sig (`1a242a349a1972cb`, SENT via Gmail connector; John: "Send it") | Reply in the Potawatomi thread: confirms Sig's edits are fine; separately flags that "the Indigenous tribes that some of the exhibit's showcases" is missing a word, suggests "represented in" as a guess, asks Judy to confirm the intended wording with Fabrizio before building. | ✅ sent; ⏳ Judy/Fabrizio to confirm wording |
+
+### Check — 2026-12-04 14:59 ET (John: "check"; branch dev2; Gmail after:2026/12/04 compared to internalDate; texts from Judy, Sig and the Judy+Emma group: none; cutoff epoch 1796396107; this check's start epoch 1796414346)
+
+| # | Date | From | Item | Status |
+|---|---|---|---|---|
+| 775 | Dec 4 10:00 AM | Judy to Marcy (`1a24192c68e66be4`) | Reply to #767/#771: "Hopefully I will be able to get it out of the Blast, thank you for letting us know." | ✅ confirms #771, gift guide out of Dec 6 blast |
+| 776 | Dec 4 10:02 AM | Judy fwd Marcy's Gift Guide note (`1a24194827568b5c`) to John | "We can talk about how to move forward." No specific ask — open-ended, needs a conversation rather than an email action. | 🔁 John to discuss with Judy directly |
+| 777 | Dec 4 10:27 AM | Aimee Laberge (`1a241ab4736c73b9`) | Her bio, as requested in #752: Quebec-born, 15 years as Director of Programs at Alliance Française de Chicago; currently in the Story Studio "A Novel In A Year" program. | ✅ ready to add to about.html at build |
+| 778 | Dec 4 11:24 AM | Joe Daddezio (`1a241df9b4ff27d2`) | Reply to #759: will add the subscribe link "at the bottom of the page, like most emails and website do" (no special format requested). Also: Marcy Carmack has been subscribed since 2020 — tell her to check her Junk folder. | ✅ closes #759's subscribe-link ask; Marcy told separately |
+| 779 | Dec 4 11:55 AM | Ana Baca (`1a241fbbcd2fd9de`), replying to Judy | "Wonderful, I will use this photo. Thanks Judy!" — confirms `IMG_1325.jpeg` as the Aimee Laberge cover, decided directly with Judy. | ✅ closes #770 (Ana/Judy decided, not John) |
+| 780 | Dec 4 12:03 PM | Victoria Martin (`1a24202b27845b7b`) | Follow-up confirming John received the Dec 3 corrected Astrochart file (#758). | ✅ no action, confirms receipt |
+| 781 | Dec 4 12:53 PM | Ana Baca (`1a2423104f9d5a59`) | **Full Aimee Laberge "Ottawa" article**, complete text + cover + 8 numbered photos (`1 Gallery.jpg` through `8 Window.heic`). Ready to build. | ⏳ ready to build |
+| 782 | Dec 4 2:15 PM | Ana Baca (`1a2427ba20eddc81`) | **Full Minnie Marie Hayes "How Tea Changed the World" article**, complete text + cover + 32 numbered photos. High photo count — needs the sequential placement-order check (mistake #31) once built. | ⏳ ready to build |

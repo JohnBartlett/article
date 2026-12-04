@@ -2,7 +2,9 @@
 
 _Updated: 2026-12-04_
 
-**Dec 4 morning update (EMAIL_LOG #760-772):** Marcy Carmack's gift guide **drops out of Dec 6** — she couldn't finish it overnight and is pushing to Dec 14 (#767, #771). Christophe Lagrange's story is still not in hand (cover photo + his own Drive photos are, via #760/#761), still due from Judy. Fabrizio's Potawatomi piece arrived complete and ready to build (#764: full text + 4 photos), but Sig has suggested specific wording edits (#772: cut the "direct reaction" sentence in para 2, "pressured"→"guided" in para 3) that need John's sign-off before building. Minnie Marie Hayes confirmed her byline as "MMMHayes" (#762). Judy is asking John to pick between two cover photo options for the Aimee Laberge article (#770, `IMG_1325.jpeg` vs. an unspecified museum photo) — unresolved.
+**Dec 4 afternoon update (EMAIL_LOG #775-782):** Both Aimee Laberge's Ottawa piece and Minnie Marie Hayes' tea piece arrived **complete** from Ana — full text, covers, and photos (8 for Aimee, 32 for Minnie Marie) — and are ready to build. Aimee's bio arrived (#777); Minnie Marie's is still pending from Judy. The Aimee cover photo question (#770) is resolved — Ana and Judy settled on `IMG_1325.jpeg` directly (#779), no John decision needed after all. Joe Daddezio replied on the subscribe-link email (#778): he'll add it at the bottom of the blast template, plain format, and confirms Marcy Carmack has been subscribed since 2020 (tell her to check Junk) — this may be the real explanation for her "I never get the teaser" complaint, not a sending problem. Marcy's gift guide is confirmed out of Dec 6, pushed to Dec 14; Judy will try to remove the already-scheduled teaser from the Sunday blast and wants to talk to John about how to move forward (#776) — open, needs a conversation, not an email reply.
+
+**Dec 4 morning update (EMAIL_LOG #760-772):** Fabrizio's Potawatomi piece arrived complete and ready to build (#764: full text + 4 photos); Sig's wording edits (cut the "direct reaction" sentence in para 2, "pressured"→"guided" in para 3) are confirmed by John and Judy (#772-774) — still holding on Judy/Fabrizio confirming the separate "tribes that some of the exhibit's showcases" missing-word fix before building. Minnie Marie Hayes confirmed her byline as "MMMHayes" (#762). Christophe Lagrange's story text is still not in hand (cover + his own Drive photos are, via #760/#761).
 
 Skeleton rebuilt Dec 2 to match Judy's official schedule. **Superseded again Dec 3 morning** by a fast-moving round of emails (`1a23b9d0a1d7ed7d`, `1a23c5e7c1ed8cf4`, `1a23c9dc17662628` — EMAIL_LOG #751/#754/#756): Kipper Lance asked for another week on the Georgian Society piece, so Judy is substituting Christophe Legrande/Lagrande's gourmet-shop story (not yet sent — due "tomorrow," Dec 4) into the #2 slot. Christophe's content is **not yet in hand**, so the nav chain/homepage below has not been rebuilt for this — do that once his story arrives. Jill Lowe and Francesco's "A Soup in Winter" are now confirmed for Dec 13 (Jill) / "next week" (Francesco, presumably Dec 13). 1301 Astor Street is also postponed, explicitly tied to the 2027 ad-plan launch Judy wants to discuss. Sig's Suzette Gala remains moved to Dec 13.
 
@@ -66,8 +68,8 @@ Nav chain order (hero → last):
 - **Christophe Legrande/Lagrange gourmet shop** (Judy, replacing Kipper, see update above) — cover photo + his own Drive-linked photos in hand (#760/#761); story text still not received, due from Judy.
 - **Irish Georgian Society Dinner (Kipper Lance)** — out of Dec 6 as of Dec 3 (#756); no new date given. Remove from the skeleton below next time it's touched.
 - **Jane Addams Hull-House Museum** (Drake Boehm) — not received; due to John by Friday Dec 5 (Judy asked for email format, photos in the same email, captions inline).
-- **Aimee Laberge, Ottawa** (via Ana) — Ana has the article; not yet forwarded to John. New author: no bio/anchor. Cover photo choice open (#770): `IMG_1325.jpeg` vs. an unspecified museum photo — awaiting John's pick.
-- **Minnie Marie Hayes, History of Tea** (via Ana) — byline confirmed "MMMHayes" (#762); bio still pending from Judy; no stub built yet.
+- **Aimee Laberge, Ottawa** — complete: full text, cover (`IMG_1325.jpeg`, confirmed #779), 8 numbered photos, bio (#777), all in hand direct from Ana (#781). Ready to build.
+- **Minnie Marie Hayes, History of Tea** — complete: full text, cover, 32 numbered photos, in hand direct from Ana (#782). Byline confirmed "MMMHayes" (#762); bio still pending from Judy. High photo count — do the sequential placement check (mistake #31) after building.
 - **Marcy's gift guide — OUT of Dec 6, pushed to Dec 14** (#767, #771). Remove from the skeleton below next time it's touched.
 - **Marcy's Picks** — story and photos due Thu Dec 3 (#732); blast photo and teaser already in hand.
 - **Victoria's December Astrochart** — corrected file in hand Dec 3 (#758, `DEC 2026 CCM.docx`); `daily-star-december` still holds the November page (runs out Dec 5) — not yet built.
@@ -83,7 +85,7 @@ Nav chain order (hero → last):
 - **Breakthrough Ball and 1301 Astor Street** — Dec 13 items, not Dec 6; 1301 Astor explicitly tied to the 2027 ad-plan launch Judy wants to discuss with John (#751) — no stubs built.
 - **Sig's Suzette Gala** — confirmed moved to Dec 13 (Sig's Dec 1 reply, Judy's Dec 2 "Schedule" reply, `1a2360eaaf13fe31`): she needs another week for credits and a proper essay.
 - **Francesco's AI illustrations question** (#678) — still unanswered by Judy.
-- **Marcy's teaser complaint** (#757, `1a23cbc13ccc6ba1`) — she says she never receives the homepage teasers Judy asks her for. Not investigated yet; needs John's input on who's supposed to send them.
+- **Marcy's teaser complaint** (#757) — likely explained by #778: Joe says she's been subscribed to the blast since 2020, suggests she check her Junk folder. Not fully confirmed; tell Marcy and see if that resolves it.
 - **Victoria's December Astrochart** — corrected file in hand (#758, `DEC 2026 CCM.docx`), not yet built into `daily-star-december`.
 
 ## Articles
@@ -91,14 +93,15 @@ Nav chain order (hero → last):
 | Slug | Title | Author | HTML | Photos | Notes |
 |------|-------|--------|------|--------|-------|
 | david-sweet-geoffrey-baer | WTTW Mainstay Explores Northern Suburbs in New Show | David A. F. Sweet | Placeholder | 1 of 3 | Docx + 3 captioned photos in hand (`1a22982bbafecf9a`); "premieres" fix (#729) to apply at build. |
-| aimee-laberge-ottawa | Ottawa | Aimee Laberge | Placeholder | — | No bio |
+| aimee-laberge-ottawa | Ottawa | Aimee Laberge | Placeholder | cover + 8 | Full text, cover, 8 photos, bio all in hand (#781, #777); ready to build |
 | hyde-park-school-of-dance | Hyde Park School of Dance Performance | Judy Carmack Bross | Placeholder | cover | `Toys MM .jpeg`; text/photos with Annie |
 | auditorium-gala | The Auditorium Gala | Judy Carmack Bross | Placeholder | cover | `Jared Dixon, Rod Dixon.jpeg`; text/photos with Emma |
 | fabrizio-potawatomi | The Potawatomi Tribe's New Display Case at the Field Museum | Fabrizio E. Paco | Placeholder | cover + 4 | Text and 4 photos in hand (#677); build next alongside David Sweet |
 | christophe-legrande | Christophe Legrande: New Gourmet Shop | Judy Carmack Bross | Placeholder | — | Spelling discrepancy, see Blockers |
 | irish-georgian-society-dinner | Irish Georgian Society Dinner | Kipper Lance | Placeholder | — | New author, no bio |
 | drake-boehm-jane-addams | Jane Addams Hull-House Museum | Drake Boehm | Placeholder | — | Due Fri Dec 5 |
-| marcy-gift-guide | Marcy's Picks | Marcy Carmack | Placeholder | blast | `IMG_1724.JPG`; story due Dec 3 |
+| marcy-gift-guide | Marcy's Picks | Marcy Carmack | — | — | **OUT of Dec 6**, pushed to Dec 14 (#771, #775); remove from skeleton |
+| minnie-marie-hayes-tea | How Tea Changed the World | Minnie Marie Hayes | Not built | cover + 32 | Full text, cover, 32 photos in hand (#782); byline "MMMHayes"; bio pending; no stub yet |
 | datebook | DateBook | Annie Delfosse | Copied | — | Title Dec 6 |
 | daily-star-december | Astrochart | Victoria Martin | Copied | — | November page as placeholder until Victoria's December file |
 
@@ -108,10 +111,12 @@ Nav chain order (hero → last):
 - fabrizio-potawatomi: 1a2157f3af81f75c, 1a215804b5c06d78, 1a22fba430fca7f2
 - hyde-park-school-of-dance: 1a231c762f7dfc5e (cover)
 - auditorium-gala: 1a233daea902178c (cover)
-- marcy-gift-guide: 1a231e7604ba257f (blast photo, teaser)
+- marcy-gift-guide: 1a231e7604ba257f (blast photo, teaser) — out of Dec 6, see Dec 14
+- aimee-laberge-ottawa: 1a2423104f9d5a59 (article, cover, 8 photos), 1a241ab4736c73b9 (bio)
+- minnie-marie-hayes-tea: 1a2427ba20eddc81 (article, cover, 32 photos)
 
 ## Notes
 
 - Nov 29 moved to Past Editions with a landing page (done Dec 1); Oct 25 dropped from the homepage.
 - Homepage teasers are prep placeholders; rewrite each when the article is built (#60).
-- Build order: David Sweet and Fabrizio's pieces are both fully in hand — build these first.
+- Build order: David Sweet, Fabrizio (pending the one wording confirmation), Aimee Laberge, and Minnie Marie Hayes are all fully in hand — build these first.
