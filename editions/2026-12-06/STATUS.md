@@ -1,6 +1,8 @@
 # December 6, 2026 Edition — Status
 
-_Updated: 2026-12-03_
+_Updated: 2026-12-04_
+
+**Dec 4 morning update (EMAIL_LOG #760-772):** Marcy Carmack's gift guide **drops out of Dec 6** — she couldn't finish it overnight and is pushing to Dec 14 (#767, #771). Christophe Lagrange's story is still not in hand (cover photo + his own Drive photos are, via #760/#761), still due from Judy. Fabrizio's Potawatomi piece arrived complete and ready to build (#764: full text + 4 photos), but Sig has suggested specific wording edits (#772: cut the "direct reaction" sentence in para 2, "pressured"→"guided" in para 3) that need John's sign-off before building. Minnie Marie Hayes confirmed her byline as "MMMHayes" (#762). Judy is asking John to pick between two cover photo options for the Aimee Laberge article (#770, `IMG_1325.jpeg` vs. an unspecified museum photo) — unresolved.
 
 Skeleton rebuilt Dec 2 to match Judy's official schedule. **Superseded again Dec 3 morning** by a fast-moving round of emails (`1a23b9d0a1d7ed7d`, `1a23c5e7c1ed8cf4`, `1a23c9dc17662628` — EMAIL_LOG #751/#754/#756): Kipper Lance asked for another week on the Georgian Society piece, so Judy is substituting Christophe Legrande/Lagrande's gourmet-shop story (not yet sent — due "tomorrow," Dec 4) into the #2 slot. Christophe's content is **not yet in hand**, so the nav chain/homepage below has not been rebuilt for this — do that once his story arrives. Jill Lowe and Francesco's "A Soup in Winter" are now confirmed for Dec 13 (Jill) / "next week" (Francesco, presumably Dec 13). 1301 Astor Street is also postponed, explicitly tied to the 2027 ad-plan launch Judy wants to discuss. Sig's Suzette Gala remains moved to Dec 13.
 
@@ -60,11 +62,13 @@ Nav chain order (hero → last):
 
 - **Hyde Park School of Dance Performance** (Judy, via Annie) — text and photos with Annie; not yet forwarded to John.
 - **The Auditorium Gala** (Judy, via Emma) — text and photos with Emma; not yet forwarded to John. Cover `Jared Dixon, Rod Dixon.jpeg` in hand.
-- **Fabrizio's Potawatomi piece** — text and 4 photos already in hand from Nov 25 (#677); cover with caption in hand (#735). Just needs building.
-- **Christophe Legrande** (Judy, via Annie) — not received.
-- **Irish Georgian Society Dinner** (Kipper Lance, via Emma) — not received. New author: no about.html bio or anchor; byline link dead until added.
+- **Fabrizio's Potawatomi piece** — final complete text + 4 photos in hand direct from Fabrizio (#764, Dec 3), superseding the Nov 25 version (#677); cover with caption also in hand (#735). Sig has suggested wording edits (#772) not yet confirmed by John — hold before building.
+- **Christophe Legrande/Lagrange gourmet shop** (Judy, replacing Kipper, see update above) — cover photo + his own Drive-linked photos in hand (#760/#761); story text still not received, due from Judy.
+- **Irish Georgian Society Dinner (Kipper Lance)** — out of Dec 6 as of Dec 3 (#756); no new date given. Remove from the skeleton below next time it's touched.
 - **Jane Addams Hull-House Museum** (Drake Boehm) — not received; due to John by Friday Dec 5 (Judy asked for email format, photos in the same email, captions inline).
-- **Aimee Laberge, Ottawa** (via Ana) — Ana has the article; not yet forwarded to John. New author: no bio/anchor.
+- **Aimee Laberge, Ottawa** (via Ana) — Ana has the article; not yet forwarded to John. New author: no bio/anchor. Cover photo choice open (#770): `IMG_1325.jpeg` vs. an unspecified museum photo — awaiting John's pick.
+- **Minnie Marie Hayes, History of Tea** (via Ana) — byline confirmed "MMMHayes" (#762); bio still pending from Judy; no stub built yet.
+- **Marcy's gift guide — OUT of Dec 6, pushed to Dec 14** (#767, #771). Remove from the skeleton below next time it's touched.
 - **Marcy's Picks** — story and photos due Thu Dec 3 (#732); blast photo and teaser already in hand.
 - **Victoria's December Astrochart** — corrected file in hand Dec 3 (#758, `DEC 2026 CCM.docx`); `daily-star-december` still holds the November page (runs out Dec 5) — not yet built.
 - **Annie's DateBook update** — copied forward from Nov 29; no December additions yet. The copied page still carries a full November month block (`edition_checks.py` flags it) with several ongoing multi-week listings inside it (Theater of the Mind through Dec 27, Abbott Pattison through Jan 3, Holiday Magic, A Revolution of Values through Jan 3) that should move into the December block rather than be deleted outright &mdash; needs a curation pass, not a mechanical prune. Left as-is pending Annie's update.
