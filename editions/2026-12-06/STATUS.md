@@ -25,7 +25,7 @@ All four titles above were corrected from their internal working titles to the c
 | hyde-park-school-of-dance | Hyde Park School of Dance: The Nutcracker Adventure | Judy Carmack Bross | ✓ Ready | 12 photos, explicit placement + one caption (Amber Echols) from Annie. |
 | auditorium-gala | The Auditorium's 2026 Gala: A Landmark's Impact Celebrated | Judy Carmack Bross | ✓ Ready | 16 photos from Google Drive (Emma), all individually captioned; removed one duplicate (photo 1 = existing cover, byte-identical). |
 | fabrizio-potawatomi | The Potawatomi Tribe's New Display Case at the Field Museum | Fabrizio E. Paco | ✓ Ready | Sig's 3 wording edits applied; "tribes represented in" fix applied as an editorial change (John, Dec 4) — no follow-up with Fabrizio needed. |
-| christophe-legrande | Christophe's Fine Foods Opened This Week in Lincoln Park | Judy Carmack Bross | ✓ Ready | Docx (Judy's own draft, Emma never responded) + 9 photos (cover attachment + 8 from his Drive folder, excluding 2 PR PDFs and a promotional invite graphic). Title corrected from "Christophe Legrande: New Gourmet Shop." |
+| christophe-legrande | Christophe's Fine Foods Opened This Week in Lincoln Park | Judy Carmack Bross | ✓ Ready | Docx (Judy's own draft, Emma never responded) + 9 photos (cover attachment + 8 from his Drive folder, excluding 2 PR PDFs and a promotional invite graphic). Title corrected from "Christophe Legrande: New Gourmet Shop." Garbled sentence replaced with Judy's supplied text (Dec 5, #803). Homepage card crop fixed — `object-position: center 15%` (Judy flagged his face was cut off, confirmed via card_crops.py). |
 | drake-boehm-jane-addams | Jane Addams Hull House Museum Hosts Book Launch, Celebrating the Legacy of the Hull House Theater | Drake Boehm | ✓ Ready | Cover + 7 photos, all attached directly, explicit captions. This piece came from `dboeh@uic.edu`, not his usual `drakeboehm@icloud.com` — keep watching both (John, Dec 5: keep the icloud address, don't replace it). Title corrected from "Jane Addams Hull-House Museum." |
 | minnie-marie-hayes-tea | How Tea Changed the World | MinnieMarie Mitchell Hayes | ✓ Ready | 32 photos (several side-by-side groupings) + bio. New slug, inserted in the slot vacated by Marcy. |
 | datebook | DateBook | Annie Delfosse | Copied | Carries a stale November month block — needs Annie's December update + curation pass (several listings run into December, not a mechanical prune). |
@@ -41,8 +41,13 @@ See `future-articles.html` for full detail:
 ## Things to flag, not fix silently
 
 Contributor text kept verbatim per house rule — these read as likely typos but weren't corrected:
-- Christophe's piece: "vacant 711" / "coolers at the 711" (probably means 7-Eleven) and "Noting that his that the shop at the nexus..." (garbled clause) — both in Judy's own docx draft.
+- Christophe's piece: "vacant 711" / "coolers at the 711" (probably means 7-Eleven) — still as-written, pending Judy's call.
 - Drake's piece: "Jane Addam's bedroom" (missing the final s — should likely be "Jane Addams's" or "Jane Addams'").
+
+**Resolved Dec 5 (from Judy's reply, #803):**
+- The garbled "Noting that his that the shop..." sentence in Christophe's piece — replaced with Judy's own supplied wording.
+- Christophe's homepage card photo cropped off his face at desktop/tablet widths — fixed with `object-position: center 15%`, verified via `card_crops.py` contact sheet.
+- Also found and fixed separately: David Sweet's and Fabrizio's homepage teasers were still showing the stale "Coming in the December 6, 2026 edition" placeholder (mistake #60) — missed in the first build pass, caught when John reported "Fabrizio's article is not laid out."
 
 ## Notes
 
