@@ -26,7 +26,7 @@ All four titles above were corrected from their internal working titles to the c
 | auditorium-gala | The Auditorium's 2026 Gala: A Landmark's Impact Celebrated | Judy Carmack Bross | ✓ Ready | 16 photos from Google Drive (Emma), all individually captioned; removed one duplicate (photo 1 = existing cover, byte-identical). |
 | fabrizio-potawatomi | The Potawatomi Tribe's New Display Case at the Field Museum | Fabrizio E. Paco | ✓ Ready | Sig's 3 wording edits applied; "tribes represented in" fix applied as an editorial change (John, Dec 4) — no follow-up with Fabrizio needed. |
 | christophe-legrande | Christophe's Fine Foods Opened This Week in Lincoln Park | Judy Carmack Bross | ✓ Ready | Docx (Judy's own draft, Emma never responded) + 9 photos (cover attachment + 8 from his Drive folder, excluding 2 PR PDFs and a promotional invite graphic). Title corrected from "Christophe Legrande: New Gourmet Shop." |
-| drake-boehm-jane-addams | Jane Addams Hull House Museum Hosts Book Launch, Celebrating the Legacy of the Hull House Theater | Drake Boehm | ✓ Ready | Cover + 7 photos, all attached directly, explicit captions. Sent from `dboeh@uic.edu`, not the `drakeboehm@icloud.com` address previously tracked — update contact lists. Title corrected from "Jane Addams Hull-House Museum." |
+| drake-boehm-jane-addams | Jane Addams Hull House Museum Hosts Book Launch, Celebrating the Legacy of the Hull House Theater | Drake Boehm | ✓ Ready | Cover + 7 photos, all attached directly, explicit captions. This piece came from `dboeh@uic.edu`, not his usual `drakeboehm@icloud.com` — keep watching both (John, Dec 5: keep the icloud address, don't replace it). Title corrected from "Jane Addams Hull-House Museum." |
 | minnie-marie-hayes-tea | How Tea Changed the World | MinnieMarie Mitchell Hayes | ✓ Ready | 32 photos (several side-by-side groupings) + bio. New slug, inserted in the slot vacated by Marcy. |
 | datebook | DateBook | Annie Delfosse | Copied | Carries a stale November month block — needs Annie's December update + curation pass (several listings run into December, not a mechanical prune). |
 | daily-star-december | Astrochart | Victoria Martin | ✓ Built | 29 day sections, Dec 6, 2026 – Jan 3, 2027, plus December/January highlights. |
@@ -48,7 +48,7 @@ Contributor text kept verbatim per house rule — these read as likely typos but
 
 - Nov 29 moved to Past Editions with a landing page; Oct 25 dropped from the homepage.
 - Homepage teasers rewritten for all 8 Ready articles (mistake #60).
-- `dboeh@uic.edu` should replace/supplement `drakeboehm@icloud.com` in Tier-1 contributor address lists going forward.
+- Watch both `drakeboehm@icloud.com` (kept, per John) and `dboeh@uic.edu` (this piece's sender) for Drake going forward — don't drop the icloud address.
 - Next steps before `/stage`: get Annie's December DateBook update, do a `source_audit.py` pass against each article's logged message IDs, run `card_crops.py` to check homepage card framing on the new photos.
 
 ## Sources
