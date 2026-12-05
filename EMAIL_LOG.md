@@ -2316,3 +2316,7 @@ No reply yet from Annie on the December DateBook request (#802). No new mail fro
 | 807 | Dec 5 1:39 PM ET | Annie Delfosse (`1a247811945d9389`), reply to Judy's DateBook ask (#802) | "I can send a few over!" — confirms December DateBook content is coming, but nothing attached yet. | 🔁 awaiting the actual events |
 
 No other new mail. No texts from Judy, Sig, or the Judy+Emma group.
+
+| # | Date | From | Item | Status |
+|---|---|---|---|---|
+| 808 | Dec 5 | Code (John: "Do the stats for the editors' page, and build it") | Force-refreshed `editors/dashboard.html` (`gh workflow run "Refresh Editors Dashboard" --ref actions`, run `47556182663`, ~2.5 min, editors `f22b715d`). Verified via the committed file (not the live 401-gated URL, per #749's convention) that all 8 Dec 6 slugs are present with 9 Ready badges. | ✅ dashboard rebuilt |
