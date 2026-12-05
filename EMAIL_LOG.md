@@ -2235,3 +2235,12 @@ No magazine mail or texts since 9:08 PM. One unrelated tier-2 hit (Paul Bartlett
 ### Check — 2026-12-04 22:16 ET (John: "check"; branch dev2; Gmail after:2026/12/04 compared to internalDate; texts from Judy, Sig and the Judy+Emma group: none; cutoff epoch 1796438784; this check's start epoch 1796440577)
 
 No magazine mail or texts since 9:46 PM.
+
+### Check — 2026-12-05 07:03 ET (Automated cloud routine, scheduled "Dec 6 edition check — 7:00 AM ET"; Gmail-only, no text/iMessage access in this environment; branch dev2; Gmail after:2026/12/04 compared to internalDate; cutoff epoch 1796440577; this check's start epoch 1796472213)
+
+| # | Date | From | Item | Status |
+|---|---|---|---|---|
+| 793 | Dec 5 3:29/3:31 AM ET | Annie Delfosse (`1a24552d66accc95`/`1a24554a501d0024`) to Judy, John | **Full Hyde Park School of Dance article text has arrived** — "Hyde Park School of Dance: The Nutcracker Adventure" by Judy Carmack Bross, complete text with 12 numbered photo attachments (only the Amber Echols headshot has an explicit caption; the rest are placement labels per Annie's note "only one photo has a caption unless I missed them!"). | 🔁 reported, not built — needs a local session to build (no attachment access here) |
+| 794 | Dec 5 3:33 AM ET | Annie Delfosse (`1a2455667615fa46`) to Judy, John | Reply on the Dec 2 schedule thread: "I don't see the Lagrande article - can you send again?" — confirms Christophe's story text still has not reached Annie or John. | 🔁 still awaiting Christophe's story text |
+
+No new mail from Christophe, Emma Muhleman, or Drake Boehm since the cutoff — Auditorium Gala, Drake's Jane Addams piece, and Christophe's story text remain outstanding. No iMessage/text check performed (not available in this environment).
