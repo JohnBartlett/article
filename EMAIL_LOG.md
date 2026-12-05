@@ -2226,3 +2226,7 @@ No magazine mail or texts since 6:08 PM.
 ### Check — 2026-12-04 21:46 ET (John: "check"; branch dev2; Gmail after:2026/12/04 compared to internalDate; texts from Judy, Sig and the Judy+Emma group: none; cutoff epoch 1796436494; this check's start epoch 1796438784)
 
 No magazine mail or texts since 9:08 PM. One unrelated tier-2 hit (Paul Bartlett fwd re: Uber security) — personal, not magazine business, skipped.
+
+| # | Date | From | Item | Status |
+|---|---|---|---|---|
+| 791 | Dec 4 | Code (John: "We don't need to follow up with Fabrizio, as we can just make the changes as editorial changes") | Applied the "tribes represented in" fix to fabrizio-potawatomi/index.html as an editorial change, no confirmation needed from Fabrizio. Closes the open item from #788/#789. | ✅ applied; STATUS.md updated |

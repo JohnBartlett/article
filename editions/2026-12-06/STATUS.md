@@ -15,7 +15,7 @@ _Updated: 2026-12-04 night (build session)_
 2. `aimee-laberge-ottawa` — Three Days at the Museum: Building Trust, Bridging Worlds in Canada's Capital — **Ready**
 3. `hyde-park-school-of-dance` — Hyde Park School of Dance Performance — placeholder text, cover photo in hand
 4. `auditorium-gala` — The Auditorium Gala — placeholder text, cover photo in hand
-5. `fabrizio-potawatomi` — The Potawatomi Tribe's New Display Case at the Field Museum — **Ready** (one open wording question, see Blockers)
+5. `fabrizio-potawatomi` — The Potawatomi Tribe's New Display Case at the Field Museum — **Ready**
 6. `christophe-legrande` — Christophe Legrande/Lagrange: New Gourmet Shop — no text yet, cover + his own photos in hand
 7. `drake-boehm-jane-addams` — Jane Addams Hull-House Museum — not received
 8. `minnie-marie-hayes-tea` — How Tea Changed the World — **Ready**
@@ -28,7 +28,7 @@ _Updated: 2026-12-04 night (build session)_
 |------|-------|--------|--------|-------|
 | david-sweet-geoffrey-baer | WTTW Mainstay Explores Northern Suburbs in New Show | David A. F. Sweet | ✓ Ready | Built from docx + 3 captioned photos; "premieres" fix applied; embedded trailer link recovered from docx hyperlink. |
 | aimee-laberge-ottawa | Three Days at the Museum: Building Trust, Bridging Worlds in Canada's Capital | Aimée Laberge | ✓ Ready | Built from full text + 24 numbered photos (8 attached, 16 fetched from Google Drive) + bio. Title corrected from "Ottawa." about.html bio added. |
-| fabrizio-potawatomi | The Potawatomi Tribe's New Display Case at the Field Museum | Fabrizio E. Paco | ✓ Ready | Built with Sig's 3 wording edits applied. One open item: see Blockers. |
+| fabrizio-potawatomi | The Potawatomi Tribe's New Display Case at the Field Museum | Fabrizio E. Paco | ✓ Ready | Built with Sig's 3 wording edits applied, plus John's editorial fix for the missing-word sentence ("tribes represented in"). |
 | minnie-marie-hayes-tea | How Tea Changed the World | MinnieMarie Mitchell Hayes | ✓ Ready | Built from full text + 32 numbered photos (several side-by-side groupings) + bio (trimmed per Judy's "shave what you want"). about.html bio added. New slug, inserted in the slot vacated by Marcy. |
 | hyde-park-school-of-dance | Hyde Park School of Dance Performance | Judy Carmack Bross | Placeholder | Text/photos with Annie, not yet forwarded to John. Cover `Toys MM .jpeg` in hand. |
 | auditorium-gala | The Auditorium Gala | Judy Carmack Bross | Placeholder | Text/photos with Emma, not yet forwarded to John. Cover `Jared Dixon, Rod Dixon.jpeg` in hand. |
@@ -46,7 +46,7 @@ See `future-articles.html` for full detail:
 
 ## Blockers
 
-- **Fabrizio's missing-word question is still unanswered.** His "corrected version" (#788) applied Sig's three edits but left "the Indigenous tribes that some of the exhibit's showcases" exactly as before, no comment either way. The published sentence uses his verbatim (ungrammatical) text — needs a direct, specific follow-up, then a one-sentence patch once he answers.
+- **Resolved as an editorial change, no follow-up needed with Fabrizio** (John, Dec 4): the sentence now reads "the Indigenous tribes represented in some of the exhibit's showcases" — John's guessed fix, applied directly rather than waiting on Fabrizio to confirm.
 - **Christophe Legrande / Lagrange spelling** — inconsistent across Judy's emails. Ask once his story text arrives.
 - **Annie's DateBook** — needs her December update; current page still carries a November month block `edition_checks.py` flags every run.
 - **Francesco's AI-illustrations question** (#678) — still unanswered by Judy; moot for Dec 6, relevant whenever his piece runs.
