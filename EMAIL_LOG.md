@@ -2275,3 +2275,14 @@ Confirms #797 and #798, no further new mail. **All four remaining Dec 6 articles
 |---|---|---|---|---|
 | 799 | Dec 5 | Code (built all 4 remaining articles: Hyde Park, Auditorium Gala, Christophe's, Drake's Jane Addams piece) | All 8 active Dec 6 articles now Ready; 4 titles corrected from working titles to source titles (Hyde Park, Auditorium, Christophe's, Drake's); dev2 redeployed and verified live. | ✅ edition complete |
 | 800 | Dec 5 | John → Judy, cc Sig (`1a246d83f0fc9d06`, SENT via gmail_api.py; John: "send it") | "December 6 Edition — Status Update" with dev2 link (https://article-dev2.vercel.app), status table (8 Ready, Marcy/Kipper held), and 4 flagged issues: corrected titles, Christophe's garbled sentence, Drake's "Jane Addam's" typo, Drake's new sending address (dboeh@uic.edu, keeping icloud per John). | ✅ sent |
+
+### Check — 2026-12-05 11:03 ET (Automated cloud routine, scheduled "Dec 6 edition check — 11:00 AM ET"; Gmail-only, no text/iMessage access in this environment; branch dev2; searched from:judycbross@aol.com, judycbross@icloud.com, christophe@christophesfinefoods.com, aedelfosse1@gmail.com, emuhl2@uic.edu, muhlemane2@gmail.com, drakeboehm@icloud.com, dboeh@uic.edu after the cutoff; cutoff epoch 1796482969; this check's start epoch 1796486639)
+
+Per STATUS.md, all 8 Dec 6 articles are already built and verified Ready as of the Dec 5 local session (#799/#800) — nothing outstanding to flag as "still missing." Two new items turned up since the cutoff, both informational only:
+
+| # | Date | From | Item | Status |
+|---|---|---|---|---|
+| 801 | Dec 5 10:10 AM ET | Emma Muhleman (`1a246c1e5e2680ea`) to Judy, John | Emma's own version of the Christophe's Fine Foods story has now arrived (after the article was already built from Judy's docx draft, #797/#799) — same text, plus 11 numbered Google Drive photo links with explicit `Photo N` placement markers embedded in the body (cover + photos 2–11). Not needed to build (already Ready) but kept in case placement/photo selection should be reconciled against Emma's version later. | 🔁 reported only — article already built and Ready; no action taken here |
+| 802 | Dec 5 10:29 AM ET | Judy (`1a246d31a95743f9`) to Annie Delfosse, cc John | Judy asks Annie for any December DateBook additions for the Dec 6 issue — this is the outreach STATUS.md flagged as still needed (stale November month block). No reply from Annie yet as of this check. | 🔁 awaiting Annie's reply |
+
+No new mail from Christophe, Fabrizio, or Drake since the cutoff. No iMessage/text check performed (not available in this environment).
