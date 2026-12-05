@@ -6,10 +6,5 @@
   "popup_articles_added": [],
   "new_authors_needing_bios": [],
   "new_writer_cards_added": [],
-  "stale_datebook_months": [
-    {
-      "edition": "2026-12-06",
-      "month": "November"
-    }
-  ]
+  "stale_datebook_months": []
 }
