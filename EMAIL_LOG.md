@@ -2308,3 +2308,11 @@ No reply yet from Annie on the December DateBook request (#802). No new mail fro
 | 804 | Dec 5 | Code (John: "Fabrizio's article is not laid out.") | Found and fixed: David Sweet's and Fabrizio's homepage teasers still showed the stale "Coming in the December 6, 2026 edition" placeholder, missed in the first build pass — this is what read as "not laid out." Rewrote both teasers. | ✅ fixed |
 | 805 | Dec 5 | Code (applying #803, Judy's reply) | Applied both of Judy's requested fixes to christophe-legrande: (1) replaced the garbled sentence with her supplied text; (2) fixed the homepage card crop that cut off his face, via `object-position: center 15%` (verified with `card_crops.py`). Redeployed dev2, confirmed both live. | ✅ applied; closes #803 |
 | 806 | Dec 5 | John → Judy, cc Sig (`1a2478a9f4c2eb74`, SENT via Gmail connector; John: "Yes, reply to Judy") | Confirmed both fixes live: sentence replaced with her wording, cover photo no longer cuts off Christophe's face. | ✅ sent |
+
+### Check — 2026-12-05 13:50 ET (John: "check"; branch dev2; Gmail after:2026/12/05 compared to internalDate; texts from Judy, Sig and the Judy+Emma group: none; cutoff epoch 1796493823; this check's start epoch 1796496619)
+
+| # | Date | From | Item | Status |
+|---|---|---|---|---|
+| 807 | Dec 5 1:39 PM ET | Annie Delfosse (`1a247811945d9389`), reply to Judy's DateBook ask (#802) | "I can send a few over!" — confirms December DateBook content is coming, but nothing attached yet. | 🔁 awaiting the actual events |
+
+No other new mail. No texts from Judy, Sig, or the Judy+Emma group.
