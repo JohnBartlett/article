@@ -2302,3 +2302,8 @@ Per STATUS.md, all 8 Dec 6 articles remain built and verified Ready (Dec 5 local
 Separately, a reply from Judy at 12:39 PM ET in an unrelated thread ("Osculation for Dec 13," from Jill Lowe) confirms receipt of Jill Lowe's piece for the **Dec 13** edition — out of scope for Dec 6, noted only for completeness.
 
 No reply yet from Annie on the December DateBook request (#802). No new mail from Christophe, Fabrizio, Emma (re: Auditorium/Hyde Park), or Drake since the cutoff. No iMessage/text check performed (not available in this environment).
+
+| # | Date | From | Item | Status |
+|---|---|---|---|---|
+| 804 | Dec 5 | Code (John: "Fabrizio's article is not laid out.") | Found and fixed: David Sweet's and Fabrizio's homepage teasers still showed the stale "Coming in the December 6, 2026 edition" placeholder, missed in the first build pass — this is what read as "not laid out." Rewrote both teasers. | ✅ fixed |
+| 805 | Dec 5 | Code (applying #803, Judy's reply) | Applied both of Judy's requested fixes to christophe-legrande: (1) replaced the garbled sentence with her supplied text; (2) fixed the homepage card crop that cut off his face, via `object-position: center 15%` (verified with `card_crops.py`). Redeployed dev2, confirmed both live. | ✅ applied; closes #803 |
