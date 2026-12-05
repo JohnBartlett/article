@@ -2270,3 +2270,8 @@ Hyde Park (Annie, #793) and Drake's piece (#796) are unchanged since previously 
 ### Check — 2026-12-05 10:02 ET (John: "check"; branch dev2; confirmed #797/#798 from the 10:00 AM cloud routine against Gmail directly; texts from Judy, Sig and the Judy+Emma group: none; cutoff epoch 1796483016; this check's start epoch 1796482969)
 
 Confirms #797 and #798, no further new mail. **All four remaining Dec 6 articles are now fully in hand: Hyde Park (#793), Drake/Jane Addams (#796), Christophe (#797), Auditorium Gala (#798).** Building now in this session (local, full attachment/Drive access).
+
+| # | Date | From | Item | Status |
+|---|---|---|---|---|
+| 799 | Dec 5 | Code (built all 4 remaining articles: Hyde Park, Auditorium Gala, Christophe's, Drake's Jane Addams piece) | All 8 active Dec 6 articles now Ready; 4 titles corrected from working titles to source titles (Hyde Park, Auditorium, Christophe's, Drake's); dev2 redeployed and verified live. | ✅ edition complete |
+| 800 | Dec 5 | John → Judy, cc Sig (`1a246d83f0fc9d06`, SENT via gmail_api.py; John: "send it") | "December 6 Edition — Status Update" with dev2 link (https://article-dev2.vercel.app), status table (8 Ready, Marcy/Kipper held), and 4 flagged issues: corrected titles, Christophe's garbled sentence, Drake's "Jane Addam's" typo, Drake's new sending address (dboeh@uic.edu, keeping icloud per John). | ✅ sent |
