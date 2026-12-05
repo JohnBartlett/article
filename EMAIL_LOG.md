@@ -2230,3 +2230,4 @@ No magazine mail or texts since 9:08 PM. One unrelated tier-2 hit (Paul Bartlett
 | # | Date | From | Item | Status |
 |---|---|---|---|---|
 | 791 | Dec 4 | Code (John: "We don't need to follow up with Fabrizio, as we can just make the changes as editorial changes") | Applied the "tribes represented in" fix to fabrizio-potawatomi/index.html as an editorial change, no confirmation needed from Fabrizio. Closes the open item from #788/#789. | ✅ applied; STATUS.md updated |
+| 792 | Dec 4 | John → Judy, cc Sig (`1a2441d0259104eb`, SENT via Gmail connector; John: "send") | "December 6 Edition — Status Update": 5 articles + Astrochart ready; still waiting on Christophe's text, Hyde Park/Auditorium (Annie/Emma), Drake's piece; Kipper and Marcy both out of this edition; Annie's DateBook still needs its December update. | ✅ sent |
