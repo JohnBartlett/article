@@ -1,6 +1,8 @@
 # December 6, 2026 Edition — Status
 
-_Updated: 2026-12-04 evening_
+_Updated: 2026-12-04 night_
+
+**Dec 4 night update (EMAIL_LOG #787-790):** Fabrizio sent a corrected Potawatomi text (#788) applying Sig's three wording edits correctly — but he did **not** address the "tribes that some of the exhibit's showcases" missing-word question at all, left it exactly as before with no comment. That question is still open; needs a direct, specific follow-up to Fabrizio (not just a general "let me know" — he seems to have missed it inside the longer list of changes). Judy also re-confirmed the Minnie Marie Mitchell Hayes byline change (#787), already applied below.
 
 **Dec 4 evening update (EMAIL_LOG #783-786):** Minnie Marie Hayes' byline is **"MinnieMarie Mitchell Hayes"**, not "MMMHayes" as earlier thought — she changed her mind, said 4 names (MMMHayes + full name) would be too much (#783). Her bio text is in hand, to be trimmed as needed. Judy sent Fabrizio Sig's wording edits plus John's "tribes represented in" guess for confirmation (#784) — still waiting on his reply before building. Christophe Lagrange's story is still with Christophe himself for review; not yet in hand (#786).
 
@@ -66,7 +68,7 @@ Nav chain order (hero → last):
 
 - **Hyde Park School of Dance Performance** (Judy, via Annie) — text and photos with Annie; not yet forwarded to John.
 - **The Auditorium Gala** (Judy, via Emma) — text and photos with Emma; not yet forwarded to John. Cover `Jared Dixon, Rod Dixon.jpeg` in hand.
-- **Fabrizio's Potawatomi piece** — final complete text + 4 photos in hand direct from Fabrizio (#764, Dec 3), superseding the Nov 25 version (#677); cover with caption also in hand (#735). Sig has suggested wording edits (#772) not yet confirmed by John — hold before building.
+- **Fabrizio's Potawatomi piece** — corrected text in hand with Sig's edits applied (#788, Dec 4 night), superseding #764; cover with caption also in hand (#735). The separate missing-word question (see Blockers) is still open — hold final build until resolved, or build with the rest of the text and patch that one sentence after.
 - **Christophe Legrande/Lagrange gourmet shop** (Judy, replacing Kipper, see update above) — cover photo + his own Drive-linked photos in hand (#760/#761); story text still not received, due from Judy.
 - **Irish Georgian Society Dinner (Kipper Lance)** — out of Dec 6 as of Dec 3 (#756); no new date given. Remove from the skeleton below next time it's touched.
 - **Jane Addams Hull-House Museum** (Drake Boehm) — not received; due to John by Friday Dec 5 (Judy asked for email format, photos in the same email, captions inline).
@@ -84,7 +86,7 @@ Nav chain order (hero → last):
 - **Christophe's story not yet in hand** (due Dec 4 per #756) — do not rebuild the nav chain/homepage for the #2 slot until it arrives.
 - **Georgian Society Dinner (Kipper Lance)** — out of Dec 6 as of Dec 3 (#756); no new date given. Remove from Dec 6 build once the Dec 6 skeleton is next touched; keep for a future edition.
 - **Minnie Marie Hayes (History of Tea)** — now confirmed for Dec 6, coordinated by Ana (#751); byline "MinnieMarie Mitchell Hayes" (#783), bio in hand; needs a new stub (not yet built — the existing skeleton still only has the Nov 29-era 9 slugs).
-- **Fabrizio's wording edits** — sent to him for confirmation (#784); build only after his reply, since John's "represented in" guess is unconfirmed.
+- **Fabrizio's missing-word question still unanswered** (#788) — his "corrected version" applied Sig's three edits but ignored the "tribes that some of the exhibit's showcases" question entirely. Needs a direct, specific follow-up (he likely missed it reading past the numbered list) before building with any fix to that sentence.
 - **Breakthrough Ball and 1301 Astor Street** — Dec 13 items, not Dec 6; 1301 Astor explicitly tied to the 2027 ad-plan launch Judy wants to discuss with John (#751) — no stubs built.
 - **Sig's Suzette Gala** — confirmed moved to Dec 13 (Sig's Dec 1 reply, Judy's Dec 2 "Schedule" reply, `1a2360eaaf13fe31`): she needs another week for credits and a proper essay.
 - **Francesco's AI illustrations question** (#678) — still unanswered by Judy.

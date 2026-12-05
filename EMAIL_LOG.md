@@ -2213,3 +2213,12 @@ No magazine mail or texts since 6:08 PM.
 | 784 | Dec 4 3:54 PM | Judy → Fabrizio (`1a242d6c857b7466`) | Judy sent Fabrizio Sig's three wording edits plus John's missing-word flag (quoting #774 directly), asking him to confirm the "tribes represented in" guess and told him the piece "shows" the work he put in. | ⏳ awaiting Fabrizio's reply |
 | 785 | Dec 4 3:55 PM | Judy (`1a242d7b68c4bf3e`) | Reply to #778 (Joe's subscribe-link reply): enthusiastic, wants to push readers to share articles and recommend subscribing to friends. | Logged |
 | 786 | Dec 4 3:56 PM | Judy (`1a242d8c4e794a0d`) | Christophe Lagrange's story is still with Christophe for his own review; Judy told him to return it "right away." Still not in hand. | 🔁 still awaiting Christophe's story |
+
+### Check — 2026-12-04 21:08 ET (John: "check"; branch dev2; Gmail after:2026/12/04 compared to internalDate; texts from Judy, Sig and the Judy+Emma group: none; cutoff epoch 1796426520; this check's start epoch 1796436494)
+
+| # | Date | From | Item | Status |
+|---|---|---|---|---|
+| 787 | Dec 4 6:49 PM | Judy fwd Ana Baca (`1a243774539a7a98`) | Forwards Ana's "How Tea Changed the World" article (same as #782) and confirms: "We learned subsequently that she wants to use Minnie Marie Mitchell Hayes. Will you make the change?" | ✅ already applied in #783/STATUS.md |
+| 788 | Dec 4 6:52 PM | Fabrizio Paco (`1a243790202fba17`) | "Here is a corrected version per Judy's feedback!" — applies Sig's three wording edits correctly (direct-reaction sentence cut, "pressured"→"guided," "then" dropped). **Does not address the "tribes that some of the exhibit's showcases" missing-word question at all** — left verbatim, no comment on it. No new photos (text only). | 🔁 missing-word question still open, needs a direct follow-up |
+| 789 | Dec 4 7:14 PM | Reader form (`1a2438d6da0b9f7a`) | Quick Vote: Yes, prod, on "A Closet Looking for a Home" (May 31 edition). | Logged |
+| 790 | Dec 4 7:15 PM | Reader form (`1a2438e9bf5dac23`) | Reader Comment on the same page: "Thanks, Judy. I am reading this for the second time. Marilyn" | Logged |
