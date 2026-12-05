@@ -2,7 +2,7 @@
 
 _Updated: 2026-12-05 (build session — edition complete)_
 
-**All 8 active articles are built and verified Ready**, plus the December Astrochart. `verify_edition.py` and `edition_checks.py` both pass clean (the only remaining flag is unrelated: a stale November DateBook month block — needs Annie's December update, see Notes).
+**All 8 active articles are built and verified Ready**, plus the December Astrochart and DateBook. `verify_edition.py`, `edition_checks.py`, and `content_audit.py` all pass clean — nothing outstanding except the usual pre-`/stage` audit pass.
 
 **Nav chain (hero → last):**
 1. `david-sweet-geoffrey-baer` — WTTW Mainstay Explores Northern Suburbs in New Show — **Ready**
@@ -28,7 +28,7 @@ All four titles above were corrected from their internal working titles to the c
 | christophe-legrande | Christophe's Fine Foods Opened This Week in Lincoln Park | Judy Carmack Bross | ✓ Ready | Docx (Judy's own draft, Emma never responded) + 9 photos (cover attachment + 8 from his Drive folder, excluding 2 PR PDFs and a promotional invite graphic). Title corrected from "Christophe Legrande: New Gourmet Shop." Garbled sentence replaced with Judy's supplied text (Dec 5, #803). Homepage card crop fixed — `object-position: center 15%` (Judy flagged his face was cut off, confirmed via card_crops.py). |
 | drake-boehm-jane-addams | Jane Addams Hull House Museum Hosts Book Launch, Celebrating the Legacy of the Hull House Theater | Drake Boehm | ✓ Ready | Cover + 7 photos, all attached directly, explicit captions. This piece came from `dboeh@uic.edu`, not his usual `drakeboehm@icloud.com` — keep watching both (John, Dec 5: keep the icloud address, don't replace it). Title corrected from "Jane Addams Hull-House Museum." |
 | minnie-marie-hayes-tea | How Tea Changed the World | MinnieMarie Mitchell Hayes | ✓ Ready | 32 photos (several side-by-side groupings) + bio. New slug, inserted in the slot vacated by Marcy. |
-| datebook | DateBook | Annie Delfosse | Copied | Carries a stale November month block — needs Annie's December update + curation pass (several listings run into December, not a mechanical prune). |
+| datebook | DateBook | Annie Delfosse | ✓ Built | November block removed; `Theater of the Mind` and `A Revolution of Values` (both still ongoing) carried forward into December rather than deleted. Added Annie's new December events (Harris Theater x2, Manual Cinema) plus 3 new "Looking Forward to 2027" items (Guarneri Hall, CYSO, Harris Theater gala). Removed 3 single-date December events that had already passed by Dec 6 (FACETS, South Chicago Dance Theatre, Chicago Scots). |
 | daily-star-december | Astrochart | Victoria Martin | ✓ Built | 29 day sections, Dec 6, 2026 – Jan 3, 2027, plus December/January highlights. |
 
 ## Held (removed from this edition)
@@ -54,7 +54,7 @@ Contributor text kept verbatim per house rule — these read as likely typos but
 - Nov 29 moved to Past Editions with a landing page; Oct 25 dropped from the homepage.
 - Homepage teasers rewritten for all 8 Ready articles (mistake #60).
 - Watch both `drakeboehm@icloud.com` (kept, per John) and `dboeh@uic.edu` (this piece's sender) for Drake going forward — don't drop the icloud address.
-- Next steps before `/stage`: get Annie's December DateBook update, do a `source_audit.py` pass against each article's logged message IDs, run `card_crops.py` to check homepage card framing on the new photos.
+- Next steps before `/stage`: do a `source_audit.py` pass against each article's logged message IDs; `card_crops.py` has already caught and fixed one bad crop (Christophe's).
 
 ## Sources
 
