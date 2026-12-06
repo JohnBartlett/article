@@ -1,8 +1,8 @@
 # December 6, 2026 Edition — Status
 
-_Updated: 2026-12-05 (build session — edition complete)_
+_Updated: 2026-12-05 (published to production)_
 
-**All 8 active articles are built and verified Ready**, plus the December Astrochart and DateBook. `verify_edition.py`, `edition_checks.py`, and `content_audit.py` all pass clean — nothing outstanding except the usual pre-`/stage` audit pass.
+**LIVE at https://chicagoclassicmag.com.** Staged to dev, source-audited, published to master, and "edition is live" notification sent to Judy and Sig (cc Emma, Annie, Ana) — all Dec 5, 2026. All 8 active articles plus the December Astrochart and DateBook verified Ready; `verify_edition.py`, `edition_checks.py`, and `content_audit.py` all pass clean.
 
 **Nav chain (hero → last):**
 1. `david-sweet-geoffrey-baer` — WTTW Mainstay Explores Northern Suburbs in New Show — **Ready**
@@ -49,12 +49,22 @@ Contributor text kept verbatim per house rule — these read as likely typos but
 - Christophe's homepage card photo cropped off his face at desktop/tablet widths — fixed with `object-position: center 15%`, verified via `card_crops.py` contact sheet.
 - Also found and fixed separately: David Sweet's and Fabrizio's homepage teasers were still showing the stale "Coming in the December 6, 2026 edition" placeholder (mistake #60) — missed in the first build pass, caught when John reported "Fabrizio's article is not laid out."
 
+**Resolved Dec 5 (source audit pass, before publish):**
+- David Sweet's article was missing italics on 5 show/book titles present in the source docx (*Chicago's Northern Suburbs* x4, *Chicago by Boat*, *The Most Beautiful Places in Chicago*, *10 that Changed America*, *The Great Gatsby* x2) — restored.
+- Hyde Park's duplicate photo (hero = first inline figure, byte-identical) — removed the inline duplicate.
+- Tea article's Bruce Richardson credit block — moved into a proper `<figcaption>`, fixed book-title italics that had been merged into one run including the dividing comma, and reflowed from 5 forced lines to one flowing line.
+- Judy's "chef"/"owner" wording fix in Christophe's piece — applied.
+
+**Resolved Dec 5 (caught during `/stage`/`/publish`, before pushing to production):**
+- A stray `about.html` popup entry for the held "Marcy's Picks" article (dated Dec 6, though held to Dec 14) — removed from dev2, dev, and master.
+- The internal-nav bar was live (uncommented) on `christophe-legrande` and `david-sweet-geoffrey-baer` on dev and in the master merge — an earlier single-file hotfix (`git checkout dev2 -- <file>`) had brought back dev2's whole uncommented-nav state along with the intended fix. Recommented on both branches.
+
 ## Notes
 
 - Nov 29 moved to Past Editions with a landing page; Oct 25 dropped from the homepage.
 - Homepage teasers rewritten for all 8 Ready articles (mistake #60).
 - Watch both `drakeboehm@icloud.com` (kept, per John) and `dboeh@uic.edu` (this piece's sender) for Drake going forward — don't drop the icloud address.
-- Next steps before `/stage`: do a `source_audit.py` pass against each article's logged message IDs; `card_crops.py` has already caught and fixed one bad crop (Christophe's).
+- Pending (not yet John's call): proposed to Judy (#813, Dec 5) giving writers access to their own stats and reader comments — awaiting her reply.
 
 ## Sources
 
