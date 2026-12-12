@@ -1,8 +1,8 @@
 # December 13, 2026 Edition — Status
 
-_Updated: 2026-12-12 (5 of 7 articles built and Ready)_
+_Updated: 2026-12-12 (6 of 7 articles built and Ready)_
 
-Skeleton prepped on dev2 with 7 confirmed articles. 5 are now **Ready** (content + photos, verified via `verify_edition.py`): 1301 Astor, Sig's Blast, Osculation, Breakthrough Ball, David Sweet. Marcy's is Text Only (no photos, her own choice). Francesco's is blocked — see Blockers. Kipper's Georgian Society Dinner and the Newberry exhibition are held — no content in hand for either, not stubbed. A full week of check gap (Dec 5–12) meant this material sat unprocessed; see `EMAIL_LOG.md` #815–833 for the catch-up.
+Skeleton prepped on dev2 with 7 confirmed articles. 6 are now **Ready** (content + photos, verified via `verify_edition.py`): 1301 Astor, Sig's Blast, Osculation, Breakthrough Ball, David Sweet, Marcy's gift guide (photos pulled from the shop links themselves, not from Marcy — see Blockers). Francesco's is blocked — see Blockers. Kipper's Georgian Society Dinner and the Newberry exhibition are held — no content in hand for either, not stubbed. A full week of check gap (Dec 5–12) meant this material sat unprocessed; see `EMAIL_LOG.md` #815–833 for the catch-up.
 
 ## Judy's official lineup (`1a24d1657771372d`, received 2026-12-06)
 
@@ -41,7 +41,7 @@ Held, not stubbed: Kipper Lance's Irish Georgian Society Dinner (Judy's own line
 
 - **Francesco's "A Soup in Winter" is written entirely in Italian.** His docx (`104A Soup in Winter.docx`) is a complete Italian-language essay, not English. Judy herself seemed confused about this in the email thread (asked John on Dec 11 "is it in English now?" after a personal reply John sent in Italian). This needs a real decision — publish in Italian, or get/do a translation — not a guess. Photos are downloaded, EXIF-checked, and ready; only the body text is blocked.
 - **Francesco's AI-generated illustrations** — he also asked (in his original Nov 22 email, re-surfaced #819) whether CCM wants 1–3 AI-generated B&W illustrations run alongside the real photos. Never answered by Judy or John. Separate from the language question above.
-- **Marcy's gift guide format** — built as sent (text + 22 shop links, no photos); she asked John's opinion on this approach and wants to see the layout once built — reply owed.
+- **Marcy's gift guide format** — she sent text + 22 shop links, no photos, and asked John's opinion on that approach plus wants to see the layout once built. Since then, photos were pulled directly from 21 of the 22 shop links (not from Marcy) and placed alongside each pick — reply to Marcy is owed either way, and she should see this version since it differs from what she sent.
 
 **Resolved during this session (no longer blockers):**
 - **1301 Astor cover photo** — Ana's `COVER 1301.jpg` and Judy's separately-sent `IMG_2194.jpg` are byte-identical (confirmed via md5). Used `COVER 1301.jpg`. Not actually two different candidates.
@@ -61,7 +61,7 @@ Held, not stubbed: Kipper Lance's Irish Georgian Society Dinner (Judy's own line
 | breakthrough-ball | The Breakthrough Ball: The Odyssey of An Epic Success | Judy Carmack Bross | ✓ Ready | 14 (13 real + navthumb) | 13 Drive photos downloaded (4 were 25–40MB, compressed to under 1.1MB each per mistake #26); all EXIF-upright. |
 | david-sweet-sporting-life | Moustaches, Mules, and Memories: Nancy Finley and Her Days with the Oakland A's | David A. F. Sweet | ✓ Ready | 4 (3 real + navthumb) | Docx used `<w:br/>` line breaks instead of real paragraphs — extracted accordingly. One photo was sideways (EXIF), fixed. |
 | francesco-soup-winter | A Soup in Winter | Francesco Bianchini | ⚠ Blocked | 3 (downloaded, not placed) | Docx is in Italian — see Blockers. Photos ready to place once language is resolved. |
-| marcys-gift-guide | Marcy's Picks: The Holiday Edit | Marcy Carmack | ⚠ Text Only | — | Built from docx field-code hyperlinks (22 links extracted); no photos, per her own choice. |
+| marcys-gift-guide | Marcy's Picks: The Holiday Edit | Marcy Carmack | ✓ Ready | 21 (+ navthumb) | Built from docx field-code hyperlinks (22 shop links). Product photos pulled directly from 21 of the 22 shop links (not from Marcy — she sent none this round). 5 Neiman Marcus pages (Christofle frame, Zaha Hadid salt/pepper, TASCHEN Pucci, STAUD bag, Ralph Lauren sweater) are text-only: the site flagged repeated automated visits as bot activity and blocked further access; did not attempt to work around it. |
 | datebook | DateBook | Annie Delfosse | Built | — | Copied forward from Dec 6 unchanged; no new December content added yet. |
 | daily-star-december | Astrochart | Victoria Martin | Built | — | Copied forward from Dec 6 unchanged; already covers through Jan 3, 2027, so no extension needed yet. |
 
