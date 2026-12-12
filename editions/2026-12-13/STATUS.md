@@ -1,8 +1,8 @@
 # December 13, 2026 Edition — Status
 
-_Updated: 2026-12-12 (6 of 7 articles built and Ready)_
+_Updated: 2026-12-12 (7 of 7 articles built and Ready)_
 
-Skeleton prepped on dev2 with 7 confirmed articles. 6 are now **Ready** (content + photos, verified via `verify_edition.py`): 1301 Astor, Sig's Blast, Osculation, Breakthrough Ball, David Sweet, Marcy's gift guide (all 22 picks now have a photo — see Blockers for sourcing detail). Francesco's is blocked — see Blockers. Kipper's Georgian Society Dinner and the Newberry exhibition are held — no content in hand for either, not stubbed. A full week of check gap (Dec 5–12) meant this material sat unprocessed; see `EMAIL_LOG.md` #815–833 for the catch-up.
+Skeleton prepped on dev2 with 7 confirmed articles. **All 7 are now Ready** (content + photos, verified via `verify_edition.py`): 1301 Astor, Sig's Blast, Osculation, Breakthrough Ball, David Sweet, Francesco's Soup in Winter (English translation — see Blockers, now resolved), Marcy's gift guide (all 22 picks now have a photo — see Blockers for sourcing detail). Kipper's Georgian Society Dinner and the Newberry exhibition are held — no content in hand for either, not stubbed. A full week of check gap (Dec 5–12) meant this material sat unprocessed; see `EMAIL_LOG.md` #815–833 for the catch-up.
 
 ## Judy's official lineup (`1a24d1657771372d`, received 2026-12-06)
 
@@ -39,7 +39,7 @@ Held, not stubbed: Kipper Lance's Irish Georgian Society Dinner (Judy's own line
 
 ## Blockers
 
-- **Francesco's "A Soup in Winter" is written entirely in Italian.** His docx (`104A Soup in Winter.docx`) is a complete Italian-language essay, not English. Judy herself seemed confused about this in the email thread (asked John on Dec 11 "is it in English now?" after a personal reply John sent in Italian). This needs a real decision — publish in Italian, or get/do a translation — not a guess. Photos are downloaded, EXIF-checked, and ready; only the body text is blocked.
+- **Francesco's "A Soup in Winter" was written entirely in Italian — resolved by translating it (John's call, Dec 12).** His docx (`104A Soup in Winter.docx`) is a complete Italian-language essay, not English, confirmed by two independent direct extractions (including a fresh re-download to rule out a stale/wrong file) — no English version ever arrived despite Judy's Dec 11 question about it. Rather than guess at publishing untranslated or keep waiting, John directed a translation, done preserving Francesco's voice and his own French/English interjections (<em>marchand des quat'saisons</em>, <em>Mon petit Trott</em>, "For shame! Quelle horreur!") exactly as he wrote them. Flagged under the byline as "Translated from the original Italian." Built, verified Ready, and live.
 - **Francesco's AI-generated illustrations** — he also asked (in his original Nov 22 email, re-surfaced #819) whether CCM wants 1–3 AI-generated B&W illustrations run alongside the real photos. Never answered by Judy or John. Separate from the language question above.
 - **Marcy's gift guide format** — she sent text + 22 shop links, no photos, and asked John's opinion on that approach plus wants to see the layout once built. All 22 picks now have a photo: 21 pulled directly from the shop links, plus the final 5 (Christofle frame, Zaha Hadid salt/pepper, TASCHEN Pucci, STAUD bag, Ralph Lauren sweater — the ones Neiman Marcus had blocked) sourced by John directly and verified against each product description before placing. Reply to Marcy is still owed — she should see this version since it differs from what she sent (no photos, text + links only).
 
@@ -60,7 +60,7 @@ Held, not stubbed: Kipper Lance's Irish Georgian Society Dinner (Judy's own line
 | jill-lowe-osculation | Osculation – A Kiss Is Just A Kiss | Jill Lowe | ✓ Ready | 22 (21 real + navthumb) | Built from PDF (`pdftotext -layout` + page-image mapping); all 21 photos verified 1:1 against rendered PDF pages in order. |
 | breakthrough-ball | The Breakthrough Ball: The Odyssey of An Epic Success | Judy Carmack Bross | ✓ Ready | 14 (13 real + navthumb) | 13 Drive photos downloaded (4 were 25–40MB, compressed to under 1.1MB each per mistake #26); all EXIF-upright. |
 | david-sweet-sporting-life | Moustaches, Mules, and Memories: Nancy Finley and Her Days with the Oakland A's | David A. F. Sweet | ✓ Ready | 4 (3 real + navthumb) | Docx used `<w:br/>` line breaks instead of real paragraphs — extracted accordingly. One photo was sideways (EXIF), fixed. |
-| francesco-soup-winter | A Soup in Winter | Francesco Bianchini | ⚠ Blocked | 3 (downloaded, not placed) | Docx is in Italian — see Blockers. Photos ready to place once language is resolved. |
+| francesco-soup-winter | A Soup in Winter | Francesco Bianchini | ✓ Ready | 4 (3 real + navthumb) | Built as an English translation from the Italian source — see Blockers. |
 | marcys-gift-guide | Marcy's Picks: The Holiday Edit | Marcy Carmack | ✓ Ready | 26 (22 products + navthumb) | Built from docx field-code hyperlinks (22 shop links). All 22 picks now have a photo: 21 pulled directly from the shop links; the 5 Neiman Marcus ones (blocked as bot activity after the first fetch — not worked around) were sourced by John directly and verified against each product description before placing. |
 | datebook | DateBook | Annie Delfosse | Built | — | Copied forward from Dec 6 unchanged; no new December content added yet. |
 | daily-star-december | Astrochart | Victoria Martin | Built | — | Copied forward from Dec 6 unchanged; already covers through Jan 3, 2027, so no extension needed yet. |
