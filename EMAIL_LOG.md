@@ -2410,3 +2410,10 @@ Per STATUS.md and this log, the Dec 6 edition was already published to master th
 3. Is Marcy's gift guide confirmed in for Dec 13 (lineup item #9 said "not sure if it comes in" — it has now arrived, #826)
 4. Judy's "what do you want me to do for tomorrow?" (#832) — never answered
 5. Christophe's Fine Foods reader comment asking for the street address (#833) — check if it's actually missing from the live article
+
+### Check — 2026-12-12 13:11 ET (John: "check"; new cloud container, Gmail-connector only — no local Gmail OAuth (`~/.gmail-mcp/` absent), no `.venv`, no text/iMessage access in this environment; branch reset to `origin/dev2` (54bb342); cutoff epoch 1797093570 (the 11:39 ET check earlier today); this check's start epoch 1797099088)
+- Sources searched, all `after:1797093570`: Tier 1 addresses (plus `marcycarmack@icloud.com`, which the Tier 2 keyword filter misses), Tier 2 keywords with the category exclusions, reader-form/FormSubmit subjects (Quick Vote, Reader Comment, Form Submission, New Subscriber, Writer Application), and a broad `in:inbox` sweep as a backstop.
+- Found: **nothing.** All five queries returned zero. Verified the query form wasn't silently broken by re-running the sweep at `after:1797050000`, which correctly returned the already-logged Dec 12 morning traffic — newest message in the mailbox is still Marcy's "Close" (`1a26ac31404cc79f`, 09:58 ET), logged as #826.
+- Texts: not checkable from this container (no Messages access). If Judy or Sig texted since 11:39 ET it has not been seen.
+- Result: 0 actionable, 0 spam, 0 new votes/comments/subscribers. Nothing changed since the 11:39 ET check; entries #816–#833 and their 5 open questions all still stand.
+- **Standing state, unchanged and now urgent: the Dec 13 edition publishes tomorrow and `/prep-edition` has still not been run** — no `editions/2026-12-13/` folder exists, the homepage still leads with Dec 6, and material for roughly 9 articles (#816, #818, #819, #823, #825 Editor's Page intro, #826, #827, #828, #829/#830/#831) is sitting in hand unbuilt. Judy's "what do you want me to do for tomorrow?" (#832) is also still unanswered.
