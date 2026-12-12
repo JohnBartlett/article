@@ -59,6 +59,18 @@ ARTICLE_META_A_CSS = (
     "\n    }"
 )
 
+ARTICLE_BODY_A_CSS = (
+    "\n\n    .article-body a {"
+    "\n      color: #b51c20;"
+    "\n      text-decoration: none;"
+    "\n      border-bottom: 1px dashed #b51c20;"
+    "\n      font-weight: 700;"
+    "\n    }"
+    "\n\n    .article-body a:hover {"
+    "\n      border-bottom-style: solid;"
+    "\n    }"
+)
+
 # Interview house style (John, 2026-09-26): every question gets a red left bar.
 # Appended just before </style> so it overrides any older .qa-question rule.
 QA_QUESTION_CSS = (
@@ -73,6 +85,7 @@ results = {
     'dark_mode_added': [],
     'nav_css_added': [],
     'article_meta_a_added': [],
+    'article_body_a_added': [],
     'qa_question_bar_added': [],
     'popup_articles_added': [],
     'new_authors_needing_bios': [],
@@ -192,6 +205,22 @@ def fix_page(html_path, depth):
             text = re.sub(meta_block_pat, r'\1' + ARTICLE_META_A_CSS, text, count=1)
             changed = True
             results['article_meta_a_added'].append(str(html_path.relative_to(ROOT)))
+
+    # article-body a: inline links inside article text (e.g. a gift guide's
+    # shop links, a source link) must not render as a default blue/underlined
+    # link. Only relevant to articles (depth 3) that actually have an inline
+    # link in the body.
+    if (depth == 3 and '<div class="article-body">' in text
+            and '.article-body a' not in text):
+        body_start = text.index('<div class="article-body">')
+        body_end = text.find('</div><!-- end article-body -->', body_start)
+        body_text = text[body_start:body_end] if body_end != -1 else text[body_start:]
+        if 'href="http' in body_text:
+            figure_img_pat = r'(figure img \{[^}]+\})'
+            if re.search(figure_img_pat, text):
+                text = re.sub(figure_img_pat, r'\1' + ARTICLE_BODY_A_CSS, text, count=1)
+                changed = True
+                results['article_body_a_added'].append(str(html_path.relative_to(ROOT)))
 
     # CCM interview questions: red left bar. Only questions marked with
     # class="qa-question" and labeled "CCM:" are detected.
@@ -456,6 +485,13 @@ def main():
             print(f'    {p}')
     else:
         print('✓ article-meta a CSS: all articles OK')
+
+    if results['article_body_a_added']:
+        print(f'\n✓ article-body a CSS added to {len(results["article_body_a_added"])} articles (inline link was rendering as a default link):')
+        for p in results['article_body_a_added']:
+            print(f'    {p}')
+    else:
+        print('✓ article-body a CSS: all articles OK')
 
     if results['qa_question_bar_added']:
         print(f'\n✓ CCM interview question red bar added to {len(results["qa_question_bar_added"])} articles:')
