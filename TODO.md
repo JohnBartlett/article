@@ -1,5 +1,9 @@
 # Classic Chicago Magazine — TODO
 
+## TODO — SECURITY (2026-12-12)
+
+- [ ] **Rotate the Upstash Redis REST token** at the Upstash dashboard (native-grub-61297 database) — John only, requires his own Upstash login. The leaked token value is in commit `99238171` (Mar 2, 2026) in `march-events-planning.html` and unchanged in every later commit that touched it. **Correction to the note previously here:** this is NOT limited to two stale cloud branches (those were deleted 2026-12-12, which was still worth doing). Commit `99238171` is a direct ancestor of `dev2`, `dev`, `master`, AND `actions` on `origin` right now — the token-adding commit is baked into the reachable history of every live branch, even though the file itself was later deleted from all of their current trees (removed from `dev`/`master` by the Sept 26 `a5242f40` internal-files hotfix; dropped from `dev2`'s tree via an Apr 25 `55179ec8` stage-to-dev merge). So: nothing currently serves the file live (confirmed — not in any branch tip's working tree, not under `public/`), but anyone who clones the repo (public) gets the token in history regardless of which branch they clone. No other secrets found anywhere in this file's history (checked every commit that touched it: `78ffd114`, `99238171`, `94e7f5df`, `cbddb1ae`, `e17389b7`, `62af970a`, `3c5a061b`). **Decided with John 2026-12-12: rotate only, do not rewrite history.** A history rewrite across 4 synced branches (incl. the `actions` default branch that cron workflows read from) risks breaking devsync, the Mac Studio's clone, and any forks, for a token that becomes worthless the moment it's rotated. Not yet rotated as of this note — John still needs to do that in the Upstash dashboard.
+
 ## TODO — LAYOUT & PRODUCTION PROCESS IMPROVEMENTS (from Sept 13-19, 2026 Chitchat/Coyote-vs-Acme/Sept 20 edition sessions)
 
 See CLAUDE.md mistakes #43-58 for the full findings this list is drawn from.
