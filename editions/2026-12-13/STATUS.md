@@ -1,8 +1,8 @@
 # December 13, 2026 Edition — Status
 
-_Updated: 2026-12-12_
+_Updated: 2026-12-12 (5 of 7 articles built and Ready)_
 
-Skeleton prepped on dev2 with 7 confirmed articles, all with content already in hand. Kipper's Georgian Society Dinner and the Newberry exhibition are held — no content in hand for either, not stubbed. A full week of check gap (Dec 5–12) meant this material sat unprocessed; see `EMAIL_LOG.md` #815–833 for the catch-up.
+Skeleton prepped on dev2 with 7 confirmed articles. 5 are now **Ready** (content + photos, verified via `verify_edition.py`): 1301 Astor, Sig's Blast, Osculation, Breakthrough Ball, David Sweet. Marcy's is Text Only (no photos, her own choice). Francesco's is blocked — see Blockers. Kipper's Georgian Society Dinner and the Newberry exhibition are held — no content in hand for either, not stubbed. A full week of check gap (Dec 5–12) meant this material sat unprocessed; see `EMAIL_LOG.md` #815–833 for the catch-up.
 
 ## Judy's official lineup (`1a24d1657771372d`, received 2026-12-06)
 
@@ -39,28 +39,48 @@ Held, not stubbed: Kipper Lance's Irish Georgian Society Dinner (Judy's own line
 
 ## Blockers
 
-- **1301 Astor cover photo** — two different candidates sent: Ana's `COVER 1301.jpg` (B&W Suzette Morton Davidson, per Judy's description) vs. Judy's separately-sent `IMG_2194.jpg` (#830/#831). Needs reconciling before building — don't guess.
-- **Francesco's AI-generated illustrations** — he asked (in his original Nov 22 email, re-surfaced #819) whether CCM wants 1–3 AI-generated B&W illustrations run alongside the real photos for "A Soup in Winter." Never answered by Judy or John.
-- **Marcy's gift guide format** — her final copy has no photos this time, just text + links; she asked John's opinion on that approach and wants to see the layout once built.
+- **Francesco's "A Soup in Winter" is written entirely in Italian.** His docx (`104A Soup in Winter.docx`) is a complete Italian-language essay, not English. Judy herself seemed confused about this in the email thread (asked John on Dec 11 "is it in English now?" after a personal reply John sent in Italian). This needs a real decision — publish in Italian, or get/do a translation — not a guess. Photos are downloaded, EXIF-checked, and ready; only the body text is blocked.
+- **Francesco's AI-generated illustrations** — he also asked (in his original Nov 22 email, re-surfaced #819) whether CCM wants 1–3 AI-generated B&W illustrations run alongside the real photos. Never answered by Judy or John. Separate from the language question above.
+- **Marcy's gift guide format** — built as sent (text + 22 shop links, no photos); she asked John's opinion on this approach and wants to see the layout once built — reply owed.
+
+**Resolved during this session (no longer blockers):**
+- **1301 Astor cover photo** — Ana's `COVER 1301.jpg` and Judy's separately-sent `IMG_2194.jpg` are byte-identical (confirmed via md5). Used `COVER 1301.jpg`. Not actually two different candidates.
+- **1301 Astor duplicate photo** — `1 Marble.jpg` (used as hero, caption "Suzette Morton Davidson with Aegean columns...") and `6 Columns.jpg` (same caption) are also the same file as the cover. Placed once as the hero; the Photo 6 slot was dropped per mistake #71 ("when two numbered photos are the same file, place it once").
+- **1301 Astor's final line** ("If you are interested in learning more, contact Maggie Baczkowski at 312-500-5178") — a real estate contact with a phone number. Left out of the published body; flag to Judy whether this should run at all in a public magazine.
+- **David Sweet's title/category** — his docx's actual headline (32pt-styled first line) is "Moustaches, Mules, and Memories: Nancy Finley and Her Days with the Oakland A's," not the lineup nickname "The Sporting Life." His established column is **Unsung Gems** (same as his Dec 6 piece), not "Weekend Road Trips" (that's Bob Glaze's column — my own prep-stage error). Corrected everywhere; slug left unchanged.
+- **Jill Lowe's title/category** — her PDF's actual title is "Osculation – A Kiss Is Just A Kiss" under her established **Facts and Froth** column (confirmed from her Oct 11 and Nov 8 pieces), not "Culture." Corrected everywhere.
+- **"Guests caped off their Odyssey"** in the Breakthrough Ball piece is almost certainly a typo for "capped off" — left verbatim per house rule (never silently correct contributor text); flag to Judy/Emma.
 
 ## Articles
 
 | Slug | Title | Author | HTML | Photos | Notes |
 |------|-------|--------|------|--------|-------|
-| 1301-astor-art-deco | David Adler Art Deco And the Chicago Icons Who Loved It | Judy Carmack Bross | Placeholder | — | Full text + 9 named photos in hand (#829, Dec 11). Cover ambiguity — see Blockers. |
-| sig-aips-benefit | Artists in Public Schools Benefit | Sigalit Zetouni | Placeholder | — | Text + 1 photo + credit in hand (#823, Dec 9). No real title given yet — "Blast" style recap. |
-| jill-lowe-osculation | Osculation – A Kiss Is Just A Kiss | Jill Lowe | Placeholder | — | Full article + photos in hand (Dec 5), plus a separate photo-order email. |
-| breakthrough-ball | The Breakthrough Ball: The Odyssey of An Epic Success | Judy Carmack Bross | Placeholder | — | Full text, captions, 13 Drive-linked photos in hand (#827/#828, Dec 11–12). Cover = Jennifer Rhind (photo 1). Photos not yet downloaded. |
-| david-sweet-sporting-life | Moustaches, Mules, and Memories: Nancy Finley and Her Days with the Oakland A's | David A. F. Sweet | Placeholder | — | Docx + 3 photos in hand (#818, Dec 7), captions given in order. |
-| francesco-soup-winter | A Soup in Winter | Francesco Bianchini | Placeholder | — | Docx + 3 photos in hand. AI-illustration question open — see Blockers. |
-| marcys-gift-guide | Marcy's Picks: The Holiday Edit | Marcy Carmack | Placeholder | — | Final docx in hand (#826, Dec 11–12). No photos, text + links instead. |
+| 1301-astor-art-deco | David Adler Art Deco And the Chicago Icons Who Loved It | Judy Carmack Bross | ✓ Ready | 11 (10 real + navthumb) | Full text built verbatim; final sentence with real-estate agent contact left out (see Blockers). |
+| sig-aips-benefit | Artists in Public Schools Benefit | Sigalit Zetouni | ✓ Ready | 2 (1 real + navthumb) | Short "Blast"-style recap; working title only, Sig gave no real title. |
+| jill-lowe-osculation | Osculation – A Kiss Is Just A Kiss | Jill Lowe | ✓ Ready | 22 (21 real + navthumb) | Built from PDF (`pdftotext -layout` + page-image mapping); all 21 photos verified 1:1 against rendered PDF pages in order. |
+| breakthrough-ball | The Breakthrough Ball: The Odyssey of An Epic Success | Judy Carmack Bross | ✓ Ready | 14 (13 real + navthumb) | 13 Drive photos downloaded (4 were 25–40MB, compressed to under 1.1MB each per mistake #26); all EXIF-upright. |
+| david-sweet-sporting-life | Moustaches, Mules, and Memories: Nancy Finley and Her Days with the Oakland A's | David A. F. Sweet | ✓ Ready | 4 (3 real + navthumb) | Docx used `<w:br/>` line breaks instead of real paragraphs — extracted accordingly. One photo was sideways (EXIF), fixed. |
+| francesco-soup-winter | A Soup in Winter | Francesco Bianchini | ⚠ Blocked | 3 (downloaded, not placed) | Docx is in Italian — see Blockers. Photos ready to place once language is resolved. |
+| marcys-gift-guide | Marcy's Picks: The Holiday Edit | Marcy Carmack | ⚠ Text Only | — | Built from docx field-code hyperlinks (22 links extracted); no photos, per her own choice. |
 | datebook | DateBook | Annie Delfosse | Built | — | Copied forward from Dec 6 unchanged; no new December content added yet. |
 | daily-star-december | Astrochart | Victoria Martin | Built | — | Copied forward from Dec 6 unchanged; already covers through Jan 3, 2027, so no extension needed yet. |
+
+## Sources
+
+- 1301-astor-art-deco: `1a263059e3da570b` (text + 9 photos), `1a2558409fcdb944` (duplicate cover, resolved)
+- sig-aips-benefit: `1a25b5145f17de57` (text), `1a25b5d7104f8ff4` (photo + credit)
+- jill-lowe-osculation: `1a24604ea03deda7` (PDF), `1a246057b2edd411` (21 ordered photos)
+- breakthrough-ball: `1a2684adbfcbcfc1` (text + captions + 13 Drive links)
+- david-sweet-sporting-life: `1a2526f13f5ff99e` (docx + 3 photos)
+- francesco-soup-winter: `1a2047e556686127` (docx + 3 photos, thread also has the Italian-language confusion)
+- marcys-gift-guide: `1a267f6bc5e7fb8e` (docx), `1a26ac31404cc79f` (closing paragraph)
 
 ## Notes
 
 - Nav chain order (hero → last): 1301-astor-art-deco → sig-aips-benefit → jill-lowe-osculation → breakthrough-ball → david-sweet-sporting-life → francesco-soup-winter → marcys-gift-guide.
 - David Sweet's "maybe #2?" suggestion (#818) was not applied — kept at official lineup position #5 (John's call, Dec 12).
-- Homepage hero/cards currently show placeholder images and "Coming in the December 13, 2026 edition." teasers for all 7 — must be replaced once each article is built (mistake #60).
+- Homepage hero/cards updated with real photos and teasers for all 5 Ready articles; Francesco's and Marcy's still show placeholder image/teaser (expected — not yet built/no photo).
+- navthumb.jpg (300×300) generated and nav-thumb links rewired for all 5 Ready articles, replacing the generic thumb-placeholder.jpg.
 - A separate, unrelated gap found and fixed during this prep: `editions/2026-12-06/index.html` (the edition's own landing page) didn't exist — mistake #48's exact failure mode. Built it this session; also found and removed a stray, unlinked `editions/2026-12-06/marcy-gift-guide/` stub left over from an earlier Dec 6 prep pass (superseded by minnie-marie-hayes-tea) that was confusing the landing-page builder.
 - Also noticed: the dev2 homepage's `<!-- dev2-only -->` internal-nav bar (standing links to Reader Comments / Future Articles / etc., per CLAUDE.md) appears to be entirely missing from `index.html`'s current body — not rebuilt as part of this prep since it's a pre-existing, unrelated gap. Flagged to John; needs its own fix.
+- Not yet run: `source_audit.py` (needs `## Sources` message IDs added to this file) and `card_crops.py`. Should run both before staging.
