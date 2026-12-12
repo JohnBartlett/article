@@ -31,16 +31,16 @@ Held, not stubbed: Kipper Lance's Irish Georgian Society Dinner (Judy's own line
 
 ## Pending Deliveries
 
-- **Kipper's Georgian Society Dinner** — Judy herself flagged this "(?)" in the lineup. No content received since his Dec 3 request for another week. Not stubbed.
-- **Newberry Library exhibition piece** — Annie hasn't sent it. Not stubbed.
-- **Editor's Page reprint** — Judy's intro paragraph for the Village Chicago/Niki Fox interview reprint is in hand (#825), but the actual interview text to reprint has not been sent. Not a nav-chain article; goes on `editorial.html`.
+- **Kipper's Georgian Society Dinner** — confirmed held by Judy, Dec 12 9:25pm: "now Kipper (she is missing in action)." Not stubbed.
+- **Newberry Library exhibition piece** — confirmed held by Judy, Dec 12 9:25pm: "No Newberry." Not stubbed.
+- ~~**Editor's Page reprint**~~ — done. Built on `editorial.html` Dec 12 with Judy's intro and the full Niki Fox interview reprint.
 - **December DateBook additions** — carried forward from Dec 6 unchanged; no new December-only events added yet for this edition.
 - **All 7 article bodies/photos** — content is in hand by email for all 7 (see Articles table below) but not yet built into the stubs. `/new-edition` still needs to run.
 
 ## Blockers
 
 - **Francesco's "A Soup in Winter" was written entirely in Italian — resolved by translating it (John's call, Dec 12).** His docx (`104A Soup in Winter.docx`) is a complete Italian-language essay, not English, confirmed by two independent direct extractions (including a fresh re-download to rule out a stale/wrong file) — no English version ever arrived despite Judy's Dec 11 question about it. Rather than guess at publishing untranslated or keep waiting, John directed a translation, done preserving Francesco's voice and his own French/English interjections (<em>marchand des quat'saisons</em>, <em>Mon petit Trott</em>, "For shame! Quelle horreur!") exactly as he wrote them. Flagged under the byline as "Translated from the original Italian." Built, verified Ready, and live.
-- **Francesco's AI-generated illustrations** — he also asked (in his original Nov 22 email, re-surfaced #819) whether CCM wants 1–3 AI-generated B&W illustrations run alongside the real photos. Never answered by Judy or John. Separate from the language question above.
+- ~~**Francesco's AI-generated illustrations**~~ — resolved Dec 12: Judy replied "I would love to stick to photos only." No AI illustrations used.
 - **Marcy's gift guide format** — she sent text + 22 shop links, no photos, and asked John's opinion on that approach plus wants to see the layout once built. All 22 picks now have a photo: 21 pulled directly from the shop links, plus the final 5 (Christofle frame, Zaha Hadid salt/pepper, TASCHEN Pucci, STAUD bag, Ralph Lauren sweater — the ones Neiman Marcus had blocked) sourced by John directly and verified against each product description before placing. Reply to Marcy is still owed — she should see this version since it differs from what she sent (no photos, text + links only).
 
 **Resolved during this session (no longer blockers):**
@@ -55,7 +55,7 @@ Held, not stubbed: Kipper Lance's Irish Georgian Society Dinner (Judy's own line
 
 | Slug | Title | Author | HTML | Photos | Notes |
 |------|-------|--------|------|--------|-------|
-| 1301-astor-art-deco | David Adler Art Deco And the Chicago Icons Who Loved It | Judy Carmack Bross | ✓ Ready | 11 (10 real + navthumb) | Full text built verbatim; final sentence with real-estate agent contact left out (see Blockers). |
+| 1301-astor-art-deco | David Adler Art Deco And the Chicago Icons Who Loved It | Judy Carmack Bross | ✓ Ready | 15 (14 real + navthumb) | Full text built verbatim; final sentence with real-estate agent contact left out (see Blockers). Dec 12 update from Judy: swapped the mismatched B&W "David Adler" photo for her color elevator-entry shot, wove in 3 more from her Dropbox folder (columns/dining area, 2 gallery-wall shots) per her explicit picks (#1, #8, #18, #24). |
 | sig-aips-benefit | Artists in Public Schools Benefit | Sigalit Zetouni | ✓ Ready | 2 (1 real + navthumb) | Short "Blast"-style recap; working title only, Sig gave no real title. |
 | jill-lowe-osculation | Osculation – A Kiss Is Just A Kiss | Jill Lowe | ✓ Ready | 22 (21 real + navthumb) | Built from PDF (`pdftotext -layout` + page-image mapping); all 21 photos verified 1:1 against rendered PDF pages in order. |
 | breakthrough-ball | The Breakthrough Ball: The Odyssey of An Epic Success | Judy Carmack Bross | ✓ Ready | 14 (13 real + navthumb) | 13 Drive photos downloaded (4 were 25–40MB, compressed to under 1.1MB each per mistake #26); all EXIF-upright. |
