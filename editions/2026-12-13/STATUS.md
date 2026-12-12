@@ -9,9 +9,9 @@ Skeleton prepped on dev2 with 7 confirmed articles, all with content already in 
 Nav chain order (hero → last):
 1. `1301-astor-art-deco` — David Adler Art Deco And the Chicago Icons Who Loved It by Judy Carmack Bross
 2. `sig-aips-benefit` — Artists in Public Schools Benefit by Sigalit Zetouni
-3. `jill-lowe-osculation` — Osculation by Jill Lowe
+3. `jill-lowe-osculation` — Osculation – A Kiss Is Just A Kiss by Jill Lowe
 4. `breakthrough-ball` — The Breakthrough Ball: The Odyssey of An Epic Success by Judy Carmack Bross
-5. `david-sweet-sporting-life` — The Sporting Life by David A. F. Sweet
+5. `david-sweet-sporting-life` — Moustaches, Mules, and Memories: Nancy Finley and Her Days with the Oakland A's by David A. F. Sweet
 6. `francesco-soup-winter` — A Soup in Winter by Francesco Bianchini
 7. `marcys-gift-guide` — Marcy's Picks: The Holiday Edit by Marcy Carmack
 
@@ -23,9 +23,9 @@ Held, not stubbed: Kipper Lance's Irish Georgian Society Dinner (Judy's own line
 |---|---|---|---|---|
 | 1 | 1301-astor-art-deco | David Adler Art Deco And the Chicago Icons Who Loved It | Judy Carmack Bross | Ana → John |
 | 2 | sig-aips-benefit | Artists in Public Schools Benefit | Sigalit Zetouni | Sig → Judy/John |
-| 3 | jill-lowe-osculation | Osculation | Jill Lowe | Jill → John |
+| 3 | jill-lowe-osculation | Osculation – A Kiss Is Just A Kiss | Jill Lowe | Jill → John |
 | 4 | breakthrough-ball | The Breakthrough Ball: The Odyssey of An Epic Success | Judy Carmack Bross | Emma |
-| 5 | david-sweet-sporting-life | The Sporting Life | David A. F. Sweet | Judy → John |
+| 5 | david-sweet-sporting-life | Moustaches, Mules, and Memories: Nancy Finley and Her Days with the Oakland A's | David A. F. Sweet | Judy → John |
 | 6 | francesco-soup-winter | A Soup in Winter | Francesco Bianchini | Judy → John |
 | 7 | marcys-gift-guide | Marcy's Picks: The Holiday Edit | Marcy Carmack | Marcy → John |
 
@@ -49,9 +49,9 @@ Held, not stubbed: Kipper Lance's Irish Georgian Society Dinner (Judy's own line
 |------|-------|--------|------|--------|-------|
 | 1301-astor-art-deco | David Adler Art Deco And the Chicago Icons Who Loved It | Judy Carmack Bross | Placeholder | — | Full text + 9 named photos in hand (#829, Dec 11). Cover ambiguity — see Blockers. |
 | sig-aips-benefit | Artists in Public Schools Benefit | Sigalit Zetouni | Placeholder | — | Text + 1 photo + credit in hand (#823, Dec 9). No real title given yet — "Blast" style recap. |
-| jill-lowe-osculation | Osculation | Jill Lowe | Placeholder | — | Full article + photos in hand (Dec 5), plus a separate photo-order email. |
+| jill-lowe-osculation | Osculation – A Kiss Is Just A Kiss | Jill Lowe | Placeholder | — | Full article + photos in hand (Dec 5), plus a separate photo-order email. |
 | breakthrough-ball | The Breakthrough Ball: The Odyssey of An Epic Success | Judy Carmack Bross | Placeholder | — | Full text, captions, 13 Drive-linked photos in hand (#827/#828, Dec 11–12). Cover = Jennifer Rhind (photo 1). Photos not yet downloaded. |
-| david-sweet-sporting-life | The Sporting Life | David A. F. Sweet | Placeholder | — | Docx + 3 photos in hand (#818, Dec 7), captions given in order. |
+| david-sweet-sporting-life | Moustaches, Mules, and Memories: Nancy Finley and Her Days with the Oakland A's | David A. F. Sweet | Placeholder | — | Docx + 3 photos in hand (#818, Dec 7), captions given in order. |
 | francesco-soup-winter | A Soup in Winter | Francesco Bianchini | Placeholder | — | Docx + 3 photos in hand. AI-illustration question open — see Blockers. |
 | marcys-gift-guide | Marcy's Picks: The Holiday Edit | Marcy Carmack | Placeholder | — | Final docx in hand (#826, Dec 11–12). No photos, text + links instead. |
 | datebook | DateBook | Annie Delfosse | Built | — | Copied forward from Dec 6 unchanged; no new December content added yet. |
