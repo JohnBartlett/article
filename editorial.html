@@ -40,6 +40,8 @@
     .post-body p{font-size:17px;color:#333;margin:0 0 20px;}
     .post-body p:last-child{margin-bottom:0;}
     .post-body .editor-note{font-family:'Lato',sans-serif;font-size:14px;color:#555;font-style:italic;border-left:3px solid #d41f1f;padding:12px 18px;margin:20px 0;background:#fdf9f6;}
+    .post-body figure{margin:28px auto;max-width:280px;}
+    .post-body figure img{width:100%;height:auto;display:block;border-radius:2px;}
     .placeholder-note{font-family:'Lato',sans-serif;font-size:13px;color:#aaa;font-style:italic;border:1px dashed #ddd;padding:16px 20px;border-radius:2px;background:#fafafa;}
     .internal-nav{background:#f9f5f0;border-bottom:1px solid #e0d8ce;padding:6px 0;text-align:center;font-family:'Lato',sans-serif;font-size:12px;}
     .internal-nav a{color:#7a5c3a;text-decoration:none;margin:0 10px;text-transform:uppercase;letter-spacing:0.06em;}
@@ -95,7 +97,56 @@
   <div class="page-header">
     <div class="page-label">Classic Chicago Magazine</div>
     <h1 class="page-title">Editors&rsquo; Page</h1>
-    <p class="page-subtitle">Notes, introductions, and observations from the editors - November 15, 2026</p>
+    <p class="page-subtitle">Notes, introductions, and observations from the editors - December 13, 2026</p>
+  </div>
+
+  <!-- POST: Judy Carmack Bross — A Note on The Village Chicago — December 13, 2026 -->
+  <div class="post" id="post-december-13">
+    <div class="post-meta">December 13, 2026</div>
+    <h2 class="post-title">A Note on The Village Chicago</h2>
+    <div class="post-byline">By Judy Carmack Bross, Editor-in-Chief</div>
+    <div class="post-body">
+      <p>We salute The Village Chicago that enriches so many aspects of wellness and thank them and writer Niki Fox for honoring Classic Chicago Magazine in their recent newsletter. Through intergenerational activities, social events, brain health boosters, volunteer opportunities and lifelong learning, The Village Chicago proves daily that it is irreplaceable in Chicago.</p>
+
+      <figure>
+        <img src="editorial-assets/judy-village-chicago.png" alt="Judy Carmack Bross">
+      </figure>
+
+      <p class="editor-note">The following first appeared in The Village Chicago Newsletter, December 8th, 2026, and is reprinted here with their permission.</p>
+
+      <p><strong>By Niki Fox</strong></p>
+
+      <p>When I talk with Judy Carmack Bross, I am always struck by her enthusiasm, curiosity, and genuine affection for Chicago. Judy rarely goes anywhere without a notebook &mdash; gathering ideas, and looking for the next story. It makes perfect sense that she is the founder and editor of Classic Chicago, an online magazine celebrating the city and its people, organizations, and places that make it special.</p>
+
+      <p>Judy and her friend and fellow writer Megan McKinney began working on the idea in 2006, publishing their first issue in 2009, beginning as a monthly publication which quickly grew into a weekly magazine.</p>
+
+      <p>She and her contributors write about neighborhood life, local leaders, women entrepreneurs, and the many ways people contribute to Chicago. Classic Chicago is known for its coverage of Chicago nonprofit events. Judy says, &ldquo;We like to dig deeper and write about the mission of the organizations and their contributions to the community.&rdquo;</p>
+
+      <p>What has surprised Judy most is the depth of people&rsquo;s love for Chicago. &ldquo;I am continually heartened by the deep enthusiasm people have for Chicago.&rdquo; She sees Classic Chicago as having a role in preserving and celebrating what makes Chicago unique.</p>
+
+      <p>Her proudest accomplishment is the magazine&rsquo;s intern program. Judy takes particular pride in seeing young journalists grow, develop their skills, and find their paths.</p>
+
+      <p>When asked what this work brings to her life, Judy spoke about the joy of continuing to learn, meet new people, exchange ideas, and remain connected to what&rsquo;s happening around her. &ldquo;You&rsquo;re never too old to start something new,&rdquo; she reflected.</p>
+
+      <p>Judy sees a connection between the magazine and The Village Chicago. Both create opportunities for people to stay involved, keep learning, share their interests, and contribute in ways that feel meaningful.</p>
+
+      <p>Judy embodies the spirit of staying curious and engaged. Her story is a lovely reminder that meaningful work, new ideas, and fresh beginnings do not have an expiration date. There is always another story to discover, and Judy is still finding them. You can find the weekly magazine at <a href="https://chicagoclassicmag.com" target="_blank" rel="noopener">classicchicagomag.com</a>.</p>
+    </div>
+
+    <div class="mini-feedback">
+      <div class="mini-feedback-row">
+        <span class="mini-feedback-label">Reactions</span>
+        <button class="mini-vote-btn" onclick="miniVote(this,'Yes')">&#128077;</button>
+        <button class="mini-vote-btn" onclick="miniVote(this,'No')">&#128078;</button>
+        <span class="mini-vote-confirm" id="mini-vote-confirm-14" style="display:none;">&#10003; Thanks!</span>
+        <button class="mini-comment-toggle" onclick="miniToggleComment(14)" id="mini-comment-toggle-14">Leave a comment</button>
+      </div>
+      <div class="mini-comment-box" id="mini-comment-box-14">
+        <textarea id="mini-comment-text-14" placeholder="Your comment..."></textarea>
+        <button class="mini-comment-submit" onclick="miniSubmitComment(this,14)">Send</button>
+        <div class="mini-comment-sent" id="mini-comment-sent-14">Thank you for your comment!</div>
+      </div>
+    </div>
   </div>
 
   <!-- POST: John Bartlett — Worth a Thousand Words, and Then Some — November 15, 2026 -->
