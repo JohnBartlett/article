@@ -2475,3 +2475,5 @@ Open items carried forward: #832 (Judy's "what do you want me to do for tomorrow
 
 | 855 | Dec 13, 12:13 AM (`1a26dd1cf8a9826a`) | Sig | "2 fixes" — video caption credit "Sigalit" -> "S.", and add "artist Raspy Rivera" to the interactive-canvas caption alongside Dorian Sylvain | ✅ applied, staged, published to production (master `42637fb9`); no email sent per John's instruction |
 | 856 | Dec 12, 10:23 PM (`1a26d6db1e9aeb34`) | Marcy Carmack | "Any chance you could take out the three little things to the left of the Camille bag?" — the Camille Fournet bag photo was a retailer screenshot with 3 alternate-view thumbnails stacked to the left of the main product shot | ✅ cropped to keep only the main bag photo, staged, published to production (master `ee4b7c2d`); no email sent per John's instruction |
+
+| 857 | Dec 13 | Judy (relayed by John) | Correction for 1301 Astor, paragraph 3: "William Clay Bartlett" should be "Frederic Clay Bartlett" (donor of Seurat's "A Sunday on La Grande Jatte" to the Art Institute in 1926) | ✅ corrected, staged, published to production (master `f534df8a`) |
