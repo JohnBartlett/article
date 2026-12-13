@@ -2477,3 +2477,9 @@ Open items carried forward: #832 (Judy's "what do you want me to do for tomorrow
 | 856 | Dec 12, 10:23 PM (`1a26d6db1e9aeb34`) | Marcy Carmack | "Any chance you could take out the three little things to the left of the Camille bag?" — the Camille Fournet bag photo was a retailer screenshot with 3 alternate-view thumbnails stacked to the left of the main product shot | ✅ cropped to keep only the main bag photo, staged, published to production (master `ee4b7c2d`); no email sent per John's instruction |
 
 | 857 | Dec 13 | Judy (relayed by John) | Correction for 1301 Astor, paragraph 3: "William Clay Bartlett" should be "Frederic Clay Bartlett" (donor of Seurat's "A Sunday on La Grande Jatte" to the Art Institute in 1926) | ✅ corrected, staged, published to production (master `f534df8a`) |
+
+### Check — 2026-12-13 15:55 ET (John: "Check emails and text messages"; branch dev2; cutoff epoch 1797126300 / this check's start epoch 1797198907)
+- Sources searched: same Tier 1 + Marcy + Francesco query, `after:2026/12/12` and `after:2026/12/13`; texts (Judy + Sig, 24 hrs)
+- Found: Sig's "2 fixes" (#855, already applied/published), Marcy's "three little things" (#856, already applied/published), Libbet's "Feast of the Haggis" submission and 2 photo retries (all already handled directly in this session: photos reviewed, replacement requested, both retries found too small, follow-up sent asking her to use the shared Drive folder instead)
+- Texts: Judy's wallpaper text and Sig's video-clip text are duplicates of already-processed emails; nothing new
+- Result: nothing new to action
