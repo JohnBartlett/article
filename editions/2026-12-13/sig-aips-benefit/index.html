@@ -12,7 +12,7 @@
   </script>
   -->
   <meta charset="UTF-8">
-  <title>Marcy's Picks | Classic Chicago – Sunday Edition</title>
+  <title>Better Believe | Classic Chicago – Sunday Edition</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" href="../../../favicon.ico" type="image/x-icon">
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;1,400&family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap" rel="stylesheet">
@@ -220,8 +220,86 @@
       display: block;
     }
 
+    .article-body a {
+      color: #b51c20;
+      text-decoration: none;
+      border-bottom: 1px dashed #b51c20;
+      font-weight: 700;
+    }
+
+    .article-body a:hover {
+      border-bottom-style: solid;
+    }
+
     figure {
       margin: 36px 0;
+    }
+
+    .video-figure {
+      max-width: 400px;
+      margin: 36px auto;
+    }
+
+    .video-label {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: 'Lato', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: #b51c20;
+      margin-bottom: 10px;
+    }
+
+    .video-label svg {
+      width: 14px;
+      height: 14px;
+      fill: #b51c20;
+    }
+
+    .video-wrap {
+      position: relative;
+    }
+
+    .video-figure video {
+      width: 100%;
+      height: auto;
+      display: block;
+      background: #000;
+    }
+
+    .video-wrap::after {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 64px;
+      height: 64px;
+      margin: -32px 0 0 -32px;
+      border-radius: 50%;
+      background: rgba(0, 0, 0, 0.55);
+      pointer-events: none;
+    }
+
+    .video-wrap::before {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      margin: -14px 0 0 -9px;
+      border-style: solid;
+      border-width: 14px 0 14px 22px;
+      border-color: transparent transparent transparent #fff;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .video-wrap.playing::after,
+    .video-wrap.playing::before {
+      display: none;
     }
 
     figure img {
@@ -289,6 +367,7 @@
         <a href="../../../index.html">Home</a>
         <a href="../datebook/">DateBook</a>
         <a href="../daily-star-december/">Astrochart</a>
+        <a href="../../../editorial.html">Editors’ Page</a>
         <button class="hamburger-btn" id="hamburger-btn" aria-label="More">&#9776;</button>
       </div>
       <div class="hamburger-menu" id="hamburger-menu">
@@ -300,34 +379,106 @@
     </nav>
   </header>
 
-  <!-- dev2-only
+  <!-- dev2-only -->
   <div class="internal-nav">
   </div>
-  -->
 
   <main>
     <div class="article-wrapper">
 
-      <div class="article-category">Fashion Trends</div>
+      <div class="article-category">Arts</div>
 
-      <h1 class="article-title">Marcy's Picks</h1>
-      
-      <div class="article-meta">By <a href="../../../about.html#marcy-carmack">Marcy Carmack</a> &nbsp;&bull;&nbsp; December 6, 2026</div>
+      <h1 class="article-title">Better Believe</h1>
+
+      <div class="article-meta">By <a href="../../../about.html#sigalit-zetouni">Sigalit Zetouni</a> &nbsp;&bull;&nbsp; December 13, 2026</div>
 
       <figure class="hero-figure">
-        <img src="IMG_1724.JPG" alt="Marcy's Picks">
+        <img src="IMG_0284.JPG" alt="Founder Suzette Bross with honoree Andre &ldquo;Add-2&rdquo; Daniels at the 2026 Artists in Public School's benefit, Chicago.">
+        <figcaption>Founder Suzette Bross with honoree Andre &ldquo;Add-2&rdquo; Daniels at the 2026 Artists in Public School&rsquo;s benefit, Chicago. Courtesy AiPS. Photo: Dylan Yarbrough</figcaption>
       </figure>
 
-      
       <div class="article-body">
 
-        <p style="color:#999; font-style:italic;">[Article text coming soon]</p>
+        <p>This year a magical autumn began on October 22 at The Arts Club of Chicago, where more than two hundred guests gathered to celebrate the annual Artists in Public Schools (AiPS) fundraising Gala.</p>
+
+        <p>Since its inception in 2017 by artist/photographer Suzette Bross, AiPS (formerly CPS Lives) has been instrumental in uniting artists and cultural movers with Chicago Public Schools (CPS) via paid artist residencies. AiPS has been turning public school environments into venues of creativity. The not-for-profit organization has been successful in generating opportunities for working and emerging artists to connect with students and faculty at CPS, and develop innovative and meaningful art experiences.</p>
+
+        <p>At the Gala, AiPS presented the 2026 Honoree and Special Guest, Andre &ldquo;Add-2&rdquo; Daniels, a recording artist, educator, mentor, community activist, president of the Chicago chapter of the Grammys, founder of the free recording studio &ldquo;Haven Studios,&rdquo; regional director of Guitars Over Guns, speaker, and so much more. Adjunct Professor at Chicago&rsquo;s Columbia College, teaching history of audio, songwriting, and Hip Hop ensemble, Daniels was featured on multiple platforms that included National Geographic, Red Table Talk, Apple, Vans, Boost Mobile, Redbull, CBS, NBC, Nike, Adidas, TUMI, and Tribeca Film Festival.</p>
+
+        <figure class="video-figure">
+          <div class="video-label">
+            <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            Watch the video
+          </div>
+          <div class="video-wrap" id="aipsVideoWrap">
+            <video controls playsinline poster="video-poster.jpg" id="aipsVideo">
+              <source src="aips-gala-video.mp4" type="video/mp4">
+            </video>
+          </div>
+          <figcaption>Guitars Over Guns performs &ldquo;Better Believe&rdquo; at the AiPS Gala. Video: Sigalit Zetouni</figcaption>
+        </figure>
+
+        <script>
+          (function() {
+            var vid = document.getElementById('aipsVideo');
+            var wrap = document.getElementById('aipsVideoWrap');
+            if (!vid || !wrap) return;
+            ['play', 'playing'].forEach(function(evt) {
+              vid.addEventListener(evt, function() { wrap.classList.add('playing'); });
+            });
+            vid.addEventListener('pause', function() {
+              if (vid.currentTime === 0) wrap.classList.remove('playing');
+            });
+          })();
+        </script>
+
+        <p>Guests of the AiPS Gala were electrified by Guitars Over Guns, as the young musicians who were led by Daniels, performed their song entitled &ldquo;Better Believe&rdquo;. Created in collaboration with Evanston native, devoted Chicago Cubs fan, Eddie Vedder of Pearl Jam, the song debuted at the grand opening of the Obama Presidential Center. Daniels&rsquo; decades of work, inspiring and mentoring Chicago youth, has been harmonious with the AiPS mission to transform classrooms into vibrant, creative hubs. In a 2025 interview to N&rsquo;DIGO, Daniels explained that &ldquo;Guitars Over Guns&hellip;a music mentoring program started by Chad Bernstein in Miami that has grown to Chicago&hellip; (hiring) musicians to be mentors to youth in middle school, high school, and community spaces&hellip;(focusing) on the creative and overall wellness of the mentees&hellip;Our (free to participants) programs (have given) youth an alternative to negative choices by providing guidance through individuals who care.&rdquo; Daniels also added &ldquo;I originally started as a mentor. I was the first rap mentor of the Chicago region and have been with the organization for 11 years. I fell in love with the fact that we were in schools and places that needed us, and not just schools or places that could afford it&rdquo;. (<a href="https://ndigo.com/2025/09/15/andre-add-2-daniels-chicago-regional-director-guitars-over-guns/" target="_blank" rel="noopener">N&rsquo;DIGO, Sept. 2025</a>)</p>
+
+        <p>Gala guests were invited to take part in the interactive work led by Chicago artist and AiPS Class of 2021 residency artist Dorian Sylvain (b. 1960,) who painted the stunning background of the canvas, and current AiPS residency Chicago artist Raspy Rivera (b. 1989). Guests and artists responded to the question, &ldquo;What does art mean to you?&rdquo; and together created a singular piece that was featured in the exciting live auction that followed. The live auction energized the guests as they also bid on The Wieners Circle Experience, generously donated twice by co-owner Matt Brewer.</p>
+
+        <figure>
+          <img src="art-together.jpg" alt="AiPS 2026 Gala, The Arts Club of Chicago.">
+          <figcaption>AiPS 2026 Gala, The Arts Club of Chicago. Photo: Dylan Yarbrough</figcaption>
+        </figure>
+
+        <figure>
+          <img src="dorian-sylvain.jpeg" alt="Artist Dorian Sylvain">
+          <figcaption>2026 AiPS Gala. Artist Dorian Sylvain. Photo: S. Zetouni</figcaption>
+        </figure>
+
+        <figure>
+          <img src="interactive-canvas-full.jpeg" alt="A view of the interactive work &ldquo;What does art mean to you?&rdquo; created by artist Dorian Sylvain and the 2026 AiPS Gala guests.">
+          <figcaption>A view of the interactive work &ldquo;What does art mean to you?&rdquo; created by artist Dorian Sylvain and the 2026 AiPS Gala guests. Photo: S. Zetouni</figcaption>
+        </figure>
+
+        <figure>
+          <img src="bidding-room.jpg" alt="AiPS 2026 Gala, The Arts Club of Chicago.">
+          <figcaption>AiPS 2026 Gala, The Arts Club of Chicago. Photo: Dylan Yarbrough</figcaption>
+        </figure>
+
+        <figure>
+          <img src="live-auction.jpg" alt="AiPS 2026 Gala, The Arts Club of Chicago.">
+          <figcaption>AiPS 2026 Gala, The Arts Club of Chicago. Photo: Dylan Yarbrough</figcaption>
+        </figure>
+
+        <p>The Gala was co-chaired by board of directors members Jacquie Amacher and Michael T. Noonan. Amacher noted that &ldquo;Our 2026 Gala proved without a doubt that &lsquo;Art Means Something.&rsquo; Chicago artists, art patrons, Chicago Public Schools educators and families, and our generous 2026 sponsors and supporters brought that conviction to life, demonstrating what&rsquo;s possible when a city invests in its youth and arts ecosystem. Because of this vital support, we will continue transforming public schools into thriving hubs of creativity and opportunity.&rdquo;</p>
+
+        <figure>
+          <img src="co-chairs-honoree-founder.jpg" alt="2026 AiPS Gala, left to right: Co-chair Michael T. Noonan, honoree Andre &ldquo;Add-2&rdquo; Daniels (holding his child), co-chair Jacquie Amacher, founder Suzette Bross.">
+          <figcaption>2026 AiPS Gala. Left to right: Co-chair Michael T. Noonan, honoree Andre &ldquo;Add-2&rdquo; Daniels (holding his child), co-chair Jacquie Amacher, founder Suzette Bross. Photo: Dylan Yarbrough</figcaption>
+        </figure>
+
+        <p>Noonan added &ldquo;Artists in Public Schools reminds us how important art, artistic expression and community is for Chicago Public School kids and their communities. The Gala embodied all of that, and I&rsquo;m honored to have had the privilege of co-chairing for the past two years. I have no doubt they will continue to push for more purposeful, representative and impactful shared art experiences for artists and Chicago&rsquo;s youth&rdquo;. (<a href="https://artistsinpublicschools.org/news_event/2026-artists-in-public-schools-gala-press-release" target="_blank" rel="noopener">AiPS 2026 Gala press release</a>)</p>
+
+        <p>The Gala raised over $150,000 of financial support, exceeding its goal and setting a historic high. The charitable funds raised will provide essential underwriting of artists residencies CPS that have placed 106 artists in 97 schools across 67 Chicago neighborhoods over the past nine years. Moreover the 2026 AiPS Gala was made possible by the generous donations of private and corporate sponsors.</p>
+
+        <p>&ldquo;It&rsquo;s now or never&rdquo; as sung by Elvis, but we can&rsquo;t wait for the 2027 Gala!</p>
 
       </div><!-- end article-body -->
 
       <!-- About the Author -->
       <div style="margin: 32px 0 24px; text-align: center; font-family: 'Lato', sans-serif; font-size: 13px; color: #999; text-transform: uppercase; letter-spacing: 0.08em;">
-        <a href="../../../about.html#marcy-carmack" style="color: #b51c20; text-decoration: none; border-bottom: 1px dashed #b51c20;">About the Author: Marcy Carmack &rarr;</a>
+        <a href="../../../about.html#sigalit-zetouni" style="color: #b51c20; text-decoration: none; border-bottom: 1px dashed #b51c20;">About the Author: Sigalit Zetouni &rarr;</a>
       </div>
 
       <!-- Feedback Widget -->
@@ -463,8 +614,8 @@
 
       <!-- Article Navigation — order must match homepage card order -->
       <div class="edition-nav">
-        <a href="../drake-boehm-jane-addams/" class="back-link"><img src="../drake-boehm-jane-addams/navthumb.jpg" class="nav-thumb" alt=""> &larr; Previous: Jane Addams Hull House Museum Hosts Book Launch, Celebrating the Legacy of the Hull House Theater</a>
-        <a href="../../../index.html" class="back-link">Back to Sunday Edition &rarr;</a>
+        <a href="../1301-astor-art-deco/" class="back-link"><img src="../1301-astor-art-deco/navthumb.jpg" class="nav-thumb" alt=""> &larr; Previous: David Adler Art Deco And the Chicago Icons Who Loved It</a>
+        <a href="../jill-lowe-osculation/" class="back-link">Next: Osculation &ndash; A Kiss Is Just A Kiss <img src="../jill-lowe-osculation/navthumb.jpg" class="nav-thumb" alt=""> &rarr;</a>
       </div>
       <!-- First article: <a href="../index.html" class="back-link">&larr; Back to Sunday Edition</a> -->
       <!-- Last article:  <a href="../../../index.html" class="back-link">Back to Sunday Edition &rarr;</a> -->
@@ -497,8 +648,8 @@
 
   <!-- Keyboard nav — prevUrl/nextUrl must match the edition-nav links above -->
   <script>
-    var prevUrl = '../drake-boehm-jane-addams/';
-    var nextUrl = '../../../index.html';
+    var prevUrl = '../1301-astor-art-deco/';
+    var nextUrl = '../jill-lowe-osculation/';
     document.addEventListener('keydown', function(e) {
       var tag = (e.target.tagName || '').toLowerCase();
       if (tag === 'input' || tag === 'textarea' || tag === 'select' || e.target.isContentEditable) return;

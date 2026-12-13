@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- GA4-disabled
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-5J2HWKC0B1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-5J2HWKC0B1');
+  </script>
+  -->
+  <meta charset="UTF-8">
+  <title>Marcy's Picks: The Holiday Edit | Classic Chicago – Sunday Edition</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="../../../favicon.ico" type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;1,400&family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background: #fff;
+      color: #222;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      padding: 20px 0;
+      border-bottom: 1px solid #eee;
+    }
+
+    .logo-container {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .logo-container img {
+      width: 390px;
+      height: auto;
+    }
+
+    nav {
+      border-top: 1px solid #eee;
+      border-bottom: 1px solid #eee;
+      padding: 10px 0;
+    }
+
+    .nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 16px;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .nav-inner a {
+      font-family: 'Lato', sans-serif;
+      font-size: 16px;
+      font-weight: 400;
+      color: #d41f1f;
+      text-decoration: none;
+      text-transform: uppercase;
+      margin: 0 15px;
+      padding: 5px 0;
+      letter-spacing: 0.05em;
+    }
+
+    .nav-inner a:hover {
+      color: #b51c20;
+      text-decoration: underline;
+    }
+
+    .article-wrapper {
+      max-width: 780px;
+      margin: 0 auto 60px;
+      padding: 0 20px;
+    }
+
+    .article-category {
+      font-family: 'Lato', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      color: #b51c20;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      text-align: center;
+      margin: 40px 0 12px;
+    }
+
+    h1.article-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 42px;
+      font-weight: 700;
+      line-height: 1.2;
+      text-align: center;
+      margin: 0 0 14px;
+      color: #111;
+    }
+
+    .article-subtitle {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 20px;
+      font-style: italic;
+      font-weight: 400;
+      text-align: center;
+      color: #666;
+      margin: 0 0 20px;
+      line-height: 1.4;
+    }
+
+    .article-meta {
+      font-family: 'Lato', sans-serif;
+      font-size: 13px;
+      color: #888;
+      text-align: center;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 32px;
+      border-bottom: 1px solid #eee;
+      padding-bottom: 24px;
+    }
+
+    .article-meta a {
+      color: #b51c20;
+      text-decoration: none;
+    }
+
+    .article-intro {
+      font-size: 18px;
+      line-height: 1.75;
+      color: #333;
+      margin-bottom: 32px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid #eee;
+    }
+
+    .article-body p {
+      font-size: 17px;
+      color: #333;
+      margin-bottom: 20px;
+    }
+
+    .article-body h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 24px;
+      font-weight: 700;
+      color: #111;
+      margin: 40px 0 16px;
+      padding-top: 8px;
+      border-top: 1px solid #eee;
+    }
+
+    .article-body .pullquote {
+      font-size: 22px;
+      font-style: italic;
+      color: #555;
+      border-left: 4px solid #b51c20;
+      padding: 10px 20px;
+      margin: 30px 0;
+    }
+
+    /* CCM interviews: each "CCM:" question is <p class="qa-question">, answer paragraphs are plain <p> */
+    .article-body .qa-question {
+      margin-top: 32px;
+      font-weight: 700;
+      border-left: 3px solid #b51c20;
+      padding-left: 12px;
+    }
+
+    .edition-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid #ddd;
+    }
+
+    .back-link {
+      display: inline-block;
+      font-family: 'Lato', sans-serif;
+      font-size: 14px;
+      text-transform: uppercase;
+      color: #b51c20;
+      text-decoration: none;
+      border-bottom: 1px dashed #b51c20;
+    }
+
+    .back-link:hover {
+      color: #d41f1f;
+      border-bottom: 1px solid #d41f1f;
+    }
+
+    .nav-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      max-width: 260px;
+    }
+
+    .nav-thumb {
+      width: 70px;
+      height: 70px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .hero-figure {
+      margin: 0 0 36px;
+    }
+
+    .hero-figure img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    figure {
+      margin: 36px 0;
+    }
+
+    figure img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    figure.product-shot {
+      max-width: 320px;
+      margin: 20px auto;
+    }
+
+    .article-body a {
+      color: #b51c20;
+      text-decoration: none;
+      border-bottom: 1px dashed #b51c20;
+      font-weight: 700;
+    }
+
+    .article-body a:hover {
+      border-bottom-style: solid;
+    }
+
+    .hero-figure figcaption,
+    figure figcaption {
+      font-family: 'Lato', sans-serif;
+      font-size: 15px;
+      color: #666;
+      text-align: center;
+      margin-top: 8px;
+      font-style: italic;
+    }
+
+    footer {
+      background: #333;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+      margin-top: 60px;
+    }
+
+    .social-links { margin-bottom: 20px; }
+    .social-links a { display: inline-block; margin: 0 10px; transition: opacity 0.3s; }
+    .social-links a:hover { opacity: 0.7; }
+    .social-links svg { width: 32px; height: 32px; fill: #fff; }
+
+    .copyright {
+      font-family: 'Lato', sans-serif;
+      font-size: 14px;
+      color: #aaa;
+    }
+
+    .hamburger-btn{background:none;border:none;cursor:pointer;font-size:22px;color:#d41f1f;padding:2px 8px;margin-left:10px;line-height:1;font-family:'Lato',sans-serif;}
+    .hamburger-menu{display:none;background:#fff;border-bottom:1px solid #eee;text-align:center;padding:10px 0;}
+    .hamburger-menu.open{display:block;}
+    .hamburger-menu a{font-family:'Lato',sans-serif;font-size:15px;font-weight:400;color:#d41f1f;text-decoration:none;text-transform:uppercase;display:inline-block;margin:0 15px;padding:5px 0;letter-spacing:0.05em;}
+    .internal-nav{background:#f9f5f0;border-bottom:1px solid #e0d8ce;padding:6px 0;text-align:center;font-family:'Lato',sans-serif;font-size:12px;}
+    .internal-nav a{color:#7a5c3a;text-decoration:none;margin:0 10px;text-transform:uppercase;letter-spacing:0.06em;}
+    .internal-nav a:hover{text-decoration:underline;}
+    @media (max-width: 600px) {
+      h1.article-title { font-size: 32px; }
+      .article-subtitle { font-size: 17px; }
+      .article-intro { font-size: 16px; }
+      .article-body p { font-size: 16px; }
+    }
+  </style>
+  <script src="../../../dark-mode.js"></script>
+  <script src="../../../read-depth.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <div class="logo-container">
+      <a href="../../../index.html">
+        <img src="../../../logo.jpg" alt="Classic Chicago Magazine">
+      </a>
+    </div>
+    <nav>
+      <div class="nav-inner">
+        <a href="../../../index.html">Home</a>
+        <a href="../datebook/">DateBook</a>
+        <a href="../daily-star-december/">Astrochart</a>
+        <a href="../../../editorial.html">Editors’ Page</a>
+        <button class="hamburger-btn" id="hamburger-btn" aria-label="More">&#9776;</button>
+      </div>
+      <div class="hamburger-menu" id="hamburger-menu">
+        <a href="../../../about.html">About</a>
+        <a href="../../../subscribe.html">Subscribe</a>
+        <a href="../../../advertise.html">Advertise</a>
+        <a href="../../../write-for-us.html">Write for Us</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- dev2-only -->
+  <div class="internal-nav">
+  </div>
+
+  <main>
+    <div class="article-wrapper">
+
+      <div class="article-category">Fashion Trends</div>
+
+      <h1 class="article-title">Marcy's Picks: The Holiday Edit</h1>
+
+      <div class="article-meta">By <a href="../../../about.html#marcy-carmack">Marcy Carmack</a> &nbsp;&bull;&nbsp; December 13, 2026</div>
+
+      <div class="article-body">
+
+        <p>The idea for this year&rsquo;s list began with a Moncler Grenoble silk scarf. Unfortunately, it sold out, but it got me thinking about the men in our lives and their growing love of the outdoors. Men may have given up wearing ties, but perhaps they&rsquo;ll embrace a silk scarf&mdash;especially one with a nod to hunting and fishing. Not while hunting or fishing, of course! <a href="https://www.neimanmarcus.com/p/moncler-foulard-prod290350124?childItemId=NMNFTR9_&amp;msid=5688394&amp;navpath=cat000000_cat000672_cat80410737&amp;page=0&amp;position=24" target="_blank" rel="noopener">Shop: Moncler Grenoble scarf</a></p>
+
+        <figure class="product-shot">
+          <img src="moncler-grenoble-scarf.jpg" alt="Moncler Grenoble silk scarf">
+        </figure>
+
+        <p>Moncler has plenty of other handsome options, including this geometric jacquard sweater in a wool and alpaca blend. Just right for a man by the fire, out on the town, or anywhere in between. <a href="https://www.moncler.com/en-us/men/ready-to-wear/sweaters-and-cardigans/geometric-jacquard-wool-and-alpaca-blend-sweater-beige-and-gray-L20979C00004N1206P02.html" target="_blank" rel="noopener">Shop: Moncler sweater</a></p>
+
+        <figure class="product-shot">
+          <img src="moncler-sweater.jpg" alt="Moncler geometric jacquard wool and alpaca blend sweater">
+        </figure>
+
+        <p>Filson is a new discovery for me. An American original founded in Seattle in 1897, it has a rugged, rough-and-tumble sensibility rooted in outfitting prospectors, hunters and outdoorsmen. A more approachable alternative to Moncler, and you can never go wrong with a beautiful hand-knit wool sweater. <a href="https://www.filson.com/products/handmade-full-zip-sweater-dark-tan" target="_blank" rel="noopener">Shop: Filson handmade full-zip sweater</a></p>
+
+        <figure class="product-shot">
+          <img src="filson-sweater.jpg" alt="Filson handmade full-zip sweater">
+        </figure>
+
+        <p>FORLOH, on the other hand, first caught my attention in 2020. The American brand was founded that year in Whitefish, Montana, where my dearest childhood friend&rsquo;s son lives. We visited for Thanksgiving, and I came home with a belt. I don&rsquo;t hunt! And the name? FORLOH stands for For the Love of Hunting.</p>
+
+        <p>Two pieces caught my eye: the Brush to Mountain Pro Pant, made for rugged terrain, and an ultralight rain poncho for those unexpected changes in weather. <a href="https://forloh.com/collections/shop-mens-outdoor-clothing/products/mens-brush-to-mountain-pro-pant" target="_blank" rel="noopener">Shop: FORLOH Men&rsquo;s Brush to Mountain Pro Pant</a> &middot; <a href="https://forloh.com/collections/shop-mens-outdoor-clothing/products/lightweight-waterproof-rain-poncho" target="_blank" rel="noopener">Shop: FORLOH Ultralight Rain Poncho</a></p>
+
+        <div style="display: flex; gap: 16px;">
+          <figure class="product-shot" style="flex: 1; margin: 18px 0; max-width: none;">
+            <img src="forloh-pant.jpg" alt="FORLOH Men's Brush to Mountain Pro Pant">
+          </figure>
+          <figure class="product-shot" style="flex: 1; margin: 18px 0; max-width: none;">
+            <img src="forloh-poncho.jpg" alt="FORLOH Ultralight Rain Poncho">
+          </figure>
+        </div>
+
+        <p>Christofle is always a lovely choice for a gift. This stainless steel frame is a no-brainer for the right person. We live in a digital age, but there&rsquo;s still something wonderful about having a photograph in a frame. It keeps us grounded. <a href="https://www.neimanmarcus.com/p/christofle-america-stainless-steel-frame-5-x-7-prod285720309?childItemId=NMHHQZ4_&amp;msid=5485846&amp;position=1" target="_blank" rel="noopener">Shop: Christofle America stainless steel frame</a></p>
+
+        <figure class="product-shot">
+          <img src="christofle-america-stainless-steel-frame.jpg" alt="Christofle America stainless steel frame">
+        </figure>
+
+        <p>For a little modernism, these Zaha Hadid salt and pepper shakers are just the thing. Functional, sculptural and anything but ordinary. <a href="https://www.neimanmarcus.com/p/zaha-hadid-design-duo-mini-salt-prod290960233?childItemId=NMHJ2LK_&amp;msid=5724419&amp;position=29" target="_blank" rel="noopener">Shop: Zaha Hadid Design mini salt and pepper set</a></p>
+
+        <figure class="product-shot">
+          <img src="zaha-hadid-salt-pepper-set.jpg" alt="Zaha Hadid Design mini salt and pepper set">
+        </figure>
+
+        <p>A beautiful book is always a welcome gift, and this TASCHEN volume on Pucci is perfect for your favorite fashionista. The house&rsquo;s exuberant prints and unmistakable colors practically leap off the page. The book features text by Vanessa Friedman of <em>The New York Times</em>. <a href="https://www.neimanmarcus.com/p/taschen-pucci-fashion-s-prod293110078?childItemId=NMHJA11_&amp;msid=5885049&amp;navpath=cat000000_cat000672_cat80340803&amp;page=0&amp;position=65" target="_blank" rel="noopener">Shop: TASCHEN: Pucci</a></p>
+
+        <figure class="product-shot">
+          <img src="taschen-pucci-book.jpg" alt="TASCHEN: Pucci book">
+        </figure>
+
+        <p>STAUD is a Los Angeles label with a knack for making a statement without making a big investment. This Goodnight Moon bag is a stylish way to refresh a holiday look without breaking the bank. <a href="https://www.neimanmarcus.com/p/staud-goodnight-moon-leather-bag-prod291200800?childItemId=NMV755G_&amp;msid=5729043&amp;navpath=cat000000_cat000672_cat80410737&amp;page=0&amp;position=52" target="_blank" rel="noopener">Shop: STAUD Goodnight Moon leather bag</a></p>
+
+        <figure class="product-shot">
+          <img src="staud-goodnight-moon-leather-bag.jpg" alt="STAUD Goodnight Moon leather bag">
+        </figure>
+
+        <p>What would Christmas be without Ralph Lauren? And what&rsquo;s winter without a sweater? This is his iconic flag sweater in a fresh shade of blue. <a href="https://www.neimanmarcus.com/p/polo-ralph-lauren-20-2-cotton-long-prod292760086?childItemId=NMNG4BC_&amp;msid=5761260&amp;position=0" target="_blank" rel="noopener">Shop: Polo Ralph Lauren flag sweater</a></p>
+
+        <figure class="product-shot">
+          <img src="polo-ralph-lauren-flag-sweater.jpg" alt="Polo Ralph Lauren flag sweater">
+        </figure>
+
+        <p>Tory Burch has become synonymous with American style. If you have a devotee on your list, this little Reva ballet bag charm is perfectly perfect. <a href="https://www.toryburch.com/en-us/accessories/bag-charms-key-rings/reva-ballet-bag-charm/186382.html?color=202" target="_blank" rel="noopener">Shop: Tory Burch Reva ballet bag charm</a></p>
+
+        <figure class="product-shot">
+          <img src="toryburch-charm.jpg" alt="Tory Burch Reva ballet bag charm">
+        </figure>
+
+        <p>With designer prices reaching astronomical heights, a whole crop of more accessible labels and designs has emerged. Rue de Verneuil is a French handbag brand with a certain charm. I love the look of this bag and the brand&rsquo;s aesthetic&mdash;a bit like Kate Spade if she were French. <a href="https://www.ruedeverneuil.com/products/periple-s-hunting-tweed-brown" target="_blank" rel="noopener">Shop: Rue de Verneuil Periple S Hunting Tweed bag</a></p>
+
+        <figure class="product-shot">
+          <img src="ruedeverneuil-bag.jpg" alt="Rue de Verneuil Periple S Hunting Tweed bag">
+        </figure>
+
+        <p>Burberry&rsquo;s collaboration with Smythson of Bond Street brings together two houses with serious history. Before smartphones, I relied on a featherweight Smythson address book year after year when I lived in New York. It suited my minimalist yearnings perfectly. Burberry dates to 1856 and Smythson to 1887. They carry equal gravitas. <a href="https://us.burberry.com/burberry-x-smythson-panama-leather-soho-notebook-p81358091" target="_blank" rel="noopener">Shop: Burberry x Smythson Panama leather Soho notebook</a></p>
+
+        <figure class="product-shot">
+          <img src="burberry-notebook.jpg" alt="Burberry x Smythson Panama leather Soho notebook">
+        </figure>
+
+        <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 24px; margin: 48px 0 20px;">A Little Help from My Friends</h2>
+
+        <p>Stanley Smith and I started Fashion Coffee Hour during Covid as a respite for fashion enthusiasts. Now in our seventh year, we&rsquo;re still going strong. This time, I&rsquo;ve invited our members to share a gift they&rsquo;d love to give&mdash;or receive. Their choices are as individual as they are.</p>
+
+        <p><strong>Jane</strong>, an interior designer by trade, loves fashion&mdash;but she may love having options even more. Her pick is a little black dress by Trina Turk, with two Cult Gaia bags to change things up. Why settle for one look when you can have three? <a href="https://www.trinaturk.com/products/romance-2-dress" target="_blank" rel="noopener">Shop: Trina Turk dress</a> &middot; <a href="https://cultgaia.com/products/brielle-wrislet-rich-clay" target="_blank" rel="noopener">Shop: Cult Gaia Brielle wristlet</a> &middot; <a href="https://cultgaia.com/products/eve-clutch-brushed-brass" target="_blank" rel="noopener">Shop: Cult Gaia Eve clutch</a></p>
+
+        <div style="display: flex; gap: 16px;">
+          <figure class="product-shot" style="flex: 1; margin: 18px 0; max-width: none;">
+            <img src="trinaturk-dress.png" alt="Trina Turk dress">
+          </figure>
+          <figure class="product-shot" style="flex: 1; margin: 18px 0; max-width: none;">
+            <img src="cultgaia-wristlet.jpg" alt="Cult Gaia Brielle wristlet">
+          </figure>
+          <figure class="product-shot" style="flex: 1; margin: 18px 0; max-width: none;">
+            <img src="cultgaia-clutch.jpg" alt="Cult Gaia Eve clutch">
+          </figure>
+        </div>
+
+        <p><strong>Stephanie</strong>, a hospitality expert and longtime Fashion Coffee Hour member, gives her stamp of approval to Nikon&rsquo;s Travelite binoculars, one of the brand&rsquo;s most popular compact styles. She and her husband used them to spot owls in Africa. Her advice? Pay attention to weight and grip. <a href="https://www.nikonusa.com/p/travelite-12x25/7279/overview" target="_blank" rel="noopener">Shop: Nikon Travelite 12x25 binoculars</a></p>
+
+        <figure class="product-shot">
+          <img src="nikon-binoculars.png" alt="Nikon Travelite 12x25 binoculars">
+        </figure>
+
+        <p><strong>Hana</strong>, a Chicago artist and Fashion Coffee Hour member, chose a mesh dress by Jean Paul Gaultier. Mesh is one of his signatures, and Hana loves this one for travel: it doesn&rsquo;t wrinkle and it&rsquo;s comfortable. And it&rsquo;s on sale! There are benefits to shopping late. <a href="https://www.nordstrom.com/s/9062232?color=44444GK3GE&amp;size=small" target="_blank" rel="noopener">Shop: Jean Paul Gaultier mesh dress</a></p>
+
+        <figure class="product-shot">
+          <img src="jeanpaulgaultier-dress.png" alt="Jean Paul Gaultier mesh dress">
+        </figure>
+
+        <p><strong>Ray</strong>, a longtime Fashion Coffee Hour member and 45-year Burberry veteran, is our resident expert and all-around good guy. His pick is this mid-length cashmere Hastings trench. A classic with a luxurious twist. <a href="https://us.burberry.com/mid-length-cashmere-hastings-trench-coat-p81331541" target="_blank" rel="noopener">Shop: Burberry mid-length cashmere Hastings trench coat</a></p>
+
+        <figure class="product-shot">
+          <img src="burberry-trench.jpg" alt="Burberry mid-length cashmere Hastings trench coat">
+        </figure>
+
+        <p><strong>Linda</strong>, a law school dean and Fashion Coffee Hour member, discovered her signature holiday candle more than 20 years ago while walking through Manhattan&rsquo;s Lower East Side. She wandered into a candle shop and was greeted by a scent that captured the essence of the holidays. It was Votivo Red Currant. She&rsquo;s been burning it&mdash;and giving it as a gift&mdash;ever since.</p>
+
+        <p>Like the scent of a blue spruce, Votivo Red Currant brings the holidays home. The difference? You get all that wonderful holiday fragrance without cutting down a tree, hauling it home and wrestling it into a stand. Sign me up! <a href="https://votivo.com/products/aromatic-cndl-red-currant" target="_blank" rel="noopener">Shop: Votivo Red Currant candle</a></p>
+
+        <figure class="product-shot">
+          <img src="votivo-candle.png" alt="Votivo Red Currant candle">
+        </figure>
+
+        <p><strong>DeAnna</strong>, one of our newest members and a Fashion &amp; Brand Strategist, has a personal style that is always a pleasure to see. Her newest favorite fragrance, Doux Ennui by THoO, is inspired by a Parisian caf&eacute;&mdash;pastries, fresh bread and caf&eacute; lattes. She loves its sweetness and how it blends with her own natural sweetness. <a href="https://thoo.it/product/doux-ennui-en/" target="_blank" rel="noopener">Shop: THoO Doux Ennui fragrance</a></p>
+
+        <figure class="product-shot">
+          <img src="thoo-fragrance.jpg" alt="THoO Doux Ennui fragrance">
+        </figure>
+
+        <p><strong>Laura</strong>, our newest member, is a psychologist by day and a bon vivant with an insatiable appetite for culture. Between the symphony, ballet, food, wine and everything else that catches her interest, she is always on the go. Her choice is this vintage Biarritz Christofle ice bucket&mdash;perfect for someone who knows how to make an occasion of things. <a href="https://www.christofle.com/us_en/champagne-bucket-gallia-silverware-vintage-v04240000.html" target="_blank" rel="noopener">Shop: Christofle vintage Biarritz ice bucket</a></p>
+
+        <figure class="product-shot">
+          <img src="christofle-icebucket.png" alt="Christofle vintage Biarritz ice bucket">
+        </figure>
+
+        <p><strong>Jim</strong> loves diamonds. He had hoped to choose a spectacular diamond ring or necklace, but discovered that the major houses tend to reserve those pieces for private appointments rather than their websites. His choice is the Bvlgari Diva&rsquo;s Dream earrings&mdash;a little something for a man who has a soft spot for diamonds. <a href="https://www.bulgari.com/en-us/jewelry/earrings/divas-dream-earrings-rose-gold-361665" target="_blank" rel="noopener">Shop: Bulgari Diva&rsquo;s Dream earrings</a></p>
+
+        <figure class="product-shot">
+          <img src="bulgari-earrings.png" alt="Bulgari Diva's Dream earrings">
+        </figure>
+
+        <p><strong>Ann</strong>, our New York member, joins us on Zoom and keeps us up to date on the city&rsquo;s fashion scene. She&rsquo;s worked in retail at some of the top luxury houses and is now at Printemps, the French department store&rsquo;s first U.S. location in the historic One Wall Street building. Her pick is a Camille Fournet bag available only in New York and Paris. That&rsquo;s a pretty exclusive gift. <a href="https://us.printemps.com/shop/products/balancier-bag-mm-plisse" target="_blank" rel="noopener">Shop: Camille Fournet Balancier MM Pliss&eacute; bag at Printemps</a></p>
+
+        <figure class="product-shot">
+          <img src="camillefournet-bag.png" alt="Camille Fournet Balancier MM Plissé bag">
+        </figure>
+
+        <p><strong>Stanley</strong>, my Fashion Coffee Hour co-host, is a window dresser, a quick wit and one of the most creative people I know. His mind is always three steps ahead, and he operates at breakneck speed. He bikes everywhere, can pull together a window display in a flash, and somehow makes time for three church services every Sunday. This season, his windows at the historic Drake Hotel have earned great acclaim.</p>
+
+        <p>December is Stanley&rsquo;s busiest time of year, so his gift pick is a place he frequents: Starbucks. A practical choice for a man who rarely slows down long enough to shop! <a href="https://www.shop.starbucks.com/products/gift-card" target="_blank" rel="noopener">Shop: Starbucks gift card</a></p>
+
+        <figure class="product-shot">
+          <img src="starbucks-giftcard.webp" alt="Starbucks gift card">
+        </figure>
+
+        <p>And there you have it&mdash;my picks, along with a little inspiration from the friends who make Fashion Coffee Hour such a lively part of my week. Wishing everyone a holiday filled with good company, thoughtful gifts and a little style.</p>
+
+      </div><!-- end article-body -->
+
+      <!-- About the Author -->
+      <div style="margin: 32px 0 24px; text-align: center; font-family: 'Lato', sans-serif; font-size: 13px; color: #999; text-transform: uppercase; letter-spacing: 0.08em;">
+        <a href="../../../about.html#marcy-carmack" style="color: #b51c20; text-decoration: none; border-bottom: 1px dashed #b51c20;">About the Author: Marcy Carmack &rarr;</a>
+      </div>
+
+      <!-- Feedback Widget -->
+      <div style="margin: 56px 0 40px; padding: 28px 32px; border: 1px solid #e8e0d5; border-radius: 2px; background: #fdfaf7;">
+
+        <!-- Thumbs -->
+        <p style="font-family: 'Lato', sans-serif; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #888; margin: 0 0 14px;">Did you enjoy this article?</p>
+        <div style="display: flex; gap: 12px; margin-bottom: 8px;">
+          <button id="thumbUp" onclick="submitVote('Yes')" style="background: #f0f8f0; border: 1px solid #c8e6c9; border-radius: 4px; padding: 10px 22px; font-size: 22px; cursor: pointer; transition: all 0.15s;">&#128077;</button>
+          <button id="thumbDown" onclick="submitVote('No')" style="background: #fff8f8; border: 1px solid #ffcdd2; border-radius: 4px; padding: 10px 22px; font-size: 22px; cursor: pointer; transition: all 0.15s;">&#128078;</button>
+        </div>
+        <div id="voteConfirm" style="display: none; font-family: 'Lato', sans-serif; font-size: 13px; color: #2e7d32; margin-bottom: 20px; letter-spacing: 0.04em;">&#10003; Thanks for your vote!</div>
+
+        <!-- Comment Form -->
+        <div id="feedbackConfirm" style="display: none; text-align: center; padding: 12px 0;">
+          <p style="font-family: 'Lato', sans-serif; font-size: 16px; color: #555; margin: 0;">Thank you for your comment!</p>
+        </div>
+        <div id="feedbackForm" style="border-top: 1px solid #ece5dd; padding-top: 20px; margin-top: 16px;">
+          <p style="font-family: 'Lato', sans-serif; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #888; margin: 0 0 10px;">Leave a comment</p>
+          <form action="https://article-git-dev-johns-projects-e5fce345.vercel.app/api/submit-form" method="POST">
+            <input type="hidden" name="_subject" value="Classic Chicago Reader Comment">
+            <input type="text" name="_gotcha" value="" style="position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden;" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <input type="hidden" name="_next" id="feedbackReturn">
+            <input type="hidden" name="Page" id="page-tracking">
+            <input type="hidden" name="Environment" id="env-tracking">
+            <textarea name="comment" minlength="4" placeholder="Your comment..." style="width: 100%; box-sizing: border-box; padding: 10px 12px; font-family: Georgia, serif; font-size: 15px; border: 1px solid #ddd; border-radius: 2px; resize: vertical; min-height: 80px; margin-bottom: 10px;"></textarea>
+            <input type="email" name="email" placeholder="Your email (optional)" style="width: 100%; box-sizing: border-box; padding: 10px 12px; font-family: 'Lato', sans-serif; font-size: 14px; border: 1px solid #ddd; border-radius: 2px; margin-bottom: 14px;">
+            <button type="submit" style="background: #b51c20; color: #fff; border: none; padding: 10px 28px; font-family: 'Lato', sans-serif; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; border-radius: 2px; cursor: pointer;">Send</button>
+          </form>
+        </div>
+
+        <!-- Writer Pitch Prompt (shown for long comments) -->
+        <div id="writerPrompt" style="display: none; margin-top: 16px; padding: 16px 18px; background: #fff8f0; border-left: 3px solid #e67e22; font-family: 'Lato', sans-serif; font-size: 14px; color: #555;">
+          <p style="margin: 0 0 12px;">That's quite a bit to say &mdash; sounds like you might have an article in you. Want to submit this as a pitch instead of a comment?</p>
+          <button type="button" id="writerYesBtn" style="background: #b51c20; color: #fff; border: none; padding: 8px 20px; font-family: 'Lato', sans-serif; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; border-radius: 2px; cursor: pointer; margin-right: 8px;">Yes, I'd like to write for you</button>
+          <button type="button" id="writerNoBtn" style="background: none; color: #b51c20; border: 1px solid #b51c20; padding: 8px 20px; font-family: 'Lato', sans-serif; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; border-radius: 2px; cursor: pointer;">No, just post my comment</button>
+        </div>
+
+        <!-- Writer Application Form -->
+        <div id="writerForm" style="display: none; margin-top: 16px; border-top: 1px solid #ece5dd; padding-top: 20px;">
+          <p style="font-family: 'Lato', sans-serif; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #888; margin: 0 0 10px;">Write for Classic Chicago</p>
+          <input type="text" id="writerName" placeholder="Your name" style="width: 100%; box-sizing: border-box; padding: 10px 12px; font-family: 'Lato', sans-serif; font-size: 14px; border: 1px solid #ddd; border-radius: 2px; margin-bottom: 10px;">
+          <input type="email" id="writerEmail" placeholder="Your email" style="width: 100%; box-sizing: border-box; padding: 10px 12px; font-family: 'Lato', sans-serif; font-size: 14px; border: 1px solid #ddd; border-radius: 2px; margin-bottom: 10px;">
+          <textarea id="writerTopic" placeholder="What Chicago subject would you like to write about?" style="width: 100%; box-sizing: border-box; padding: 10px 12px; font-family: Georgia, serif; font-size: 15px; border: 1px solid #ddd; border-radius: 2px; resize: vertical; min-height: 60px; margin-bottom: 10px;"></textarea>
+          <button type="button" id="writerSubmitBtn" style="background: #b51c20; color: #fff; border: none; padding: 10px 28px; font-family: 'Lato', sans-serif; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; border-radius: 2px; cursor: pointer;">Submit Pitch</button>
+        </div>
+
+        <div id="writerConfirm" style="display: none; margin-top: 16px; text-align: center; font-family: 'Lato', sans-serif; font-size: 14px; color: #2e7d32;">
+          &#10003; Thanks! Judy and John will be in touch.
+        </div>
+
+        <script>
+          var base = window.location.href.split('?')[0];
+          document.getElementById('feedbackReturn').value = base + '?feedback=sent';
+          document.getElementById('page-tracking').value = document.title + ' — ' + base;
+          document.getElementById('env-tracking').value = (function(){ var h = window.location.hostname; if(h.indexOf('dev2') !== -1) return 'dev2'; if(h.indexOf('vercel') !== -1 || h.indexOf('localhost') !== -1) return 'dev'; return 'prod'; })();
+          if (window.location.search.indexOf('feedback=sent') !== -1) {
+            document.getElementById('feedbackForm').style.display = 'none';
+            document.getElementById('feedbackConfirm').style.display = 'block';
+          }
+          function submitVote(vote) {
+            fetch('https://article-git-dev-johns-projects-e5fce345.vercel.app/api/submit-form', {
+              method: 'POST',
+              headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
+              body: JSON.stringify({
+                vote: vote,
+                Page: document.getElementById('page-tracking').value,
+                Environment: document.getElementById('env-tracking').value,
+                _subject: 'Classic Chicago Quick Vote'
+              })
+            }).catch(function(){});
+            document.getElementById('thumbUp').disabled = true;
+            document.getElementById('thumbDown').disabled = true;
+            document.getElementById('thumbUp').style.opacity = (vote === 'Yes') ? '1' : '0.35';
+            document.getElementById('thumbDown').style.opacity = (vote === 'No') ? '1' : '0.35';
+            document.getElementById('voteConfirm').style.display = 'block';
+          }
+
+          // Long-comment writer-pitch prompt
+          (function() {
+            var WRITER_THRESHOLD = 500;
+            var commentForm = document.querySelector('#feedbackForm form');
+            var commentTextarea = commentForm.querySelector('textarea[name="comment"]');
+
+            commentForm.addEventListener('submit', function(e) {
+              if (commentTextarea.value.trim().length > WRITER_THRESHOLD) {
+                e.preventDefault();
+                document.getElementById('feedbackForm').style.display = 'none';
+                document.getElementById('writerPrompt').style.display = 'block';
+              }
+            });
+
+            document.getElementById('writerNoBtn').addEventListener('click', function() {
+              document.getElementById('writerPrompt').style.display = 'none';
+              document.getElementById('feedbackForm').style.display = 'block';
+              var sb = commentForm.querySelector('button[type="submit"]');
+              if (sb) { sb.disabled = true; sb.style.opacity = '0.6'; sb.textContent = 'Sending\u2026'; }
+              commentForm.submit();
+            });
+
+            document.getElementById('writerYesBtn').addEventListener('click', function() {
+              document.getElementById('writerPrompt').style.display = 'none';
+              document.getElementById('writerForm').style.display = 'block';
+            });
+
+            document.getElementById('writerSubmitBtn').addEventListener('click', function() {
+              var name = document.getElementById('writerName').value.trim();
+              var email = document.getElementById('writerEmail').value.trim();
+              var topic = document.getElementById('writerTopic').value.trim();
+              if (!name || !email || !topic) {
+                alert("Please fill in your name, email, and what you'd like to write about.");
+                return;
+              }
+              fetch('https://article-git-dev-johns-projects-e5fce345.vercel.app/api/submit-form', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
+                body: JSON.stringify({
+                  name: name,
+                  email: email,
+                  topic: topic,
+                  originalComment: commentTextarea.value,
+                  Page: document.getElementById('page-tracking').value,
+                  Environment: document.getElementById('env-tracking').value,
+                  _subject: 'Classic Chicago Writer Application'
+                })
+              }).catch(function(){});
+              document.getElementById('writerForm').style.display = 'none';
+              document.getElementById('writerConfirm').style.display = 'block';
+            });
+          })();
+        </script>
+      </div><!-- end feedback widget -->
+
+      <!-- Article Navigation — order must match homepage card order -->
+      <div class="edition-nav">
+        <a href="../francesco-soup-winter/" class="back-link"><img src="../francesco-soup-winter/navthumb.jpg" class="nav-thumb" alt=""> &larr; Previous: A Soup in Winter</a>
+        <a href="../../../index.html" class="back-link">Back to Sunday Edition &rarr;</a>
+      </div>
+      <!-- First article: <a href="../index.html" class="back-link">&larr; Back to Sunday Edition</a> -->
+      <!-- Last article:  <a href="../../../index.html" class="back-link">Back to Sunday Edition &rarr;</a> -->
+
+    </div><!-- end article-wrapper -->
+  </main>
+
+  <footer>
+    <div class="social-links">
+      <a href="https://www.facebook.com/ClassicChicagoMagazine/" target="_blank" title="Facebook">
+        <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+      </a>
+      <a href="https://twitter.com/classicchimag" target="_blank" title="Twitter">
+        <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+      </a>
+      <a href="https://www.instagram.com/classicchicagomagazine/" target="_blank" title="Instagram">
+        <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+      </a>
+      <a href="https://www.pinterest.com/classic_chicago/" target="_blank" title="Pinterest">
+        <svg viewBox="0 0 24 24"><path d="M12 0c-6.627 0-12 5.372-12 12 0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738.098.119.112.224.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.631-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146 1.124.347 2.317.535 3.554.535 6.627 0 12-5.373 12-12 0-6.628-5.373-12-12-12z"/></svg>
+      </a>
+    </div>
+    <div class="copyright">
+      COPYRIGHT &copy; Classic Chicago Magazine.<br>
+      All rights reserved.
+    </div>
+  </footer>
+
+  <script>(function(){var btn=document.getElementById('hamburger-btn');var menu=document.getElementById('hamburger-menu');if(btn&&menu){btn.addEventListener('click',function(){menu.classList.toggle('open');});document.addEventListener('click',function(e){if(!btn.contains(e.target)&&!menu.contains(e.target)){menu.classList.remove('open');}});}})();</script>
+
+  <!-- Keyboard nav — prevUrl/nextUrl must match the edition-nav links above -->
+  <script>
+    var prevUrl = '../francesco-soup-winter/';
+    var nextUrl = '../../../index.html';
+    document.addEventListener('keydown', function(e) {
+      var tag = (e.target.tagName || '').toLowerCase();
+      if (tag === 'input' || tag === 'textarea' || tag === 'select' || e.target.isContentEditable) return;
+      if (e.key === 'n' || e.key === 'N') { window.location.href = nextUrl; }
+      if (e.key === 'p' || e.key === 'P') { window.location.href = prevUrl; }
+      if (e.key === ' ' || e.key === 'PageDown') { e.preventDefault(); window.scrollBy(0, window.innerHeight * 0.85); }
+      if (e.key === 'PageUp') { e.preventDefault(); window.scrollBy(0, -window.innerHeight * 0.85); }
+    });
+  </script>
+
+<script>/* one submission per click: grey out Send once a comment is on its way (Nov 8, 2026) */document.addEventListener("submit",function(e){var f=e.target;if(!f||!f.action||f.action.indexOf("/api/submit-form")<0)return;setTimeout(function(){if(e.defaultPrevented)return;var b=f.querySelector("button[type=submit],input[type=submit]");if(b){b.disabled=true;b.style.opacity="0.6";b.style.cursor="default";if(b.tagName==="BUTTON")b.textContent="Sending\u2026";else b.value="Sending\u2026";}},0);},true);</script>
+</body>
+</html>
