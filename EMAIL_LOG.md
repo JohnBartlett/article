@@ -2449,3 +2449,18 @@ Per STATUS.md and this log, the Dec 6 edition was already published to master th
 | 846 | Dec 12, 7:19 PM (`1a26cc55e8b6b7ae`) | Sig, cc Judy | "Image and credit 5" — group photo of both co-chairs, the honoree (holding his child), and founder Suzette Bross | ✅ placed after the co-chairs quote paragraph |
 
 Marcy's and Judy's drafted follow-up replies (wallpaper fix + head-crop question; 5th gift-guide photo) were held pending explicit send approval per the standing email-send gate — "check" is never treated as that approval.
+
+### Check — 2026-12-12 20:12 ET (John: "check, as judy sent some emails"; branch dev2; cutoff epoch 1797121572 / this check's start epoch 1797124253)
+- Sources searched: same Tier 1 + Marcy + Francesco query, `after:2026/12/12` — 6 new messages since the previous check 45 minutes earlier
+- Result: all 6 processed and applied
+
+| # | Date | From | Item | Status |
+|---|---|---|---|---|
+| 847 | Dec 12, 7:27 PM (`1a26ccc9ed614f20`) | Sig, cc Judy | "Image and credit 6" — full view of the finished interactive canvas | ✅ placed in "Better Believe" (numbering corrected by #849 below) |
+| 848 | Dec 12, 7:37 PM (`1a26cd5977aa91a4`) | Sig, cc Judy | "Credit and image 6" — portrait of artist Dorian Sylvain | ✅ placed (numbering corrected by #849) |
+| 849 | Dec 12, 7:40 PM (`1a26cd82d167a66a`) | Sig, cc Judy | "Actually 7" — corrects #848: the Dorian Sylvain portrait is image 7, not 6 | ✅ both photos placed regardless of numbering mixup |
+| 850 | Dec 12, 8:02 PM (`1a26cec31429abb9`) | Judy | "We could add this to the Breakthrough Ball: Jeff Rathmell, Fumi and Sola Olapade" | ✅ added as a new figure |
+| 851 | Dec 12, 8:03 PM (`1a26ced438d3a3d0`) | Judy | "Take out of Breakthrough, not sure it's Bridget Rahr. Replace with the one I just sent" | ✅ swapped photo 5 for her replacement, used without a name caption per her note it's unlabeled |
+| 852 | Dec 12, 8:06 PM (`1a26cf02bc63813e`) | Judy, cc Sig | Reply to the final-look email: confirms the photo change above, "the issue is glorious," praises Sig's story | ✅ acknowledgment, no further action |
+
+Open items carried forward: #832 (Judy's "what do you want me to do for tomorrow?"), #833 (reader-form tally not yet done), #836 (Judy's domain-name scheduling call), #838 (Suzette photo "cuts off her head" — asked Judy to confirm, no reply yet).
