@@ -68,13 +68,13 @@ Held, not stubbed: Kipper Lance's Irish Georgian Society Dinner (Judy's own line
 
 ## Sources
 
-- 1301-astor-art-deco: `1a263059e3da570b` (text + 9 photos), `1a2558409fcdb944` (duplicate cover, resolved)
-- sig-aips-benefit: `1a25b5145f17de57` (text), `1a25b5d7104f8ff4` (photo + credit)
+- 1301-astor-art-deco: `1a263059e3da570b` (original text + 9 photos), `1a2558409fcdb944` (duplicate cover, resolved), `1a26c262b0b2e8ca` (Judy's Dec 12 photo-swap instructions), `1a26c3365b972e3b` (Judy's Dropbox folder + 4 picks), `1a26c91bd261325e` (Judy's wallpaper correction) -- current text is the original plus John's own added current-apartment paragraphs/photos, by design (see STATUS notes); the audit's text diff against the original-only source is expected, not an error
+- sig-aips-benefit: `1a25b5145f17de57`/`1a25b5d7104f8ff4` (superseded short placeholder, no longer current), `1a26c90a80d39018` (Sig's real full "Better Believe" text, the current source), `1a26ca5447864663` (images 2-4 + credit), `1a26cc55e8b6b7ae` (image 5 + credit), video texted directly (not emailed, no message ID)
 - jill-lowe-osculation: `1a24604ea03deda7` (PDF), `1a246057b2edd411` (21 ordered photos)
 - breakthrough-ball: `1a2684adbfcbcfc1` (text + captions + 13 Drive links)
 - david-sweet-sporting-life: `1a2526f13f5ff99e` (docx + 3 photos)
-- francesco-soup-winter: `1a2047e556686127` (docx + 3 photos, thread also has the Italian-language confusion)
-- marcys-gift-guide: `1a267f6bc5e7fb8e` (docx), `1a26ac31404cc79f` (closing paragraph)
+- francesco-soup-winter: `1a2047e556686127` (original Italian docx, superseded, no longer current), `1a26c40eb3558235` (Francesco's reply explaining the mix-up, with his real English docx attached -- this is the current source)
+- marcys-gift-guide: `1a267f6bc5e7fb8e` (docx), `1a26ac31404cc79f` (closing paragraph), `1a26c7fc724fef1e` (4 replacement photos), `1a26c8720a4de891` (5th replacement photo)
 
 ## Notes
 
