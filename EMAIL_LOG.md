@@ -2436,3 +2436,16 @@ Per STATUS.md and this log, the Dec 6 edition was already published to master th
 - #833 (16 reader-form votes, 7 comments, Christophe's address gap) — `reader-comments.html`/`editors/stats.html` tally still not done this session; address gap not yet verified
 - #836 (Judy's domain-name call) — needs John to schedule
 - #838 (Suzette photo "cuts off her head") — asked Judy to confirm whether it's still showing wrong, and on what device/page
+
+### Check — 2026-12-12 19:27 ET (John: "check" — standing instruction re-ran the email/text check rather than treating it as send approval; branch dev2; cutoff epoch 1797118877 / this check's start epoch 1797121572)
+- Sources searched: same Tier 1 + Marcy + Francesco query, `after:2026/12/12` — 4 new messages since the previous check 46 minutes earlier
+- Result: all 4 processed and applied
+
+| # | Date | From | Item | Status |
+|---|---|---|---|---|
+| 843 | Dec 12, 7:00 PM (`1a26ca5447864663`) | Sig, cc Judy | "Images and credit 2,3,4" — 3 photos (interactive canvas activity, silent-auction bidding table, live auction), shared caption (her email had a doubled "Photo: Photo: Dylan Yarbrough" — normalized to one) | ✅ all 3 placed in "Better Believe" at matching paragraphs |
+| 844 | Dec 12, 7:02 PM (`1a26cb5372abc4e4`) | Sig, cc Judy | "Video Clip texted" — a 41-second clip texted directly to John's phone (not from AiPS, not professional), asking if we'd like to use it | 🔁 open decision for John/Judy — this site has no video precedent; not embedded pending a decision |
+| 845 | Dec 12, 7:10 PM (`1a26cbc6868ddfb8`) | Judy | Unprompted thank-you: "so beautifully adding the photos and changing the wording... reads so well" | ✅ confirms she already saw the wallpaper fix and photo weave live, before John's own reply was sent — no action needed beyond the reply already drafted |
+| 846 | Dec 12, 7:19 PM (`1a26cc55e8b6b7ae`) | Sig, cc Judy | "Image and credit 5" — group photo of both co-chairs, the honoree (holding his child), and founder Suzette Bross | ✅ placed after the co-chairs quote paragraph |
+
+Marcy's and Judy's drafted follow-up replies (wallpaper fix + head-crop question; 5th gift-guide photo) were held pending explicit send approval per the standing email-send gate — "check" is never treated as that approval.
