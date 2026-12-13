@@ -2472,3 +2472,6 @@ Open items carried forward: #832 (Judy's "what do you want me to do for tomorrow
 ### Check — 2026-12-12 20:45 ET (John: "check emails"; branch dev2; cutoff epoch 1797124253 / this check's start epoch 1797126300)
 - Sources searched: same Tier 1 + Marcy + Francesco query, `after:2026/12/12` — 0 new messages since the previous check
 - Result: nothing new; no reply yet to the publication notification sent minutes ago
+
+| 855 | Dec 13, 12:13 AM (`1a26dd1cf8a9826a`) | Sig | "2 fixes" — video caption credit "Sigalit" -> "S.", and add "artist Raspy Rivera" to the interactive-canvas caption alongside Dorian Sylvain | ✅ applied, staged, published to production (master `42637fb9`); no email sent per John's instruction |
+| 856 | Dec 12, 10:23 PM (`1a26d6db1e9aeb34`) | Marcy Carmack | "Any chance you could take out the three little things to the left of the Camille bag?" — the Camille Fournet bag photo was a retailer screenshot with 3 alternate-view thumbnails stacked to the left of the main product shot | ✅ cropped to keep only the main bag photo, staged, published to production (master `ee4b7c2d`); no email sent per John's instruction |
