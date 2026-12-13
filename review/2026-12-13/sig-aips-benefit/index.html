@@ -241,10 +241,66 @@
       margin: 36px auto;
     }
 
+    .video-label {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: 'Lato', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: #b51c20;
+      margin-bottom: 10px;
+    }
+
+    .video-label svg {
+      width: 14px;
+      height: 14px;
+      fill: #b51c20;
+    }
+
+    .video-wrap {
+      position: relative;
+    }
+
     .video-figure video {
       width: 100%;
       height: auto;
       display: block;
+      background: #000;
+    }
+
+    .video-wrap::after {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 64px;
+      height: 64px;
+      margin: -32px 0 0 -32px;
+      border-radius: 50%;
+      background: rgba(0, 0, 0, 0.55);
+      pointer-events: none;
+    }
+
+    .video-wrap::before {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      margin: -14px 0 0 -9px;
+      border-style: solid;
+      border-width: 14px 0 14px 22px;
+      border-color: transparent transparent transparent #fff;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .video-wrap.playing::after,
+    .video-wrap.playing::before {
+      display: none;
     }
 
     figure img {
@@ -333,11 +389,31 @@
         <p>At the Gala, AiPS presented the 2026 Honoree and Special Guest, Andre &ldquo;Add-2&rdquo; Daniels, a recording artist, educator, mentor, community activist, president of the Chicago chapter of the Grammys, founder of the free recording studio &ldquo;Haven Studios,&rdquo; regional director of Guitars Over Guns, speaker, and so much more. Adjunct Professor at Chicago&rsquo;s Columbia College, teaching history of audio, songwriting, and Hip Hop ensemble, Daniels was featured on multiple platforms that included National Geographic, Red Table Talk, Apple, Vans, Boost Mobile, Redbull, CBS, NBC, Nike, Adidas, TUMI, and Tribeca Film Festival.</p>
 
         <figure class="video-figure">
-          <video controls playsinline>
-            <source src="../../../editions/2026-12-13/sig-aips-benefit/aips-gala-video.mp4" type="video/mp4">
-          </video>
+          <div class="video-label">
+            <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            Watch the video
+          </div>
+          <div class="video-wrap" id="aipsVideoWrap">
+            <video controls playsinline poster="../../../editions/2026-12-13/sig-aips-benefit/video-poster.jpg" id="aipsVideo">
+              <source src="../../../editions/2026-12-13/sig-aips-benefit/aips-gala-video.mp4" type="video/mp4">
+            </video>
+          </div>
           <figcaption>Guitars Over Guns performs &ldquo;Better Believe&rdquo; at the AiPS Gala. Video: Sigalit Zetouni</figcaption>
         </figure>
+
+        <script>
+          (function() {
+            var vid = document.getElementById('aipsVideo');
+            var wrap = document.getElementById('aipsVideoWrap');
+            if (!vid || !wrap) return;
+            ['play', 'playing'].forEach(function(evt) {
+              vid.addEventListener(evt, function() { wrap.classList.add('playing'); });
+            });
+            vid.addEventListener('pause', function() {
+              if (vid.currentTime === 0) wrap.classList.remove('playing');
+            });
+          })();
+        </script>
 
         <p>Guests of the AiPS Gala were electrified by Guitars Over Guns, as the young musicians who were led by Daniels, performed their song entitled &ldquo;Better Believe&rdquo;. Created in collaboration with Evanston native, devoted Chicago Cubs fan, Eddie Vedder of Pearl Jam, the song debuted at the grand opening of the Obama Presidential Center. Daniels&rsquo; decades of work, inspiring and mentoring Chicago youth, has been harmonious with the AiPS mission to transform classrooms into vibrant, creative hubs. In a 2025 interview to N&rsquo;DIGO, Daniels explained that &ldquo;Guitars Over Guns&hellip;a music mentoring program started by Chad Bernstein in Miami that has grown to Chicago&hellip; (hiring) musicians to be mentors to youth in middle school, high school, and community spaces&hellip;(focusing) on the creative and overall wellness of the mentees&hellip;Our (free to participants) programs (have given) youth an alternative to negative choices by providing guidance through individuals who care.&rdquo; Daniels also added &ldquo;I originally started as a mentor. I was the first rap mentor of the Chicago region and have been with the organization for 11 years. I fell in love with the fact that we were in schools and places that needed us, and not just schools or places that could afford it&rdquo;. (<a href="https://ndigo.com/2025/09/15/andre-add-2-daniels-chicago-regional-director-guitars-over-guns/" target="_blank" rel="noopener">N&rsquo;DIGO, Sept. 2025</a>)</p>
 
