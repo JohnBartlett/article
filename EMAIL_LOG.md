@@ -2483,3 +2483,5 @@ Open items carried forward: #832 (Judy's "what do you want me to do for tomorrow
 - Found: Sig's "2 fixes" (#855, already applied/published), Marcy's "three little things" (#856, already applied/published), Libbet's "Feast of the Haggis" submission and 2 photo retries (all already handled directly in this session: photos reviewed, replacement requested, both retries found too small, follow-up sent asking her to use the shared Drive folder instead)
 - Texts: Judy's wallpaper text and Sig's video-clip text are duplicates of already-processed emails; nothing new
 - Result: nothing new to action
+
+| 858 | Dec 14 | John | Camille Fournet bag photo still showed the old 3-thumbnail version live on production -- same filename as before the crop, so Cloudflare/browsers kept serving the cached original. Renamed to camillefournet-bag-v2.png (mistake #35 rename trick), published to production (master `2b0cdd46`), confirmed live: page references the new filename and serves the correct cropped 848x910 image. | ✅ fixed |
