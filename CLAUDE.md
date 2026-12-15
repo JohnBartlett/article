@@ -30,6 +30,9 @@ A weekly digital magazine about Chicago culture, dining, arts, and society. Stat
 - Sophie Bross — Theatre Review
 - Sydney Armstrong — Contributing Writer (new March 2026)
 - Marcy Carmack (`marcycarmack@icloud.com`) — Fashion Trends writer (new March 2026)
+- Todd Schwebel (`tschwebel@aol.com`, `toddschwebel@icloud.com`) — photo essays (new Dec 2026; bio still needed)
+
+When a writer, contributor, editor or staff member emails from an address not listed in this roster, add it here and to `/check-emails`' Tier 1 list and query in the same session (John, Dec 15, 2026).
 
 ### Contributors & Support
 - **Adrian Naves** (niceguyfatz@gmail.com) — Former intern; layout and writing; works weekends
