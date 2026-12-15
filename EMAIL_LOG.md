@@ -2485,3 +2485,27 @@ Open items carried forward: #832 (Judy's "what do you want me to do for tomorrow
 - Result: nothing new to action
 
 | 858 | Dec 14 | John | Camille Fournet bag photo still showed the old 3-thumbnail version live on production -- same filename as before the crop, so Cloudflare/browsers kept serving the cached original. Renamed to camillefournet-bag-v2.png (mistake #35 rename trick), published to production (master `2b0cdd46`), confirmed live: page references the new filename and serves the correct cropped 848x910 image. | ✅ fixed |
+
+### Check — 2026-12-15 10:21 ET (John: "check"; branch dev2; cutoff epoch 1797198907 / this check's start epoch 1797348071)
+- Sources searched: Tier 1 + Marcy `after:2026/12/13`, Tier 2 keywords `after:2026/12/13` (category-filtered), reader forms; texts (Judy + Sig only) since cutoff; Libbet's Drive folder (Drive connector)
+- Found: 12 Tier 1 messages, 1 Tier 2 (Francesco), 1 new sender (Todd Schwebel, via Judy's thread), 9 reader-form emails; 1 unrelated (Branca W9 request, not CCM)
+- Texts: 2 from Judy re Todd Schwebel's photos (John replied "copy me"), consistent with her email; nothing from Sig
+- Note: `gmail_api.py` `get_access_token()` returned 400 (refresh token expired; renew with `tools/get_gmail_token.py`), so attachments could not be downloaded this check
+- Result: 12 actionable, all for the Dec 20 edition (no `editions/2026-12-20/` folder yet; `/prep-edition` not run)
+
+| # | Date | From | Item | Status |
+|---|---|---|---|---|
+| 859 | Dec 13, 5:43 PM (`1a27193022afdd25`) | John → Libbet | SENT: both email retries came through at 320 px; asked her to put them in the shared Drive folder | ✅ logged |
+| 860 | Dec 13, 9:29 PM (`1a272622cc4db99a`) | Libbet | "Will try tomorrow", still learning Drive | ✅ superseded by #866 |
+| 861 | Dec 14, 7:23 AM (`1a274823b875c553`) | Judy → Annie, Ana, Emma, John | **Tentative Dec 20 lineup:** 1 Bob Glaze (Emma); 2 Newberry exhibition by Judy (Annie); 3 Libbet's Feast of the Haggis (Annie); 4 David Sweet's new book by Judy (Ana); 5 Cheryl Anderson Christmas Angel (Judy to John); 6 Ethan Cotton photo essay or Kipper Lance's Irish Georgian (Emma); 7 Joffrey Ballet World's Fair backdrops by Judy (Ana) | ⏳ prep-edition not run; #865 and #867 change who builds 3 and 6 |
+| 862 | Dec 14, 8:20 AM (`1a274b63a687434f`) | Judy → Annie, John | Newberry: SharePoint folder of Newberry promo images; 1 attachment `9 - John High Crazy Quilt.jpeg`, proposed as cover; article text and her own photos to follow to Annie | ⏳ article text not yet received |
+| 863 | Dec 14, 9:35 AM (`1a274faddf28c5ff`) | Libbet → Annie, John, cc Judy | Haggis: add the "HistoricUK.com" reference to the tartans sentence ("According to Strolle and HistoricUK.com, ...") | ⏳ apply when built |
+| 864 | Dec 14, 10:57 AM (`1a27546578882908`) | Judy → John, Annie | Cover photo for the Cheryl Anderson Christmas Angel story (1 attachment, Photos-app UUID filename) | ⏳ story text went to Annie per #865 |
+| 865 | Dec 14, 11:13 AM (`1a27554e348d1fb0`) | Judy → John, cc Libbet, Annie | Proposes John builds the Haggis (he has the photos); Libbet to make sure John has the text; Annie to do Newberry and the Angel story | ⏳ needs John's yes; text = Libbet's Dec 13 PDF `1a27033d7a8122df` plus #863 and #867 |
+| 866 | Dec 14, 2:48 PM (`1a2761990a0b2f37`) | Libbet | "I hope the photos are all in the Google drive file now" | 🔁 Drive shows 3 files added Dec 14 13:55Z: `Image 1.jpeg` (403 KB, new), `Image.jpeg` and `IMG_4130.jpeg` (same byte sizes as existing `Image.jpg`/`IMG_4130.jpg`, likely duplicates); pixel size not yet checked (#80) |
+| 867 | Dec 14, 2:51 PM (`1a2761c21562b5b7`) | Libbet | Haggis caption: add "Stuart Miller" as reader of the Address to the Haggis (Dawn Miller's note: Board of Governors; VP/Managing Director, UL Materials Discovery Institute) | ⏳ apply when built |
+| 868 | Dec 14, 4:47 PM (`1a276868f50e2a55`) | Francesco Bianchini → Judy, cc John, Dan Blagg | "New Year's Eve in Tangier": docx plus 6 captioned photos; No. 5 needs credit "Photograph by Ana Lui" (Hôtel Nord-Pinus permission); "John, I'll leave it to you" which photos; proposed for between Christmas and New Year's | ⏳ not in the Dec 20 lineup; edition is Judy's call (likely Dec 27) |
+| 869 | Dec 15, 5:52 AM (`1a279558ec2b3f68`) | Judy → Todd Schwebel, John | Todd will do a holiday-in-Chicago photo essay for Dec 20, byline "by Todd Schwebel"; Judy writes a short editor's note intro; photos to John by Thursday | ⏳ possibly the #6 slot in #861; confirm with Judy |
+| 870 | Dec 15, 10:00 AM (`1a27a382553a330a`) | Todd Schwebel → Judy, cc John | Sent "a big long scroll of Christmas photos" full size to John by AirDrop; asks John to confirm it worked | ⏳ check ~/Downloads for the AirDrop; reply owed |
+| 871 | Dec 15, 9:31 AM (`1a27a1e142fbdd8b`) | Marcy, cc Judy | A reader commented on her gift guide and expected to see it at the bottom of the page; asks where comments go | ⏳ reply owed: comments come privately to the editors, not shown on the page |
+| 872 | Dec 13 4:36 PM – Dec 14 1:10 PM | Reader forms (9) | Votes, all Yes, all prod: 1301 Astor 3, Breakthrough Ball 2, Osculation 1. Comments: Osculation "Fascinating topic and excellent article." (`1a275b8535e92962`); 1301 Astor (`1a2729925e5b5cf8`) and David Sweet (`1a2753e4ed40eb7f`) blank | ⏳ tally not yet added to reader-comments (editors branch) |
