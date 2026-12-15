@@ -4,24 +4,8 @@
   "article_meta_a_added": [],
   "article_body_a_added": [],
   "qa_question_bar_added": [],
-  "popup_articles_added": [
-    "bob-glaze: Bob Glaze Column (December 20, 2026)",
-    "cheryl-anderson: Christmas Angel (December 20, 2026)",
-    "elizabeth-dunlop-richter: Dancing at the Feast of the Haggis (December 20, 2026)",
-    "judy-carmack-bross: David Sweet&rsquo;s New Book (December 20, 2026)",
-    "judy-carmack-bross: Joffrey Ballet&rsquo;s New World&rsquo;s Fair Backdrops (December 20, 2026)",
-    "judy-carmack-bross: Newberry Library Exhibition (December 20, 2026)"
-  ],
-  "new_authors_needing_bios": [
-    {
-      "id": "todd-schwebel",
-      "articles": [
-        "December 20, 2026: Christmas in Chicago: A Photo Essay"
-      ]
-    }
-  ],
-  "new_writer_cards_added": [
-    "todd-schwebel"
-  ],
+  "popup_articles_added": [],
+  "new_authors_needing_bios": [],
+  "new_writer_cards_added": [],
   "stale_datebook_months": []
 }
