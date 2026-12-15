@@ -2516,3 +2516,19 @@ Open items carried forward: #832 (Judy's "what do you want me to do for tomorrow
 | 877 | Dec 15, 11:18 AM (`1a27a7f785f52b60`) | John → Libbet, cc Judy | SENT: asks for full-size copies of the 4 Barry Brecheisen photos and a larger Nancy Strolle portrait, to the same Drive folder; says John is trimming the rehearsal video to ~39 s with a fade | ⏳ awaiting photos. Video trim done Dec 15: `IMG_3694 2.mp4` in the Haggis folder (first 39 s of the 42.8 s original, 3 s video and audio fade-out, H.264, 10.6 MB) plus `IMG_3694 2-poster.jpg` |
 | 878 | Dec 15 (`1a27a826a0afe04a`) | John → Marcy, cc Judy | SENT follow-up: sharing the comment was a one-time exception (comments not routinely passed to writers; process is complex; policy may change in the new year); asks whether she shared her article link with anyone and whether she has a mailing list | ⏳ awaiting Marcy's answers |
 | 879 | Dec 15, 11:37 AM (`1a27a91345cda836`) | John → Libbet, cc Judy | SENT: author's proof link (`review/2026-12-20/libbet-feast-of-the-haggis/`, unlinked, noindex) + 4 questions (2 uncaptioned photos, Strolle/Stolle, "[Stanza one]", Stuart Miller wording) + 5 typo fixes to apply; low-res Brecheisen photos noted | ⏳ awaiting answers and full-size photos |
+
+### Check — 2026-12-15 15:23 ET (John: "Check"; branch dev2; cutoff epoch 1797348071 / this check's start epoch 1797366213)
+- Sources searched: Tier 1 (incl. Marcy, both Todd addresses) `after:2026/12/14` filtered by internalDate ≥ cutoff; Tier 2 keywords; to/cc Judy; reader forms; from:me; Todd's drop folder and Libbet's Drive folder (Drive API); texts (Judy + Sig only) since cutoff
+- Found: 4 Tier 1 messages (Todd 2, Judy 1, Marcy 1), 0 Tier 2, 1 reader vote; from:me: John's 2:21 PM reply to Todd and two 1:2x PM emails to Judy about the LLC and domain (sent outside this session)
+- Texts: none from Judy or Sig since the cutoff
+- Drive: Todd's drop folder empty; Libbet's folder unchanged since Dec 14 (no Brecheisen photos yet)
+- Result: 3 actionable (Todd photos, Marcy reply owed, Judy's intro pending), 1 vote, 2 info
+
+| # | Date | From | Item | Status |
+|---|---|---|---|---|
+| 880 | Dec 15, 12:15 PM (`1a27ab4fe8f0d504`) | Todd Schwebel | "Full size 1": 10 photos at full size (1170x2080 to 4032x3024; `IMG_5475`, `IMG_5508` EXIF orientation 6). Each matches the same-named photo in his 43-photo small set (#873) by fingerprint (scores 0.1–3.7, next ≥ 32). 33 still only at 640 px | 🔁 10 of 43 full size; more batches may follow |
+| 881 | Dec 15, 12:29 PM (`1a27ac0cef46be2c`) | Judy → Todd, John | Thanks Todd; John to choose how many photos to use; she will write her introduction right away and send it to both | ⏳ intro not yet received |
+| 882 | Dec 15, 12:25 PM (`1a27abd14bc54235`) | Marcy, re #878 | Shared her article with clients and many friends, one by one (time consuming); has an old mailing list from her Blogger account (2008), asks John's opinion; "Why do you ask?" | ⏳ reply owed |
+| 883 | Dec 15, 1:01 PM (`1a27ade380932c49`) | Todd Schwebel, cc Judy | Struggling with Google Drive, will get someone to help | ✅ John replied 2:21 PM (`1a27b271f379bff2`, sent outside this session): email them if not too large, or get help with the link later |
+| 884 | Dec 15, 1:51 PM (`1a27b0b6ea6acbdf`) | Reader form | Quick Vote Yes, prod, Brit Marling: A Film Force (Apr 26, late vote) | ⏳ tally with #872 |
+| 885 | Dec 15, 1:24 PM (`1a27af2fab12f9a3`), 1:26 PM (`1a27af4df98f7e17`) | John → Judy | SENT outside this session: "Putting Chicago Digital Publishing Group in order" and "Getting classicchicagomagazine.com back" | ✅ info only |
