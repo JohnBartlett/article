@@ -38,7 +38,7 @@ Slot 6 in Judy's list was "Ethan Cotton Photo essay or Kipper Lance's Irish Geor
 - **Todd Schwebel's photo essay** — Todd sent full-size photos Dec 15 "by airdrop" (#870); not yet found in Gmail or ~/Downloads. Judy's editor's note intro to follow.
 - **Todd Schwebel's bio** — needed for about.html; the byline link `about.html#todd-schwebel` is dead until it exists.
 - **Joffrey Ballet World's Fair backdrops** (Judy) — Ana owes it. Not received.
-- **Haggis photo sizes** — check pixel sizes of Libbet's Drive photos (mistake #80); `Image 1.jpeg` added Dec 14 is new.
+- **Haggis photos** (Libbet) — 4 Barry Brecheisen event photos and a larger Nancy Strolle portrait requested Dec 15 (#877). The other 7 PDF photos have full-size originals in her Drive folder (#875). Rehearsal video trimmed to 39 s with a fade: `IMG_3694 2.mp4` + poster, in the article folder.
 
 ## Blockers
 
