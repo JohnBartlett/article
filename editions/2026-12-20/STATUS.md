@@ -42,6 +42,7 @@ Slot 6 in Judy's list was "Ethan Cotton Photo essay or Kipper Lance's Irish Geor
 
 ## Blockers
 
+- **Haggis questions for Libbet** — (1) `IMG_3712` and `IMG_3715` have no captions in her PDF; (2) "Strolle" vs "Stolle" both appear (her HistoricUK email says Strolle); (3) stray bracket in "(the Ghillie Callum])"; (4) "[Stanza one]" kept as written; (5) in the poem only "grace" was roman in the PDF, set italic with the rest; (6) Stuart Miller caption wording: "Stuart Miller reads the Address to a Haggis." added after her caption. Also verbatim, to flag: "fit snuggly", "When executed well. It is", "up to 50 events a year The Feast", "The dress tartans for dancers is".
 - **Slot 6 confirmation** — confirm with Judy that Todd's photo essay replaces "Ethan Cotton photo essay or Kipper Lance".
 - **Christmas Angel byline** — Judy's lineup reads "Cheryl Anderson Christmas Angel: Judy to John"; byline set to Cheryl Anderson (an existing CCM writer). Confirm.
 - **Gmail token expired** — `get_access_token()` returns 400; attachments can't be downloaded until `tools/get_gmail_token.py` is run.
@@ -52,7 +53,7 @@ Slot 6 in Judy's list was "Ethan Cotton Photo essay or Kipper Lance's Irish Geor
 |------|-------|--------|------|--------|-------|
 | bob-glaze-column | Bob Glaze Column | Bob Glaze | Placeholder | — | Working title; category Weekend Road Trips (his column) |
 | newberry-exhibition | Newberry Library Exhibition | Judy Carmack Bross | Placeholder | — | Category Museums (working) |
-| libbet-feast-of-the-haggis | Dancing at the Feast of the Haggis | Elizabeth Dunlop Richter | Placeholder | — | Title from Libbet's Dec 13 email; check against the PDF headline (#61). Category Culture (working; her past pieces were Travel) |
+| libbet-feast-of-the-haggis | Dancing at the Feast of the Haggis | Elizabeth Dunlop Richter | ✓ Built Dec 15 | 12 figures + video | Built from her PDF with `pdftotext`/`pdftohtml` geometry (italics kept); source audit clean. HistoricUK.com (#863) and Stuart Miller (#867) added. **4 photos are TEMPORARY low-res cuts from the PDF** (`LOWRES-pdf-*.jpg`, the Barry Brecheisen shots); swap when full-size arrive (#877). Nancy Strolle portrait `IMG_4130.jpg` is 412x530. Video = trimmed `IMG_3694 2.mp4` in place of the rehearsal photo. Card = `IMG_3715.jpeg` at `center 20%`. |
 | david-sweet-new-book | David Sweet's New Book | Judy Carmack Bross | Placeholder | — | Category Books (working) |
 | cheryl-anderson-christmas-angel | Christmas Angel | Cheryl Anderson | Placeholder | — | Category Holidays (her Nov 22 category) |
 | todd-schwebel-holidays | Christmas in Chicago: A Photo Essay | Todd Schwebel | Placeholder | — | Category Photo Essay (working) |
