@@ -2532,3 +2532,20 @@ Open items carried forward: #832 (Judy's "what do you want me to do for tomorrow
 | 883 | Dec 15, 1:01 PM (`1a27ade380932c49`) | Todd Schwebel, cc Judy | Struggling with Google Drive, will get someone to help | ✅ John replied 2:21 PM (`1a27b271f379bff2`, sent outside this session): email them if not too large, or get help with the link later |
 | 884 | Dec 15, 1:51 PM (`1a27b0b6ea6acbdf`) | Reader form | Quick Vote Yes, prod, Brit Marling: A Film Force (Apr 26, late vote) | ⏳ tally with #872 |
 | 885 | Dec 15, 1:24 PM (`1a27af2fab12f9a3`), 1:26 PM (`1a27af4df98f7e17`) | John → Judy | SENT outside this session: "Putting Chicago Digital Publishing Group in order" and "Getting classicchicagomagazine.com back" | ✅ info only |
+
+### Check — 2026-12-16 10:33 ET (John: "check"; branch dev2; cutoff epoch 1797366213 / this check's start epoch 1797436436)
+- Sources searched: Tier 1 (both Todd addresses, Marcy) `after:2026/12/15` filtered by internalDate ≥ cutoff; Tier 2 keywords; to/cc Judy; reader forms and New Subscriber; from:me; texts (Judy + Sig only) since cutoff
+- Found: 11 Tier 1 (Todd 5, Judy 3, Libbet 3), 0 Tier 2, 1 vote, 1 new subscriber; from:me only personal items
+- Texts: Judy 7:21 AM, same Breakthrough Ball "Steve Konrad" request as her email; John replied 8:02 AM "Will make the change right away" and asked her for document images for the GoDaddy domain renewal
+- Result: 8 actionable
+
+| # | Date | From | Item | Status |
+|---|---|---|---|---|
+| 886 | Dec 15, 10:38 PM (`1a27cee3ee74de9f`) | Libbet, re #879 | "Strolle" is correct; no captions needed on the two group photos (adjacent text explains them); haggis caption (Stuart Miller) correct; thanks for catching the typos; Brecheisen photos are from the Chicago Scots website, will try for larger. "[Stanza one]" not answered | ⏳ apply to Haggis |
+| 887 | Dec 15, 10:56 PM (`1a27cff3be0726b2`), 11:06 PM (`1a27d0796e7b61e3`) | Libbet → Dawn (Chicago Scots), John | Asked Dawn for higher-res copies of the Chicago Scots website photos; told John she has asked | 🔁 awaiting Dawn |
+| 888 | Dec 16, 7:04 AM (`1a27ebd94f369323`) | Judy → all | **Updated Dec 20 lineup:** Ethan Cotton and Kipper's Irish Georgian pushed to Dec 27. Order: 1 Bob Glaze (Emma); 2 Newberry (Annie; Judy sends text and cover today); 3 Haggis (John); 4 David Sweet's book (Ana; Judy sends today); 5 Joffrey (Ana); 6 Todd's photo essay (John); 7 Cheryl Anderson's angel (Annie). Asks John: make Cheryl's angel story the lead for its holiday message? | ⏳ John to decide lead; order differs from the stubbed chain (Joffrey and Angel swapped) |
+| 889 | Dec 16, 7:11 AM (`1a27ec3c8040ef7b`) | Judy → John, Ana | Joffrey cover: `Planning and Constructing the Fair 2.png`; story to Ana early tomorrow | ⏳ cover in hand |
+| 890 | Dec 16, 7:20 AM (`1a27ecc805cf3f9e`) | Judy (also by text 7:21 AM) | Breakthrough Ball (Dec 13, live): co-chair asks that "Guest" in the very last photo (with the Werners and Lawsons) be Steve Konrad. John texted Judy 8:02 AM he would make it right away | ⏳ fix on dev2 + live |
+| 891 | Dec 16, 9:26–9:39 AM (`1a27f3fa148f3942`, `1a27f41c2b45b8b2`, `1a27f428f1e3b0f1`, `1a27f4888ce3ff2b`, `1a27f4b56040c509` from icloud) | Todd | "Christmas Joys #1–#4" + "If needed/wanted?" ("I like this Christmas shot"): 42 attachments, all matched by fingerprint to his 43-photo set (`image1.jpeg` = `IMG_7458.jpeg`). With #880, **28 of 43 now full size**; 14 came again at 640 px or less (`662947E1`, `AA697197`, `F60453A9`, `IMG_2395`, `IMG_3498`, `IMG_5483`, `IMG_6586`, `IMG_7454`, `IMG_7458`, `IMG_7467`, `IMG_7510`, `IMG_7523`, `IMG_7565`; `IMG_8317` 1024 px); `762A1AAF-A26E-4A20-AB49-F2106E61E895.JPG` not resent | 🔁 enough to build; ask about the 15 only if John wants them |
+| 892 | Dec 15, 11:13 PM (`1a27d0dc879117a2`) | Reader form | Quick Vote Yes, prod, Marcy's Picks: The Holiday Edit | ⏳ tally with #872 |
+| 893 | Dec 15, 10:34 PM (`1a27ceacaf378cd2`) | FormSubmit | New Subscriber (Caroline Danielson) | ⏳ forward to Joe Daddezio for the Sunday list |
