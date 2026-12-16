@@ -2549,3 +2549,15 @@ Open items carried forward: #832 (Judy's "what do you want me to do for tomorrow
 | 891 | Dec 16, 9:26–9:39 AM (`1a27f3fa148f3942`, `1a27f41c2b45b8b2`, `1a27f428f1e3b0f1`, `1a27f4888ce3ff2b`, `1a27f4b56040c509` from icloud) | Todd | "Christmas Joys #1–#4" + "If needed/wanted?" ("I like this Christmas shot"): 42 attachments, all matched by fingerprint to his 43-photo set (`image1.jpeg` = `IMG_7458.jpeg`). With #880, **28 of 43 now full size**; 14 came again at 640 px or less (`662947E1`, `AA697197`, `F60453A9`, `IMG_2395`, `IMG_3498`, `IMG_5483`, `IMG_6586`, `IMG_7454`, `IMG_7458`, `IMG_7467`, `IMG_7510`, `IMG_7523`, `IMG_7565`; `IMG_8317` 1024 px); `762A1AAF-A26E-4A20-AB49-F2106E61E895.JPG` not resent | 🔁 enough to build; ask about the 15 only if John wants them |
 | 892 | Dec 15, 11:13 PM (`1a27d0dc879117a2`) | Reader form | Quick Vote Yes, prod, Marcy's Picks: The Holiday Edit | ⏳ tally with #872 |
 | 893 | Dec 15, 10:34 PM (`1a27ceacaf378cd2`) | FormSubmit | New Subscriber (Caroline Danielson) | ✅ sent to Joe Dec 16 (`1a27f9d8bb5d4552`, SENT; John: "Yes, forward") |
+
+### Check — 2026-12-16 14:53 ET (John: "check emails and messages"; branch dev2; cutoff epoch 1797436436 / this check's start epoch 1797450797)
+- Sources searched: Tier 1 `after:2026/12/16` filtered by internalDate ≥ cutoff; Tier 2 keywords; reader forms; from:me; Chicago Scots senders; texts (Judy + Sig only) since cutoff
+- Found: 1 Tier 1 (Libbet), 2 on the Chicago Scots thread (Dawn, Barry), 0 Tier 2, 1 comment + 1 vote; from:me only personal items and Joe's thank-you (`1a27fd56e2a2d3b4`, closes #893)
+- Texts: none from Judy or Sig since cutoff
+- Result: 3 actionable
+
+| # | Date | From | Item | Status |
+|---|---|---|---|---|
+| 894 | Dec 16, 11:54 AM (`1a27fc698ba4dd7a`), 12:15 PM (`1a27fda1b0903480`), 2:06 PM (`1a2803fe25375af3`) | Dawn Miller (Chicago Scots), Barry Brecheisen (photographer), Libbet; re #887 | Dawn copied Jack Sanders and Barry; Barry will save the photos at higher res once told which; Libbet sent them the list at 12:20 PM and asked that the photos go to John | 🔁 awaiting Barry's photos |
+| 895 | Dec 16, 11:13 AM (`1a27fa1b0b8ced02`) | Reader form | Comment, prod, David Sweet's Nancy Finley piece (Dec 13): remembers Charlie Finley's farm on the Indiana Toll Road near La Porte/Michigan City, the green barn with a yellow "A's" on the roof | ⏳ add to reader-comments (editors branch) |
+| 896 | Dec 16, 11:14 AM (`1a27fa2012e557e8`) | Reader form | Quick Vote Yes, prod, same Nancy Finley piece | ⏳ tally with #872, #892 |
