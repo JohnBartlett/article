@@ -1,0 +1,36 @@
+#!/usr/bin/env bash
+# Blocks commits that would add identity documents to this public repo (CLAUDE.md #90).
+# Enabled per clone with: git config core.hooksPath tools/hooks
+set -euo pipefail
+
+blocked=()
+
+# Names that look like ID or tax documents, anywhere in the repo (added or changed files).
+id_pattern='(drivers?[ _-]?licen[cs]e|licen[cs]e[ _-]?(front|back)|passport|(^|[^a-z0-9])w-?9([^a-z0-9]|$)|(^|[^a-z0-9])ssn([^a-z0-9]|$)|social[ _-]?security|id[ _-]?card|photo[ _-]?id|cp[ _-]?575|(^|[^0-9])147c|ein[ _-]?letter|business entity search|good[ _-]?standing)'
+
+while IFS= read -r -d '' f; do
+  lower=$(printf '%s' "$f" | tr '[:upper:]' '[:lower:]')
+  if [[ "$lower" =~ $id_pattern ]]; then
+    blocked+=("$f  (name looks like an ID or tax document)")
+  fi
+done < <(git diff --cached --name-only --diff-filter=ACMR -z)
+
+# New files only: images in the repo's top folder, and PDFs anywhere (*.pdf is git-ignored,
+# so a new one here was force-added).
+while IFS= read -r -d '' f; do
+  lower=$(printf '%s' "$f" | tr '[:upper:]' '[:lower:]')
+  if [[ "$lower" != */* && "$lower" =~ \.(jpe?g|png|heic|heif|gif|webp|tiff?)$ ]]; then
+    blocked+=("$f  (new image in the repo's top folder)")
+  elif [[ "$lower" =~ \.pdf$ ]]; then
+    blocked+=("$f  (new PDF)")
+  fi
+done < <(git diff --cached --name-only --diff-filter=A -z)
+
+if (( ${#blocked[@]} )); then
+  echo "pre-commit: blocked. This repo is public; identity documents must stay outside it (CLAUDE.md #90)." >&2
+  printf '  %s\n' "${blocked[@]}" >&2
+  echo "Unstage with: git restore --staged <file>, and move the file outside ~/article." >&2
+  echo "If a file is genuinely safe (e.g. a contributor's article PDF), John decides whether to commit it with --no-verify." >&2
+  exit 1
+fi
+exit 0
