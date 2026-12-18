@@ -2594,3 +2594,15 @@ Texts: could not read chat.db this session (Full Disk Access denied to this term
 | 905 | Dec 17, 9:17 AM (`1a2845dce3827242`), 11:58 AM (`1a284f1359517c6e`) | Judy (icloud) | Domain-recovery documents: "Looking for other documents" and "New license photo" (ID received; not downloaded, per #90). John replied 10:14 AM asking for a sharper license front | 🔁 John handling |
 | 906 | Dec 17, 8:52 AM, 3:03 PM (texts) | Judy | Domain business: John and Judy spoke by phone ~11:55 AM; at 3:03 PM she asks John to **email her the State of Illinois document he found**, so she has it | ⏳ John to send (his document, not in the repo) |
 
+### Check — 2026-12-18 12:57 ET (John: "check"; branch dev2; cutoff epoch 1797575631 / this check's start epoch 1797614267)
+- Sources searched: Tier 1 `after:2026/12/17` filtered by internalDate ≥ cutoff; Tier 2 keywords; cc/to Judy; reader forms; from:me; texts (Judy + Sig only) since cutoff
+- Found: 4 Tier 1 (Ana x3, Barry), 0 reader forms, 0 Tier 2 CCM items
+- Texts: Sig x5 (personal travel, not magazine); none from Judy
+- Result: 4 actionable
+
+| # | Date | From | Item | Status |
+|---|---|---|---|---|
+| 907 | Dec 18, 9:36 AM (`1a289951c239c3fe`) | Barry Brecheisen, re #902 | New WeTransfer link for the 5 Haggis hi-res photos (sent to John) | ⏳ download, match to the 4 LOWRES stand-ins, swap |
+| 908 | Dec 18, 10:17 AM (`1a289bb720ec1926`) | Ana → Judy, John | **Layout: "The Winter Club at 125: Still a Place for Kids to Be Kids"** by Judy (Dec 20), cover `COVER Winter.jpeg` + numbered captioned photos. Settles #899: an 8th Dec 20 piece | ⏳ build; needs a slot in the order (Judy) |
+| 909 | Dec 18, 10:56 AM (`1a289df07060ac9c`) | Ana → Judy, John | **Layout: "The Joffrey's Nutcracker and the World's Fair of 1893"** by Judy (Dec 20), cover `COVER Joffrey.png` + numbered captioned photos. Title differs from the lineup ("Joffrey Ballet's New World's Fair Backdrops", #61) | ⏳ build |
+| 910 | Dec 18, 10:58 AM (`1a289e0ef94848cc`) | Ana → Judy, John | "Articles for this week": image 14 of the Nutcracker piece (painting of Edith and Isaac) is missing; Ana asks Judy to send it to John and Ana | ⏳ awaiting Judy |
