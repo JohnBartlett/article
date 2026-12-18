@@ -37,7 +37,7 @@ Slot 6 in Judy's list was "Ethan Cotton Photo essay or Kipper Lance's Irish Geor
 - **Newberry Library exhibition** (Judy) — Annie owes the built piece; Judy is sending text and her opening photos to Annie. Newberry promo images and the Crazy Quilt cover candidate already in hand (#862).
 - **David Sweet's new book** (Judy) — Ana owes it. Not received.
 - **Christmas Angel** (Cheryl Anderson) — Cheryl sent text to Annie; cover photo in hand (#864).
-- **Todd Schwebel's photo essay** — 42 full-size photos now downloaded to `editions/2026-12-20/todd-schwebel-holidays/` (across "Full size 1" and "Christmas Joys #1–#4"/icloud). About 11 of the 42 are still only 480–640px despite being sent as "full resolution" (`662947E1`, `AA697197`, `F60453A9`, `IMG_2395`, `IMG_3498`, `IMG_5483`, `IMG_6586`, `IMG_7454`, `IMG_7467`, `IMG_7510`, `IMG_7523`, `IMG_7565`, `IMG_8317` at 1024px); the rest are full-size (2000px+). No article text yet — Judy is writing a short intro (`1a28117a8a5aa846`, asked Todd Dec 16 for highlights to call out, answer still owed).
+- **Todd Schwebel's photo essay** — built Dec 18 with the 28 full-size photos (John's call); Judy's introduction still owed (placeholder line at the top of the article). 14 photos only came at 640 px or less and 1 (`762A1AAF…`) was never resent; set aside, not used.
 - **Todd Schwebel's bio** — needed for about.html; the byline link `about.html#todd-schwebel` is dead until it exists.
 - **Joffrey Ballet World's Fair backdrops** (Judy) — cover photo in hand (`Planning and Constructing the Fair 2.png`, downloaded). Text promised "early tomorrow" as of Judy's Dec 16 email; not yet received.
 - **Haggis photos** (Libbet) — 4 Barry Brecheisen event photos and a larger Nancy Strolle portrait still needed; Libbet forwarded the request to the Chicago Scots (Dawn Miller/Barry Brecheisen) Dec 16, Barry agreed to save higher-res copies once told which ones, Libbet sent the list — still awaiting delivery as of 3:08 PM Dec 16. The other 7 PDF photos have full-size originals already placed. Rehearsal video trimmed to 39 s with a fade: `IMG_3694 2.mp4` + poster, in the article folder.
@@ -61,12 +61,14 @@ Slot 6 in Judy's list was "Ethan Cotton Photo essay or Kipper Lance's Irish Geor
 | libbet-feast-of-the-haggis | Dancing at the Feast of the Haggis | Elizabeth Dunlop Richter | ✓ Built, Libbet's fixes applied Dec 16 | 12 figures + video | Built from her PDF with `pdftotext`/`pdftohtml` geometry (italics kept); source audit clean. HistoricUK.com (#863), Stuart Miller (#867), Strolle spelling, and 5 typo fixes all applied and confirmed by Libbet. **4 photos are still TEMPORARY low-res cuts from the PDF** (`LOWRES-pdf-*.jpg`, the Barry Brecheisen shots); swap when full-size arrive from Chicago Scots. Nancy Strolle portrait `IMG_4130.jpg` is 412x530, still needs a larger copy. Video = trimmed `IMG_3694 2.mp4` in place of the rehearsal photo. Card = `IMG_3715.jpeg` at `center 20%`. |
 | david-sweet-new-book | David Sweet's New Book | Judy Carmack Bross | Placeholder | — | Category Books (working) |
 | cheryl-anderson-christmas-angel | Christmas Angel | Cheryl Anderson | Placeholder | — | Category Holidays (her Nov 22 category); possible lead — see Blockers |
-| todd-schwebel-holidays | Christmas in Chicago: A Photo Essay | Todd Schwebel | Placeholder (no text yet) | 42 photos downloaded | Category Photo Essay (working); ~11 of 42 photos still low-res, see Pending Deliveries |
+| todd-schwebel-holidays | Christmas in Chicago: A Photo Essay | Todd Schwebel | ✓ Built Dec 18 (intro pending) | 28 figures | Order = Todd's sends: Christmas Joys #1–#4, then "If needed/wanted?" (Todd by the tree) last. No captions sent; alt text only. 20 photos saved upright (EXIF 6). Card/navthumb = `IMG_0541.jpeg` (tree) at `center 40%`. **Title "Christmas in Chicago" is the prep working title; Todd's subject lines say "Christmas Joys" and the photos are a home, not Chicago scenes — confirm with Judy (#61).** |
 | joffrey-worlds-fair | Joffrey Ballet's New World's Fair Backdrops | Judy Carmack Bross | Placeholder (text due) | Cover downloaded | Category Dance; cover = `Planning and Constructing the Fair 2.png` |
 | datebook | DateBook | Annie Delfosse | Copied | — | Copied from Dec 13; title/kicker date updated |
 | daily-star-december | Astrochart | Victoria Martin | Copied | — | Copied from Dec 13; Dec 6–19 entries removed; coverage runs to Jan 3 |
 
 ## Sources
+
+- todd-schwebel-holidays: 1a27f3fa148f3942, 1a27f41c2b45b8b2, 1a27f428f1e3b0f1, 1a27f4888ce3ff2b, 1a27f4b56040c509, 1a27ab4fe8f0d504
 
 - libbet-feast-of-the-haggis: 1a27033d7a8122df, 1a274faddf28c5ff, 1a2761c21562b5b7
 - newberry-exhibition: 1a274b63a687434f
