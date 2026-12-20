@@ -2631,4 +2631,4 @@ Texts: could not read chat.db this session (Full Disk Access denied to this term
 - Staged dev `c6a0c9e0`, published master `fbf63917` (GA4 re-enabled; internal files stripped; DateBook/Astrochart -> Dec 20). Order kept as built (Bob Glaze leads).
 - Cloudflare build took ~15 min; confirmed live by `<title>` on the homepage and all 9 Dec 20 pages (Todd essay 42 photos). EMAIL_LOG.md, CLAUDE.md, STATUS.md return the homepage fallback.
 - Went out with the 4 low-res Haggis stand-ins (#907) and Todd's photos still carrying GPS (strip reminder set for Dec 20, 9:00 AM).
-- Live notice to Judy and Sig (cc Emma, Annie, Ana): drafted, awaiting John's OK.
+- Live notice to Judy and Sig (cc Emma, Annie, Ana) SENT (`1a291214042175c1`, labels SENT) after the live check (John: "send it once it's live").
