@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- GA4-disabled
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-5J2HWKC0B1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-5J2HWKC0B1');
+  </script>
+  -->
+  <meta charset="UTF-8">
+  <title>My Top New Restaurant Finds in Chicago | Classic Chicago – Sunday Edition</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="../../../favicon.ico" type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;1,400&family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background: #fff;
+      color: #222;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      padding: 20px 0;
+      border-bottom: 1px solid #eee;
+    }
+
+    .logo-container {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .logo-container img {
+      width: 390px;
+      height: auto;
+    }
+
+    nav {
+      border-top: 1px solid #eee;
+      border-bottom: 1px solid #eee;
+      padding: 10px 0;
+    }
+
+    .nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 16px;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .nav-inner a {
+      font-family: 'Lato', sans-serif;
+      font-size: 16px;
+      font-weight: 400;
+      color: #d41f1f;
+      text-decoration: none;
+      text-transform: uppercase;
+      margin: 0 15px;
+      padding: 5px 0;
+      letter-spacing: 0.05em;
+    }
+
+    .nav-inner a:hover {
+      color: #b51c20;
+      text-decoration: underline;
+    }
+
+    .article-wrapper {
+      max-width: 780px;
+      margin: 0 auto 60px;
+      padding: 0 20px;
+    }
+
+    .article-category {
+      font-family: 'Lato', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      color: #b51c20;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      text-align: center;
+      margin: 40px 0 12px;
+    }
+
+    h1.article-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 42px;
+      font-weight: 700;
+      line-height: 1.2;
+      text-align: center;
+      margin: 0 0 14px;
+      color: #111;
+    }
+
+    .article-subtitle {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 20px;
+      font-style: italic;
+      font-weight: 400;
+      text-align: center;
+      color: #666;
+      margin: 0 0 20px;
+      line-height: 1.4;
+    }
+
+    .article-meta {
+      font-family: 'Lato', sans-serif;
+      font-size: 13px;
+      color: #888;
+      text-align: center;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 32px;
+      border-bottom: 1px solid #eee;
+      padding-bottom: 24px;
+    }
+
+    .article-meta a {
+      color: #b51c20;
+      text-decoration: none;
+    }
+
+    .article-intro {
+      font-size: 18px;
+      line-height: 1.75;
+      color: #333;
+      margin-bottom: 32px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid #eee;
+    }
+
+    .article-body p {
+      font-size: 17px;
+      color: #333;
+      margin-bottom: 20px;
+    }
+
+    .article-body h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 24px;
+      font-weight: 700;
+      color: #111;
+      margin: 40px 0 16px;
+      padding-top: 8px;
+      border-top: 1px solid #eee;
+    }
+
+    .article-body .pullquote {
+      font-size: 22px;
+      font-style: italic;
+      color: #555;
+      border-left: 4px solid #b51c20;
+      padding: 10px 20px;
+      margin: 30px 0;
+    }
+
+    /* CCM interviews: each "CCM:" question is <p class="qa-question">, answer paragraphs are plain <p> */
+    .article-body .qa-question {
+      margin-top: 32px;
+      font-weight: 700;
+      border-left: 3px solid #b51c20;
+      padding-left: 12px;
+    }
+
+    .edition-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid #ddd;
+    }
+
+    .back-link {
+      display: inline-block;
+      font-family: 'Lato', sans-serif;
+      font-size: 14px;
+      text-transform: uppercase;
+      color: #b51c20;
+      text-decoration: none;
+      border-bottom: 1px dashed #b51c20;
+    }
+
+    .back-link:hover {
+      color: #d41f1f;
+      border-bottom: 1px solid #d41f1f;
+    }
+
+    .nav-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      max-width: 260px;
+    }
+
+    .nav-thumb {
+      width: 70px;
+      height: 70px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .hero-figure {
+      margin: 0 0 36px;
+    }
+
+    .hero-figure img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    figure {
+      margin: 36px 0;
+    }
+
+    figure img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .article-body a {
+      color: #b51c20;
+      text-decoration: none;
+      border-bottom: 1px dashed #b51c20;
+      font-weight: 700;
+    }
+
+    .article-body a:hover {
+      border-bottom-style: solid;
+    }
+
+    .hero-figure figcaption,
+    figure figcaption {
+      font-family: 'Lato', sans-serif;
+      font-size: 15px;
+      color: #666;
+      text-align: center;
+      margin-top: 8px;
+      font-style: italic;
+    }
+
+    /* photo layout: no photo taller than the screen; adjacent photos side by side */
+    .article-body figure img {
+      width: auto;
+      max-width: 100%;
+      max-height: 80vh;
+      margin: 0 auto;
+    }
+
+    .fig-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      align-items: start;
+      margin: 36px 0;
+    }
+
+    .fig-row figure {
+      margin: 0;
+    }
+
+    .article-body .fig-row figure img {
+      width: 100%;
+      max-height: none;
+    }
+
+    @media (max-width: 600px) {
+      .fig-row { grid-template-columns: 1fr; gap: 24px; }
+    }
+
+    footer {
+      background: #333;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+      margin-top: 60px;
+    }
+
+    .social-links { margin-bottom: 20px; }
+    .social-links a { display: inline-block; margin: 0 10px; transition: opacity 0.3s; }
+    .social-links a:hover { opacity: 0.7; }
+    .social-links svg { width: 32px; height: 32px; fill: #fff; }
+
+    .copyright {
+      font-family: 'Lato', sans-serif;
+      font-size: 14px;
+      color: #aaa;
+    }
+
+    .hamburger-btn{background:none;border:none;cursor:pointer;font-size:22px;color:#d41f1f;padding:2px 8px;margin-left:10px;line-height:1;font-family:'Lato',sans-serif;}
+    .hamburger-menu{display:none;background:#fff;border-bottom:1px solid #eee;text-align:center;padding:10px 0;}
+    .hamburger-menu.open{display:block;}
+    .hamburger-menu a{font-family:'Lato',sans-serif;font-size:15px;font-weight:400;color:#d41f1f;text-decoration:none;text-transform:uppercase;display:inline-block;margin:0 15px;padding:5px 0;letter-spacing:0.05em;}
+    .internal-nav{background:#f9f5f0;border-bottom:1px solid #e0d8ce;padding:6px 0;text-align:center;font-family:'Lato',sans-serif;font-size:12px;}
+    .internal-nav a{color:#7a5c3a;text-decoration:none;margin:0 10px;text-transform:uppercase;letter-spacing:0.06em;}
+    .internal-nav a:hover{text-decoration:underline;}
+    @media (max-width: 600px) {
+      h1.article-title { font-size: 32px; }
+      .article-subtitle { font-size: 17px; }
+      .article-intro { font-size: 16px; }
+      .article-body p { font-size: 16px; }
+    }
+  </style>
+  <script src="../../../dark-mode.js"></script>
+  <script src="../../../read-depth.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <div class="logo-container">
+      <a href="../../../index.html">
+        <img src="../../../logo.jpg" alt="Classic Chicago Magazine">
+      </a>
+    </div>
+    <nav>
+      <div class="nav-inner">
+        <a href="../../../index.html">Home</a>
+        <a href="../datebook/">DateBook</a>
+        <a href="../daily-star-december/">Astrochart</a>
+        <a href="../../../editorial.html">Editors&rsquo; Page</a>
+        <button class="hamburger-btn" id="hamburger-btn" aria-label="More">&#9776;</button>
+      </div>
+      <div class="hamburger-menu" id="hamburger-menu">
+        <a href="../../../about.html">About</a>
+        <a href="../../../subscribe.html">Subscribe</a>
+        <a href="../../../advertise.html">Advertise</a>
+        <a href="../../../write-for-us.html">Write for Us</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- dev2-only
+  <div class="internal-nav">
+  </div>
+  -->
+
+  <main>
+    <div class="article-wrapper">
+
+      <div class="article-category">Weekend Road Trips</div>
+
+      <h1 class="article-title">My Top New Restaurant Finds in Chicago</h1>
+
+      <div class="article-meta">By <a href="../../../about.html#bob-glaze">Bob Glaze</a> &nbsp;&bull;&nbsp; December&nbsp;20, 2026</div>
+
+
+      <div class="article-body">
+
+        <p>In the past few months, I have been able to visit and experience several new restaurants, bakeries and cafes in Chicago. My recommendations for you to try include:</p>
+        <p>A great new find is <b>Cobblestone Cafe &amp; Bistro</b> at 4337 N. Lincoln Ave. I went for the first time in November 2026 for lunch prior to a concert at the nearby Old Town School of Folk Music and enjoyed the experience. It is a cozy cafe that is open for dinner and brunch on Saturday and Sunday. They have a European menu with an American twist. “We’ve created a space where you can slow down, relax, and enjoy great food, drinks, and conversation. Our mission is to bring back the sense of community that often gets lost in the hustle and bustle of city life, offering a warm and inviting atmosphere for both locals and visitors alike.” I had an excellent lox and bagel sandwich. My server Gabby was delightful. I would love to go back and try their fish and chips and their crab cake eggs benedict.</p>
+        <figure>
+          <img src="photo1.jpg" alt="Cobblestone Cafe &amp; Bistro">
+          <figcaption>Cobblestone Cafe &amp; Bistro</figcaption>
+        </figure>
+        <p>Located in the Loop is the <b>Italian Village</b>. In June 2026 they opened their <b>Café Pisolino</b> espresso bar on the first floor. This is a coffee bar that also serves breakfast and lunch sandwiches along with pastries. I went in last month and had a sandwich and latte. The atmosphere is very warm and inviting. 71 W. Monroe.</p>
+        <figure>
+          <img loading="lazy" src="photo2.jpg" alt="Café Pisolino">
+          <figcaption>Café Pisolino</figcaption>
+        </figure>
+        <p>Located to the east of the Italian Village is <b>Momento Cantina</b> at 36 E. Monroe St. This is a Mexican restaurant that opened in May 2025. It has a menu of innovative Mexican dishes including tacos, appetizers and shared plates. The atmosphere is beautiful and the staff very friendly and helpful. I went for lunch and loved the fish tacos. There is a fast‐casual taqueria and a full‐service cantina under one roof.</p>
+        <figure>
+          <img loading="lazy" src="photo3.jpg" alt="Momento Cantina">
+          <figcaption>Momento Cantina</figcaption>
+        </figure>
+        <p>Located in Old Town at 227 W. North Ave. is <b>Gussie’s Handmade Italian</b>. Opened in 2023, this is a locally owned Italian restaurant featuring fresh ingredients and handmade pasta. The menu is inspired by the owner David’s family and their kitchens across Italy as well as his many trips there. I went with friends for dinner last month and really enjoyed my lamb ragu served on a creamy polenta. My friends enjoyed their pasta dishes as well. It is a great spot if you are going to Second City across the street. I look forward to going back as there are several other dishes that I want to try.</p>
+        <figure>
+          <img loading="lazy" src="photo4.jpg" alt="Gussie’s Handmade Italian">
+          <figcaption>Gussie’s Handmade Italian</figcaption>
+        </figure>
+        <p>Opened in October 2026 is the <b>Chiang Mai Night Bazaar</b> at 215 W. North Ave. just east of Gussie’s. This is a restaurant that highlights the flavors of Northern Thailand. I went for lunch with a local friend earlier this month after seeing it on my way to Gussie’s and loved the design and atmosphere. I really enjoyed the Pad Thai with shrimp and coconut ice cream for dessert. My friend loved the chicken fried rice. I highly recommend the experience.</p>
+        <figure>
+          <img loading="lazy" src="photo5.jpg" alt="Chiang Mai Night Bazaar">
+          <figcaption>Chiang Mai Night Bazaar</figcaption>
+        </figure>
+        <p>Located at 1017 W. Armitage is a great new find <b>Lost Soul Found</b> which is a small retail store and coffee bar. Their focus is on women’s apparel along with jewelry and accessories. The coffee bar features coffee, tea and pastries from pFlour Bakery &amp; Cafe. I went for the first time last month for a latte while walking home. I loved meeting and talking to the owner, Suzanne Brouder! I hope you go and support this local business.</p>
+        <div class="fig-row">
+          <figure>
+            <img loading="lazy" src="photo6.jpg" alt="Lost Soul Found">
+            <figcaption>Lost Soul Found</figcaption>
+          </figure>
+          <figure>
+            <img loading="lazy" src="photo7.jpg" alt="Lost Soul Found">
+            <figcaption>Lost Soul Found</figcaption>
+          </figure>
+        </div>
+        <p>Located in Lincoln Park is <b>John’s Food &amp; Wine</b> at 2114 N. Halsted St. Located in the old Nookies Too space, it is a seasonal American restaurant that is open for lunch and dinner, except on Tuesday. You order at the bar/counter and then you are served at a table. This model allows them to pay the staff a larger salary. I first popped in for lunch on a Saturday on a chilly February day. I really enjoyed my fried fish sandwich with a celery root slaw. Their dinner menu looks excellent as well. I enjoyed meeting the two owners, Adam McFarland and Tom Rogers who met while working at Gramercy Tavern in New York.</p>
+        <figure>
+          <img loading="lazy" src="photo 8.jpg" alt="Adam and Tom from John’s Food &amp; Wine">
+          <figcaption>Adam and Tom from John’s Food &amp; Wine</figcaption>
+        </figure>
+        <p>They were recently named Food &amp; Wine Magazine’s restaurant of the year 2026! After the big announcement I went back in September and enjoyed a great cheeseburger for lunch with the beef fat fries.</p>
+        <p>A short walk east at 628 W. Webster Ave. is a small, local coffee shop called <a href="https://www.papertigercafe.com/" target="_blank" rel="noopener"><b>Paper Tiger Cafe</b></a>. Opened in May 2026 across from Oz Park, this is a cafe selling coffee and tea drinks along with hot chocolate and housemade pastries including croissants and Belgian waffles. I stopped in and had a great iced latte and a yummy piece of banana bread.</p>
+        <figure>
+          <img loading="lazy" src="photo 9.jpg" alt="Paper Tiger Cafe">
+          <figcaption><a href="https://www.papertigercafe.com/" target="_blank" rel="noopener">Paper Tiger Cafe</a></figcaption>
+        </figure>
+        <p>Also in Lincoln Park at 2460 N. Clark St. is the <b>Farmer’s Milk Cafe &amp; Bakery</b>. Opened in May 2026, this is the second Chicago area location of this Ukrainian-owned bakery and cafe. They have a menu of coffee drinks, cakes, pastries and an all-day breakfast menu. I went for the first time in September 2026 after reading about the opening. I enjoyed a great smoked salmon and asparagus omelette and a latte for lunch. It has a really lovely and colorful decor. It is a great new addition to the neighborhood. My office used to be a block north and I wish that it had been opened while I was still there.</p>
+        <div class="fig-row">
+          <figure>
+            <img loading="lazy" src="photo10.jpg" alt="Farmer’s Milk Cafe &amp; Bakery">
+            <figcaption>Farmer’s Milk Cafe &amp; Bakery</figcaption>
+          </figure>
+          <figure>
+            <img loading="lazy" src="photo11.jpg" alt="Farmer’s Milk Cafe &amp; Bakery">
+            <figcaption>Farmer’s Milk Cafe &amp; Bakery</figcaption>
+          </figure>
+        </div>
+        <p>Located at Navy Pier is <b>BAR SOL Mariscos</b>. This is a seafood-focused, Latin-inspired restaurant with a lovely outdoor patio with lake views. I went in June 2026 before a matinee at the Chicago Shakespeare Theater. You can find oysters, ceviche, fish and chips, lobster rolls, burgers and more. They offer a daily brunch menu. I opted for a great spinach and pesto omelette for brunch.</p>
+        <figure>
+          <img loading="lazy" src="photo 12.jpg" alt="BAR SOL Mariscos">
+          <figcaption>BAR SOL Mariscos</figcaption>
+        </figure>
+        <p>Located in Lakeview is <b>Roggenart European Bakery, Bistro &amp; Cafe</b> at 3500 N. Halsted. This is a casual cafe serving coffee, pastries, desserts and a large menu of breakfast sandwiches, soups and salads. I enjoyed going in September 2026 for lunch with a local friend. They also have a second Chicago location in Lincoln Park at 565 Diversey Pkwy.</p>
+        <figure>
+          <img loading="lazy" src="photo 13.jpg" alt="Roggenart European Bakery, Bistro &amp; Cafe">
+          <figcaption>Roggenart European Bakery, Bistro &amp; Cafe</figcaption>
+        </figure>
+        <p>Another great new find is <b>Guillotine Bakery</b> at 1711 W. Chicago Ave. I read about several great reviews after it opened in June 2026, so I made a point to go in July. It was so popular in the first few weeks that the lines were out the door. It features pastries, croissants, breads and coffee. Everything is made with authentic French flour and butter, slow fermentation and seasonal ingredients. I went after my lunch nearby and loved the Le Kouign Amann Breton which is an authentic recipe from Brittany or Bretagne using butter, sugar, vanilla and laminated dough. It was really excellent and well worth the calories! They also serve breakfast and lunch sandwiches.</p>
+        <figure>
+          <img loading="lazy" src="photo 14.jpg" alt="Guillotine Bakery">
+          <figcaption>Guillotine Bakery</figcaption>
+        </figure>
+        <p>After reading several great reviews, I made a point to have lunch at <b>Tortello</b> at 1746 W. Division St. in July 2026. This is a casual, chef-driven, counter service Italian restaurant featuring their fresh-made in-house pasta. They are committed to using local ingredients. I enjoyed meeting the owner Dario Monni who is originally from Venice, Italy. He and his wife Gray opened Tortello in 2019. I was very impressed with the quality of the pasta and loved the tortelli made with burrata, butter, sage and hazelnuts.</p>
+        <div class="fig-row">
+          <figure>
+            <img loading="lazy" src="photo 15.jpg" alt="Tortello">
+            <figcaption>Tortello</figcaption>
+          </figure>
+          <figure>
+            <img loading="lazy" src="photo 16.jpg" alt="Tortello">
+            <figcaption>Tortello</figcaption>
+          </figure>
+        </div>
+        <p>You can buy their pasta and sauces to take home and cook as well as you can buy wine and other beverages to take out. They do have a coffee bar as well as wine and other drinks. They also offer pasta making classes.</p>
+        <p>Next to Tortello is the Wicker Park location of the famous <b>The Original Rainbow Cone</b>. Opened in 1926 in the Beverly neighborhood, it is known for its signature ice cream cone featuring five flavors, chocolate, strawberry, Palmer House, pistachio, and orange sherbet in one cone. I went for dessert after my lunch at Tortello and enjoyed the Palmer House ice cream which is made with New York vanilla and cherries. 1750 W. Division St.</p>
+        <figure>
+          <img loading="lazy" src="photo 17.jpg" alt="The Original Rainbow Cone">
+          <figcaption>The Original Rainbow Cone</figcaption>
+        </figure>
+        <p>Another spot that you must try is <b>Alliance Bakery</b> at 1736 W. Division. This is a local bakery featuring European pastries, desserts, French macarons, custom cakes and cookies. I bought some tasty macarons which I enjoyed for dessert at home. They also have a coffee bar. The original bakery opened in 1923 to serve the local Polish community. Today it is owned by pastry chef Peter Rios since 2007.</p>
+        <figure>
+          <img loading="lazy" src="photo 18.jpg" alt="Alliance Bakery">
+          <figcaption>Alliance Bakery</figcaption>
+        </figure>
+        <p>Across the street is a casual, local, independent coffee shop, <b>Candor</b>, located at 1745 W. Division St. They feature espresso drinks, matcha and seasonal drinks along with pastries. I stopped in for a latte prior to my lunch at Tortello. The staff was very helpful and friendly.</p>
+        <figure>
+          <img loading="lazy" src="photo 19.jpg" alt="Candor">
+          <figcaption>Candor</figcaption>
+        </figure>
+        <p>Located in Avondale at 3288 N. Elston is <b>Café Urbano Avondale</b>. This is a casual coffee shop serving pastries, coffee and tea drinks along with Mexican fare and other items for breakfast and lunch. These include sandwiches, burritos, tacos and paninis. I went for the first time in September 2026 for lunch with a friend and had a tasty chicken pesto panini and a latte. They also have a second location further north at 4176 N. Elston Ave.</p>
+        <figure>
+          <img loading="lazy" src="photo 20.jpg" alt="Café Urbano Avondale">
+          <figcaption>Café Urbano Avondale</figcaption>
+        </figure>
+        <p>Opened in December 2026 is <b>Christophe’s Fine Foods</b> at 2264 N. Clark Street, at the corner of Clark and Belden. Having grown up in the neighborhood, the owner Christophe Lagrange opened a small neighborhood market of his own offering chef-prepared meals, meats and cheeses, pastries and specialty groceries. I went a day after it opened and bought some Dijon mustard. I look forward to going back to buy some of their prepared foods. I enjoyed meeting Christophe and wish him great success.</p>
+        <figure>
+          <img loading="lazy" src="photo 21.jpg" alt="Christophe’s Fine Foods">
+          <figcaption>Christophe’s Fine Foods</figcaption>
+        </figure>
+        <p>A block north is the recently opened <b>Piccadilly Market - Lincoln Park</b>. Having been to their Lincoln Square location in the past, I was excited to read that they opened a second location in 2026 at 444 W. Fullerton Pkwy at the northwest corner of N. Clark St. It is a European-style market, all-day cafe and wine and cocktail bar which also sells pastries, coffee, wine and spirits and a number of sandwiches, soups, pizza and salads. I loved the cranberry oatmeal cookie and look forward to going back for lunch or a latte. The space is very attractive.</p>
+        <figure>
+          <img loading="lazy" src="photo 22.jpg" alt="Piccadilly Market - Lincoln Park">
+          <figcaption>Piccadilly Market - Lincoln Park</figcaption>
+        </figure>
+        <p>Before or after you attend a performance at Orchestra Hall at the Chicago Symphony Center, I recommend that you have a meal nearby at <b>The Exchange</b> at 224 S. Michigan Ave. I went for lunch before my performance this month on the 11th and was very impressed. It is located in the historic, 17-story Railway Exchange Building that was completed in 1904. The restaurant is located in the beautiful atrium. I really enjoyed my servers and a perfect grilled cheese sandwich with tomato bisque. It is open for lunch, happy hour and dinner from Wednesday through Saturday.</p>
+        <figure>
+          <img loading="lazy" src="photo 23.jpg" alt="The Exchange">
+          <figcaption>The Exchange</figcaption>
+        </figure>
+        <p>Nearby in the historic Fine Arts Building at 410 S. Michigan Ave. is <b>Groundswell Coffee Roasters</b> that opened in July 2026. One of several Chicago locations, they serve locally roasted single-origin coffee and espresso drinks along with breakfast items and pastries. I stopped in and had a great latte before my lunch at the Exchange.</p>
+        <figure>
+          <img loading="lazy" src="photo 24.jpg" alt="Groundswell Coffee Roasters">
+          <figcaption>Groundswell Coffee Roasters</figcaption>
+        </figure>
+        <p>I always love supporting local restaurants and hope you enjoy my recommendations.</p>
+        <p>For more information on what to do and where to eat in Chicago and the surrounding suburbs, make sure to visit.</p>
+        <p><a href="https://globalphile.com/" target="_blank" rel="noopener">Globalphile.com</a></p>
+
+      </div><!-- end article-body -->
+
+      <!-- About the Author -->
+      <div style="margin: 32px 0 24px; text-align: center; font-family: 'Lato', sans-serif; font-size: 13px; color: #999; text-transform: uppercase; letter-spacing: 0.08em;">
+        <a href="../../../about.html#bob-glaze" style="color: #b51c20; text-decoration: none; border-bottom: 1px dashed #b51c20;">About the Author: Bob Glaze &rarr;</a>
+      </div>
+
+      <!-- Feedback Widget -->
+      <div style="margin: 56px 0 40px; padding: 28px 32px; border: 1px solid #e8e0d5; border-radius: 2px; background: #fdfaf7;">
+
+        <!-- Thumbs -->
+        <p style="font-family: 'Lato', sans-serif; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #888; margin: 0 0 14px;">Did you enjoy this article?</p>
+        <div style="display: flex; gap: 12px; margin-bottom: 8px;">
+          <button id="thumbUp" onclick="submitVote('Yes')" style="background: #f0f8f0; border: 1px solid #c8e6c9; border-radius: 4px; padding: 10px 22px; font-size: 22px; cursor: pointer; transition: all 0.15s;">&#128077;</button>
+          <button id="thumbDown" onclick="submitVote('No')" style="background: #fff8f8; border: 1px solid #ffcdd2; border-radius: 4px; padding: 10px 22px; font-size: 22px; cursor: pointer; transition: all 0.15s;">&#128078;</button>
+        </div>
+        <div id="voteConfirm" style="display: none; font-family: 'Lato', sans-serif; font-size: 13px; color: #2e7d32; margin-bottom: 20px; letter-spacing: 0.04em;">&#10003; Thanks for your vote!</div>
+
+        <!-- Comment Form -->
+        <div id="feedbackConfirm" style="display: none; text-align: center; padding: 12px 0;">
+          <p style="font-family: 'Lato', sans-serif; font-size: 16px; color: #555; margin: 0;">Thank you for your comment!</p>
+        </div>
+        <div id="feedbackForm" style="border-top: 1px solid #ece5dd; padding-top: 20px; margin-top: 16px;">
+          <p style="font-family: 'Lato', sans-serif; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #888; margin: 0 0 10px;">Leave a comment</p>
+          <form action="https://article-git-dev-johns-projects-e5fce345.vercel.app/api/submit-form" method="POST">
+            <input type="hidden" name="_subject" value="Classic Chicago Reader Comment">
+            <input type="text" name="_gotcha" value="" style="position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden;" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <input type="hidden" name="_next" id="feedbackReturn">
+            <input type="hidden" name="Page" id="page-tracking">
+            <input type="hidden" name="Environment" id="env-tracking">
+            <textarea name="comment" minlength="4" placeholder="Your comment..." style="width: 100%; box-sizing: border-box; padding: 10px 12px; font-family: Georgia, serif; font-size: 15px; border: 1px solid #ddd; border-radius: 2px; resize: vertical; min-height: 80px; margin-bottom: 10px;"></textarea>
+            <input type="email" name="email" placeholder="Your email (optional)" style="width: 100%; box-sizing: border-box; padding: 10px 12px; font-family: 'Lato', sans-serif; font-size: 14px; border: 1px solid #ddd; border-radius: 2px; margin-bottom: 14px;">
+            <button type="submit" style="background: #b51c20; color: #fff; border: none; padding: 10px 28px; font-family: 'Lato', sans-serif; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; border-radius: 2px; cursor: pointer;">Send</button>
+          </form>
+        </div>
+
+        <!-- Writer Pitch Prompt (shown for long comments) -->
+        <div id="writerPrompt" style="display: none; margin-top: 16px; padding: 16px 18px; background: #fff8f0; border-left: 3px solid #e67e22; font-family: 'Lato', sans-serif; font-size: 14px; color: #555;">
+          <p style="margin: 0 0 12px;">That's quite a bit to say &mdash; sounds like you might have an article in you. Want to submit this as a pitch instead of a comment?</p>
+          <button type="button" id="writerYesBtn" style="background: #b51c20; color: #fff; border: none; padding: 8px 20px; font-family: 'Lato', sans-serif; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; border-radius: 2px; cursor: pointer; margin-right: 8px;">Yes, I'd like to write for you</button>
+          <button type="button" id="writerNoBtn" style="background: none; color: #b51c20; border: 1px solid #b51c20; padding: 8px 20px; font-family: 'Lato', sans-serif; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; border-radius: 2px; cursor: pointer;">No, just post my comment</button>
+        </div>
+
+        <!-- Writer Application Form -->
+        <div id="writerForm" style="display: none; margin-top: 16px; border-top: 1px solid #ece5dd; padding-top: 20px;">
+          <p style="font-family: 'Lato', sans-serif; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #888; margin: 0 0 10px;">Write for Classic Chicago</p>
+          <input type="text" id="writerName" placeholder="Your name" style="width: 100%; box-sizing: border-box; padding: 10px 12px; font-family: 'Lato', sans-serif; font-size: 14px; border: 1px solid #ddd; border-radius: 2px; margin-bottom: 10px;">
+          <input type="email" id="writerEmail" placeholder="Your email" style="width: 100%; box-sizing: border-box; padding: 10px 12px; font-family: 'Lato', sans-serif; font-size: 14px; border: 1px solid #ddd; border-radius: 2px; margin-bottom: 10px;">
+          <textarea id="writerTopic" placeholder="What Chicago subject would you like to write about?" style="width: 100%; box-sizing: border-box; padding: 10px 12px; font-family: Georgia, serif; font-size: 15px; border: 1px solid #ddd; border-radius: 2px; resize: vertical; min-height: 60px; margin-bottom: 10px;"></textarea>
+          <button type="button" id="writerSubmitBtn" style="background: #b51c20; color: #fff; border: none; padding: 10px 28px; font-family: 'Lato', sans-serif; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; border-radius: 2px; cursor: pointer;">Submit Pitch</button>
+        </div>
+
+        <div id="writerConfirm" style="display: none; margin-top: 16px; text-align: center; font-family: 'Lato', sans-serif; font-size: 14px; color: #2e7d32;">
+          &#10003; Thanks! Judy and John will be in touch.
+        </div>
+
+        <script>
+          var base = window.location.href.split('?')[0];
+          document.getElementById('feedbackReturn').value = base + '?feedback=sent';
+          document.getElementById('page-tracking').value = document.title + ' — ' + base;
+          document.getElementById('env-tracking').value = (function(){ var h = window.location.hostname; if(h.indexOf('dev2') !== -1) return 'dev2'; if(h.indexOf('vercel') !== -1 || h.indexOf('localhost') !== -1) return 'dev'; return 'prod'; })();
+          if (window.location.search.indexOf('feedback=sent') !== -1) {
+            document.getElementById('feedbackForm').style.display = 'none';
+            document.getElementById('feedbackConfirm').style.display = 'block';
+          }
+          function submitVote(vote) {
+            fetch('https://article-git-dev-johns-projects-e5fce345.vercel.app/api/submit-form', {
+              method: 'POST',
+              headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
+              body: JSON.stringify({
+                vote: vote,
+                Page: document.getElementById('page-tracking').value,
+                Environment: document.getElementById('env-tracking').value,
+                _subject: 'Classic Chicago Quick Vote'
+              })
+            }).catch(function(){});
+            document.getElementById('thumbUp').disabled = true;
+            document.getElementById('thumbDown').disabled = true;
+            document.getElementById('thumbUp').style.opacity = (vote === 'Yes') ? '1' : '0.35';
+            document.getElementById('thumbDown').style.opacity = (vote === 'No') ? '1' : '0.35';
+            document.getElementById('voteConfirm').style.display = 'block';
+          }
+
+          // Long-comment writer-pitch prompt
+          (function() {
+            var WRITER_THRESHOLD = 500;
+            var commentForm = document.querySelector('#feedbackForm form');
+            var commentTextarea = commentForm.querySelector('textarea[name="comment"]');
+
+            commentForm.addEventListener('submit', function(e) {
+              if (commentTextarea.value.trim().length > WRITER_THRESHOLD) {
+                e.preventDefault();
+                document.getElementById('feedbackForm').style.display = 'none';
+                document.getElementById('writerPrompt').style.display = 'block';
+              }
+            });
+
+            document.getElementById('writerNoBtn').addEventListener('click', function() {
+              document.getElementById('writerPrompt').style.display = 'none';
+              document.getElementById('feedbackForm').style.display = 'block';
+              var sb = commentForm.querySelector('button[type="submit"]');
+              if (sb) { sb.disabled = true; sb.style.opacity = '0.6'; sb.textContent = 'Sending\u2026'; }
+              commentForm.submit();
+            });
+
+            document.getElementById('writerYesBtn').addEventListener('click', function() {
+              document.getElementById('writerPrompt').style.display = 'none';
+              document.getElementById('writerForm').style.display = 'block';
+            });
+
+            document.getElementById('writerSubmitBtn').addEventListener('click', function() {
+              var name = document.getElementById('writerName').value.trim();
+              var email = document.getElementById('writerEmail').value.trim();
+              var topic = document.getElementById('writerTopic').value.trim();
+              if (!name || !email || !topic) {
+                alert("Please fill in your name, email, and what you'd like to write about.");
+                return;
+              }
+              fetch('https://article-git-dev-johns-projects-e5fce345.vercel.app/api/submit-form', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
+                body: JSON.stringify({
+                  name: name,
+                  email: email,
+                  topic: topic,
+                  originalComment: commentTextarea.value,
+                  Page: document.getElementById('page-tracking').value,
+                  Environment: document.getElementById('env-tracking').value,
+                  _subject: 'Classic Chicago Writer Application'
+                })
+              }).catch(function(){});
+              document.getElementById('writerForm').style.display = 'none';
+              document.getElementById('writerConfirm').style.display = 'block';
+            });
+          })();
+        </script>
+      </div><!-- end feedback widget -->
+
+      <!-- Article Navigation — order must match homepage card order -->
+      <div class="edition-nav">
+        <a href="../../../index.html" class="back-link">&larr; Previous: Home</a>
+        <a href="../newberry-exhibition/" class="back-link">Next: Can You Find the Grasshoppers at the Newberry Library? <img src="../newberry-exhibition/navthumb.jpg" class="nav-thumb" alt=""> &rarr;</a>
+      </div>
+      <!-- First article: <a href="../index.html" class="back-link">&larr; Back to Sunday Edition</a> -->
+      <!-- Last article:  <a href="../../../index.html" class="back-link">Back to Sunday Edition &rarr;</a> -->
+
+    </div><!-- end article-wrapper -->
+  </main>
+
+  <footer>
+    <div class="social-links">
+      <a href="https://www.facebook.com/ClassicChicagoMagazine/" target="_blank" title="Facebook">
+        <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+      </a>
+      <a href="https://twitter.com/classicchimag" target="_blank" title="Twitter">
+        <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+      </a>
+      <a href="https://www.instagram.com/classicchicagomagazine/" target="_blank" title="Instagram">
+        <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+      </a>
+      <a href="https://www.pinterest.com/classic_chicago/" target="_blank" title="Pinterest">
+        <svg viewBox="0 0 24 24"><path d="M12 0c-6.627 0-12 5.372-12 12 0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738.098.119.112.224.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.631-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146 1.124.347 2.317.535 3.554.535 6.627 0 12-5.373 12-12 0-6.628-5.373-12-12-12z"/></svg>
+      </a>
+    </div>
+    <div class="copyright">
+      COPYRIGHT &copy; Classic Chicago Magazine.<br>
+      All rights reserved.
+    </div>
+  </footer>
+
+  <script>(function(){var btn=document.getElementById('hamburger-btn');var menu=document.getElementById('hamburger-menu');if(btn&&menu){btn.addEventListener('click',function(){menu.classList.toggle('open');});document.addEventListener('click',function(e){if(!btn.contains(e.target)&&!menu.contains(e.target)){menu.classList.remove('open');}});}})();</script>
+
+  <!-- Keyboard nav — prevUrl/nextUrl must match the edition-nav links above -->
+  <script>
+    var prevUrl = '../../../index.html';
+    var nextUrl = '../newberry-exhibition/';
+    document.addEventListener('keydown', function(e) {
+      var tag = (e.target.tagName || '').toLowerCase();
+      if (tag === 'input' || tag === 'textarea' || tag === 'select' || e.target.isContentEditable) return;
+      if (e.key === 'n' || e.key === 'N') { window.location.href = nextUrl; }
+      if (e.key === 'p' || e.key === 'P') { window.location.href = prevUrl; }
+      if (e.key === ' ' || e.key === 'PageDown') { e.preventDefault(); window.scrollBy(0, window.innerHeight * 0.85); }
+      if (e.key === 'PageUp') { e.preventDefault(); window.scrollBy(0, -window.innerHeight * 0.85); }
+    });
+  </script>
+
+<script>/* one submission per click: grey out Send once a comment is on its way (Nov 8, 2026) */document.addEventListener("submit",function(e){var f=e.target;if(!f||!f.action||f.action.indexOf("/api/submit-form")<0)return;setTimeout(function(){if(e.defaultPrevented)return;var b=f.querySelector("button[type=submit],input[type=submit]");if(b){b.disabled=true;b.style.opacity="0.6";b.style.cursor="default";if(b.tagName==="BUTTON")b.textContent="Sending\u2026";else b.value="Sending\u2026";}},0);},true);</script>
+</body>
+</html>
