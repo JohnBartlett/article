@@ -27,17 +27,17 @@ Slot 6 in Judy's list was "Ethan Cotton Photo essay or Kipper Lance's Irish Geor
 
 ## Lineup
 
-| Order | Slug | Title | Author | Coordinator |
-|---|---|---|---|---|
+| Order | Slug | Title | Author | Status | Photos | Notes |
+|---|---|---|---|---|---|---|
 | 1 | bob-glaze-column | My Top New Restaurant Finds in Chicago | Bob Glaze | ✓ Built Dec 19 | 24 figures | Emma's email (#914); hero card `photo 23.jpg`; #918 fixes 1-11 applied (Adam and Tom, Dario Monni) |
-| newberry-exhibition | Can You Find the Grasshoppers at the Newberry Library? | Judy Carmack Bross | ✓ Built Dec 19 | 11 figures | Annie's layout (#915); card = 1898 Crazy Quilt; #918 fixes 23-26 applied |
-| libbet-feast-of-the-haggis | Dancing at the Feast of the Haggis | Elizabeth Dunlop Richter | ✓ Built, Libbet's fixes applied Dec 16 | 12 figures + video | Barry's hi-res photos in place (250A3835, 4H3A6431, 4H3A6447, 4H3A6493, 4H3A7894-2). `IMG_4130.jpg` is 412x530. "[Stanza one]" unanswered. Card = `IMG_3715.jpeg` at `center 20%`. |
-| winter-club-125 | The Winter Club at 125: Still a Place for Kids to Be Kids | Judy Carmack Bross | ✓ Built Dec 19 | 8 figures | Ana's layout (#908); photos 6 and 7 uncaptioned per Ana; #918 fixes 27-29 applied (David Sweet caption) |
-| cheryl-anderson-christmas-angel | Nürnberg's Golden Angel | Cheryl Anderson | ✓ Built Dec 19 | 5 figures | Annie's layout (#916), no captions; card `3-.jpeg`; #918 fixes 12-17 applied |
-| todd-schwebel-holidays | Treasures Past and Present Make Holiday Magic | Todd Schwebel | ✓ Built; title, Editor's Note, grid Dec 19 | 42 figures | Judy's title and note with Todd's closing line (#911); cover/card/navthumb `IMG_0495.jpeg` (#912); 13 Mail Drop originals added Dec 19 evening; all at 2400 px. About card still `[pending]`. |
-| joffrey-worlds-fair | The Joffrey's Nutcracker and the World's Fair of 1893 | Judy Carmack Bross | ✓ Built Dec 19 | 14 figures | Ana's layout (#909) + image 14 (#913); photos at 2000 px; #918 fixes 18-21 applied; Q22 closed: Judy keeps the editor's note (#919) |
-| datebook | DateBook | Annie Delfosse | Copied | — | Copied from Dec 13; title/kicker date updated |
-| daily-star-december | Astrochart | Victoria Martin | Copied | — | Copied from Dec 13; Dec 6–19 entries removed; coverage runs to Jan 3 |
+| 2 | newberry-exhibition | Can You Find the Grasshoppers at the Newberry Library? | Judy Carmack Bross | ✓ Built Dec 19 | 11 figures | Annie's layout (#915); card = 1898 Crazy Quilt; #918 fixes 23-26 applied |
+| 3 | libbet-feast-of-the-haggis | Dancing at the Feast of the Haggis | Elizabeth Dunlop Richter | ✓ Built, Libbet's fixes applied Dec 16 | 12 figures + video | Barry's hi-res photos in place (250A3835, 4H3A6431, 4H3A6447, 4H3A6493, 4H3A7894-2). `IMG_4130.jpg` is 412x530. "[Stanza one]" unanswered. Card = `IMG_3715.jpeg` at `center 20%`. |
+| 4 | winter-club-125 | The Winter Club at 125: Still a Place for Kids to Be Kids | Judy Carmack Bross | ✓ Built Dec 19 | 8 figures | Ana's layout (#908); photos 6 and 7 uncaptioned per Ana; #918 fixes 27-29 applied (David Sweet caption) |
+| 5 | cheryl-anderson-christmas-angel | Nürnberg's Golden Angel | Cheryl Anderson | ✓ Built Dec 19 | 5 figures | Annie's layout (#916), no captions; card `3-.jpeg`; #918 fixes 12-17 applied |
+| 6 | todd-schwebel-holidays | Treasures Past and Present Make Holiday Magic | Todd Schwebel | ✓ Built; title, Editor's Note, grid Dec 19 | 42 figures | Judy's title and note with Todd's closing line (#911); cover/card/navthumb `IMG_0495.jpeg` (#912); 13 Mail Drop originals added Dec 19 evening; all at 2400 px. About card still `[pending]`. |
+| 7 | joffrey-worlds-fair | The Joffrey's Nutcracker and the World's Fair of 1893 | Judy Carmack Bross | ✓ Built Dec 19 | 14 figures | Ana's layout (#909) + image 14 (#913); photos at 2000 px; #918 fixes 18-21 applied; Q22 closed: Judy keeps the editor's note (#919) |
+| — | datebook | DateBook | Annie Delfosse | Copied | — | Copied from Dec 13; title/kicker date updated |
+| — | daily-star-december | Astrochart | Victoria Martin | Copied | — | Copied from Dec 13; Dec 6–19 entries removed; coverage runs to Jan 3 |
 
 ## Sources
 
