@@ -2602,7 +2602,7 @@ Texts: could not read chat.db this session (Full Disk Access denied to this term
 
 | # | Date | From | Item | Status |
 |---|---|---|---|---|
-| 907 | Dec 18, 9:36 AM (`1a289951c239c3fe`) | Barry Brecheisen, re #902 | New WeTransfer link for the 5 Haggis hi-res photos (sent to John) | ➡️ Barry's files are on the MacBook (Chrome download); Dec 20 goes to dev with the 4 low-res stand-ins; swap when copied to the Studio |
+| 907 | Dec 18, 9:36 AM (`1a289951c239c3fe`) | Barry Brecheisen, re #902 | New WeTransfer link for the 5 Haggis hi-res photos (sent to John) | ✅ swapped Dec 19 night: 250A3835 (presentation), 4H3A6431 (Highland Fling), 4H3A6447 (dancers), 4H3A6493 (senior choreography), plus 4H3A7894-2 for the closing `Image.jpg`; hotfixed to dev `b13292a0` and master `3cfc7b38` |
 | 908 | Dec 18, 10:17 AM (`1a289bb720ec1926`) | Ana → Judy, John | **Layout: "The Winter Club at 125: Still a Place for Kids to Be Kids"** by Judy (Dec 20), cover `COVER Winter.jpeg` + numbered captioned photos. Settles #899: an 8th Dec 20 piece | ✅ built Dec 19 as `winter-club-125` in the David Sweet slot (it is Judy's piece on David Sweet's book); 6 and 7 uncaptioned per Ana |
 | 909 | Dec 18, 10:56 AM (`1a289df07060ac9c`) | Ana → Judy, John | **Layout: "The Joffrey's Nutcracker and the World's Fair of 1893"** by Judy (Dec 20), cover `COVER Joffrey.png` + numbered captioned photos. Title differs from the lineup ("Joffrey Ballet's New World's Fair Backdrops", #61) | ✅ built Dec 19 with Ana's title; 14 photos |
 | 910 | Dec 18, 10:58 AM (`1a289e0ef94848cc`) | Ana → Judy, John | "Articles for this week": image 14 of the Nutcracker piece (painting of Edith and Isaac) is missing; Ana asks Judy to send it to John and Ana | ✅ image 14 arrived (#913) |

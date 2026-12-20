@@ -6,7 +6,7 @@ _Updated: 2026-12-19, evening (Mac Studio session)_
 
 **Still open before `/stage`:**
 - **Todd Schwebel's About card** still reads `[Role pending]` / `[Bio pending]` (#72 blocks staging). No bio in any of Todd's emails. Waiting on John's wording.
-- **Haggis hi-res (#907):** Barry's 5 files were downloaded via Chrome on the **MacBook** (the Chrome extension is attached there), not on the Studio. Copy them to the Studio, then match to the 4 `LOWRES-pdf-*.jpg` stand-ins and swap. Nancy Strolle portrait `IMG_4130.jpg` is still 412x530.
+- ~~Haggis hi-res (#907)~~ done Dec 19 night: Barry's 5 photos swapped in and hotfixed to production. Nancy Strolle portrait `IMG_4130.jpg` is still 412x530 (no larger copy received).
 
 **Waiting on Judy (can publish without):** "(And a final editor's note:)" in Joffrey (#918 Q22); whether Christmas Angel should lead instead of Bob Glaze (asked Dec 16; current order keeps Bob Glaze first). Haggis "[Stanza one]" still unanswered by Libbet.
 
@@ -31,7 +31,7 @@ Slot 6 in Judy's list was "Ethan Cotton Photo essay or Kipper Lance's Irish Geor
 |---|---|---|---|---|
 | 1 | bob-glaze-column | My Top New Restaurant Finds in Chicago | Bob Glaze | ✓ Built Dec 19 | 24 figures | Emma's email (#914); hero card `photo 23.jpg`; #918 fixes 1-11 applied (Adam and Tom, Dario Monni) |
 | newberry-exhibition | Can You Find the Grasshoppers at the Newberry Library? | Judy Carmack Bross | ✓ Built Dec 19 | 11 figures | Annie's layout (#915); card = 1898 Crazy Quilt; #918 fixes 23-26 applied |
-| libbet-feast-of-the-haggis | Dancing at the Feast of the Haggis | Elizabeth Dunlop Richter | ✓ Built, Libbet's fixes applied Dec 16 | 12 figures + video | **4 photos still TEMPORARY low-res cuts from the PDF** (`LOWRES-pdf-*.jpg`); swap when Barry's files reach the Studio. `IMG_4130.jpg` is 412x530. "[Stanza one]" unanswered. Card = `IMG_3715.jpeg` at `center 20%`. |
+| libbet-feast-of-the-haggis | Dancing at the Feast of the Haggis | Elizabeth Dunlop Richter | ✓ Built, Libbet's fixes applied Dec 16 | 12 figures + video | Barry's hi-res photos in place (250A3835, 4H3A6431, 4H3A6447, 4H3A6493, 4H3A7894-2). `IMG_4130.jpg` is 412x530. "[Stanza one]" unanswered. Card = `IMG_3715.jpeg` at `center 20%`. |
 | winter-club-125 | The Winter Club at 125: Still a Place for Kids to Be Kids | Judy Carmack Bross | ✓ Built Dec 19 | 8 figures | Ana's layout (#908); photos 6 and 7 uncaptioned per Ana; #918 fixes 27-29 applied (David Sweet caption) |
 | cheryl-anderson-christmas-angel | Nürnberg's Golden Angel | Cheryl Anderson | ✓ Built Dec 19 | 5 figures | Annie's layout (#916), no captions; card `3-.jpeg`; #918 fixes 12-17 applied |
 | todd-schwebel-holidays | Treasures Past and Present Make Holiday Magic | Todd Schwebel | ✓ Built; title, Editor's Note, grid Dec 19 | 42 figures | Judy's title and note with Todd's closing line (#911); cover/card/navthumb `IMG_0495.jpeg` (#912); 13 Mail Drop originals added Dec 19 evening; all at 2400 px. About card still `[pending]`. |
