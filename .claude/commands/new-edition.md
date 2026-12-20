@@ -89,7 +89,7 @@ ask the user to save files to `editions/YYYY-MM-DD/slug/` manually, then continu
 filenames or numbers (CLAUDE.md mistake #68) — `pdfimages -png` recovers photos embedded in a PDF in
 document order; a 16–24 px greyscale fingerprint (after `ImageOps.exif_transpose`) plus `md5` settles
 which file is which and catches byte-identical "alternate" covers. Check EXIF orientation on every photo
-(`im.getexif().get(274)`); save any non-1 image upright, keeping its filename. For PDF-sourced text,
+(`im.getexif().get(274)`); save any non-1 image upright, keeping its filename. Then strip GPS before the first commit: `.venv/bin/python tools/strip_photo_meta.py editions/YYYY-MM-DD/<slug>/*.jp*g`; `--check editions/YYYY-MM-DD` must list nothing before `/stage` (CLAUDE.md #91). For PDF-sourced text,
 repair ligature damage (`L`→ff, `(`→ti) per mistake #67.
 
 **Before placing any `<figure>` HTML, build an explicit photo map** (now that you have the article text to identify anchor sentences):
