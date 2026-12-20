@@ -2644,3 +2644,22 @@ Texts: could not read chat.db this session (Full Disk Access denied to this term
 | 920 | Dec 19, 9:22 PM (`1a291428aba55eec`) | Judy → John, Sig | Re live notice: "It looks terrific"; will send the Dec 27 lineup Dec 20 | ✅ no action; watch for lineup |
 | 921 | Dec 19, 10:44–11:53 PM (9 forms, prod) | Reader forms | Votes Yes: Todd's Treasures, Golden Angel, Winter Club, Haggis, Joffrey. Votes No x3: Newberry Grasshoppers (11:29, 11:52, 11:53 PM). Comment on Golden Angel (`1a2919ae774e0960`): "Merry Christmas and Happy New Year from Brazil !!" (no email) | ➡️ reader tally on the editors branch (with #917) |
 | 922 | Dec 20, ~4:50 AM (`1a292d9e2a40b79a`, SENT) | John → Judy | "A bio for Todd Schwebel?": About card still "Bio pending", never asked; print one? ask Todd or Judy writes it | ⏳ awaiting Judy |
+
+### Check — 2026-12-20 13:15 ET (John: "check"; branch dev2; cutoff epoch 1797759906 / this check's start epoch 1797790530)
+- Sources searched: Tier 1 `after:2026/12/19` filtered by internalDate ≥ cutoff; Tier 2 keywords; cc/to Judy; reader forms; from:me; texts (Judy + Sig only) since cutoff
+- Found: 10 Tier 1 (Judy x6, Sig x3, Libbet), 12 reader forms, 0 Tier 2. Texts: none from Judy or Sig
+- New address: Judy's Dec 27 lineup went to "Annie Breton" `annie.b.breton@gmail.com`, not Annie Delfosse's address; not added to the roster until John confirms who that is
+- Result: 4 site fixes, Dec 27 lineup, rest no action
+
+| # | Date | From | Item | Status |
+|---|---|---|---|---|
+| 923 | Dec 20, 12:40 PM (`1a2948adee7c49e1`) | Judy fwd David Sweet | Winter Club hockey caption: "(center)" instead of "(top center)" | ⏳ |
+| 924 | Dec 20, 7:26 AM (`1a2936b62e5b9774`) | Judy | Joffrey, final editor's note: "tableau" → "tableaux" | ⏳ |
+| 925 | Dec 20, 5:54 AM (`1a2931720707266c`) | Judy | Re #922: Todd's bio text ("Todd Schwebel is a designer of house and gardens…"); he can change it | ⏳ closes #922 |
+| 926 | Dec 20, 5:24 AM (`1a292fbc3b60b140`) | Sig | Dec 13 landing page: "Better Believe" card (`IMG_0284.JPG`) cuts off Suzette's and Andre's heads | ⏳ |
+| 927 | Dec 20, 8:10 AM (`1a293930968a1712`); 12:20 PM (`1a294786a9d4fe35`) | Judy → team | **Dec 27 tentative lineup:** 1 Russell Kelley Paris history (Ana); 2 Sig (to John); 3 Humility and Magnanimity, Judy (Soma Roy photos via Emma); 4 This Day in Chicago History, Scott Holleran (Judy); 5 Jean Colonomos two poems (Judy); 6 Best Books of 2026 / Roberta Rubin, Judy (Annie); 7 Ethan Cotton landscapes (sent to John); 8 Fabrizio Paco (maybe Jan 3). Update: Sig confirmed; adds Susan Aurinko Florida travel (Emma edits, to John). DateBook Dec 27 or Jan 3 to Annie | ⏳ prep pending |
+| 928 | Dec 20, 8:32 AM (`1a293a7ca917133e`); 12:14 PM (`1a29472cddf3d0b7`) | Sig; Judy | Sig's Dec 27 piece: Margaret Honda, "Double Feature with Short Subject" (Art Institute Modern Wing), by Dec 25 night; Blast line by Dec 23. Judy: approved | ⏳ awaiting article |
+| 929 | Dec 20, 5:59 AM (`1a2931b2e35d35b3`) | Judy → Annie, cc John | DateBook: Dec 27 or Jan 3; include Old Town Art Fair benefit "A Night on the Town", Chicago History Museum, Mar 5, 2027 | ➡️ Annie's DateBook |
+| 930 | Dec 20, 10:30 AM (`1a294133c5ddce73`); 12:22 PM (`1a2947a615b3bb2f`) | Libbet; Judy | Libbet didn't get the Sunday blast email; Judy: "going out now, some sort of system problem." Haggis story "looks great" | ✅ no action (Joe's blast) |
+| 931 | Dec 20, 5:13 AM (`1a292f13f4ed5b8a`) | Sig | Re live notice: "the issue looks great" | ✅ no action |
+| 932 | Dec 20, 10:47 AM–1:02 PM (12 forms) | Reader forms | Votes Yes (10): Todd x2, Newberry x2, Joffrey, Golden Angel, Winter Club, Haggis, Bob Glaze, Kalmbach (Nov 15). Two empty comments (Joffrey, Newberry). One dev2 self-test vote (9:05 AM) ignored | ➡️ reader tally on the editors branch |
