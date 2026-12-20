@@ -2606,3 +2606,23 @@ Texts: could not read chat.db this session (Full Disk Access denied to this term
 | 908 | Dec 18, 10:17 AM (`1a289bb720ec1926`) | Ana → Judy, John | **Layout: "The Winter Club at 125: Still a Place for Kids to Be Kids"** by Judy (Dec 20), cover `COVER Winter.jpeg` + numbered captioned photos. Settles #899: an 8th Dec 20 piece | ⏳ build; needs a slot in the order (Judy) |
 | 909 | Dec 18, 10:56 AM (`1a289df07060ac9c`) | Ana → Judy, John | **Layout: "The Joffrey's Nutcracker and the World's Fair of 1893"** by Judy (Dec 20), cover `COVER Joffrey.png` + numbered captioned photos. Title differs from the lineup ("Joffrey Ballet's New World's Fair Backdrops", #61) | ⏳ build |
 | 910 | Dec 18, 10:58 AM (`1a289e0ef94848cc`) | Ana → Judy, John | "Articles for this week": image 14 of the Nutcracker piece (painting of Edith and Isaac) is missing; Ana asks Judy to send it to John and Ana | ⏳ awaiting Judy |
+
+### Check — 2026-12-19 20:15 ET (John: "check"; branch dev2; cutoff epoch 1797614267 / this check's start epoch 1797726909)
+- Sources searched: Tier 1 `after:2026/12/17` filtered by internalDate ≥ cutoff; Tier 2 keywords; cc/to Judy; reader forms; from:me; texts (Judy + Sig only) since cutoff
+- Found: 14 Tier 1 (Judy x6, Todd x4, Annie x2, Emma, plus Judy→Ana cc John), 3 reader forms, 0 Tier 2 CCM items. John's own sends Dec 19 10:22 and 10:24 AM to Todd/Judy (accepting the Editor's Note, two-column grid, Todd's new photo as cover)
+- Texts: none from Judy or Sig
+- Also: an "iCloud blocked" phishing email spoofing John's name (`1a29018607093a38`), not CCM, ignored
+- Result: 7 actionable
+
+| # | Date | From | Item | Status |
+|---|---|---|---|---|
+| 911 | Dec 18, 6:37 PM (`1a28b84a068b1cb4`); 7:46 PM (`1a28bc45022d2c04`) | Judy → Todd, John; Todd's reply | **Todd essay:** title "Treasures Past and Present Make Holiday Magic" and the Editor's Note; Todd added a closing line ("If you imagine hard enough … Marshall Field gift boxes under the tree!"). John accepted both Dec 19 10:24 AM (`1a28ee7928ad080a`), promising a two-column grid. Judy 7:07 AM, 10:45 AM and Todd 11:43 AM: thanks only. Settles #903 and the title question (#61) | ⏳ apply title, note, grid |
+| 912 | Dec 18, 9:08 PM (`1a28c0ebb68bccd7`) | Todd (icloud) → Judy, John | "Look what I found": `IMG_0495.jpeg` to add. Judy 7:41 AM: could be the cover. John 10:22 AM: will add it and use it as the cover. Todd 11:49 AM: thanks | ⏳ add as cover |
+| 913 | Dec 18, 6:10 PM (`1a28b6bb4d30fcdb`) | Judy → Ana, cc John | Re #910: the missing image 14 for the Nutcracker piece, `Mr._and_Mrs._I._N._Phelps_Stokes_MET_DT1225.jpeg` (public domain) | ⏳ place as image 14 |
+| 914 | Dec 18, 2:37 PM (`1a28aa92af42f27e`) | Emma → Judy, John | **"My Top New Restaurant Finds in Chicago- 12/20"**, text in body + 24 photos (`photo 1.jpg`…`photo 24.jpg`). No byline stated; Emma is Bob Glaze's coordinator, and the text is first person ("My office used to be a block north") — likely the Bob Glaze slot (#56) | ⏳ build; confirm byline |
+| 915 | Dec 19, 5:31 AM (`1a28ddb3e82403c2`) | Annie → John, Judy | **Newberry: "Can You Find the Grasshoppers at the Newberry Library?"** by Judy, text + captioned photos; cover = the 1898 Crazy Quilt. Judy 7:42 AM: thanks | ⏳ build |
+| 916 | Dec 19, 5:56 AM (`1a28df26d1c41fd1`) | Annie → John, Judy | **Cheryl Anderson: "Nürnberg's Golden Angel"**, text + photos (Photo One, no caption) | ⏳ build |
+| 917 | Dec 19, 4:59 and 5:17 PM; 5:00 PM (`1a2905168cf05516`, `1a2906158c58b57d`, `1a290520f5083324`) | Reader forms (prod) | Votes Yes: A Soup in Winter; David Adler Art Deco. Comment on A Soup in Winter: "Bravo Francesco !!" (no email) | ⏳ add to reader-comments (editors branch) |
+
+- Also Dec 19, 7:23 PM (`1a290d51ade706d0`), Judy: "let me know of anything I can do" for tomorrow's issue. No action.
+
