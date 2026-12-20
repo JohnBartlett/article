@@ -2667,3 +2667,12 @@ Texts: could not read chat.db this session (Full Disk Access denied to this term
 - Dec 20, ~1:30 PM (John: "take out the gps locations from Todd's article"): Exif/XMP stripped losslessly from 30 of Todd's photos (29 had GPS); pixels and ICC verified unchanged, filenames kept. dev2 `8db64d51`, master `f9065c17`, dev `5fcb05a0`; all 30 confirmed live by md5
 - Dec 20 (John: "strip the other 27 too"): same lossless strip on 27 more Dec 20 photos (Bob Glaze 24, Haggis 3); verified. dev2 `c9aa554a`, master `59042c62`, dev `4c6754a1`; all 27 confirmed live by md5. Dec 20 now has no photos with GPS
 | 934 | Dec 20, 1:31 PM (`1a294b8ab6edf7ed`, SENT) | John → Sig (reply in her thread) | Crop fixed on the Dec 13 "Better Believe" card; sent after the live check (John: "send it once it's live") | ✅ closes #926 |
+
+### Check — 2026-12-20 15:46 ET (John: "check"; branch dev2; cutoff epoch 1797790530 / this check's start epoch 1797800404)
+- Sources searched: Tier 1 addresses, Tier 2 keywords, reader forms, Judy to/cc; Gmail searched `after:2026/12/20` and filtered by internalDate ≥ cutoff
+- Found: 1 Tier 1 email, 3 reader forms, 0 unknown writers; 2 already logged (#933, #934)
+- Texts: chat.db read; nothing from Judy or Sig since the cutoff; calls/voicemail: asked John
+- Result: 2 actionable (#935, #936)
+
+| 935 | Dec 20, 1:47 PM (`1a294c8285b32a10`) | Judy | Dec 27: Jean Colonomos's two poems ("8 Messages From Our Retirement Home Dining Table"; "The Age of Social Justice in the Age of Aquarius") with photo `IMG_2856.jpeg` for the cover, credit "By Suzette Bulley"; suggested title "Ringing out 2026, with wisdom from our poet Jean Colonomos". Does not answer #933 | ⏳ build at Dec 27 prep |
+| 936 | Dec 20, 1:59–2:51 PM (3 forms) | Reader forms | Votes Yes: Bob Glaze restaurants, Todd Schwebel. Comment on Todd's "Treasures Past and Present": "A picture tells a thousand words! Beautiful! Merry Christmas and thanks for sharing ." | ➡️ reader tally on the editors branch |
