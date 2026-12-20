@@ -8,7 +8,7 @@ _Updated: 2026-12-19, evening (Mac Studio session)_
 - **Todd Schwebel's About card** still reads `[Role pending]` / `[Bio pending]` (#72 blocks staging). No bio in any of Todd's emails. Waiting on John's wording.
 - ~~Haggis hi-res (#907)~~ done Dec 19 night: Barry's 5 photos swapped in and hotfixed to production. Nancy Strolle portrait `IMG_4130.jpg` is still 412x530 (no larger copy received).
 
-**Waiting on Judy (can publish without):** "(And a final editor's note:)" in Joffrey (#918 Q22); whether Christmas Angel should lead instead of Bob Glaze (asked Dec 16; current order keeps Bob Glaze first). Haggis "[Stanza one]" still unanswered by Libbet.
+**Waiting on Judy (can publish without):** whether Christmas Angel should lead instead of Bob Glaze (asked Dec 16; current order keeps Bob Glaze first). Haggis "[Stanza one]" still unanswered by Libbet.
 
 **Todd's essay, Dec 19 evening:** the three iCloud Mail Drop links in Christmas Joys #1, #2 and #4 carried the full-size originals of 13 of the 15 photos set aside on Dec 18. Downloaded and added in Todd's sent order (grid now 42 photos; same-shape neighbours paired, unpaired photos full width). All Todd photos resized to 2400 px long side, filenames unchanged (folder 86 MB -> 34 MB). Still small and not used: `IMG_8317.JPEG` (#3, 327 KB, no Mail Drop) and `762A1AAF…` (only a 75 KB copy).
 
@@ -35,7 +35,7 @@ Slot 6 in Judy's list was "Ethan Cotton Photo essay or Kipper Lance's Irish Geor
 | winter-club-125 | The Winter Club at 125: Still a Place for Kids to Be Kids | Judy Carmack Bross | ✓ Built Dec 19 | 8 figures | Ana's layout (#908); photos 6 and 7 uncaptioned per Ana; #918 fixes 27-29 applied (David Sweet caption) |
 | cheryl-anderson-christmas-angel | Nürnberg's Golden Angel | Cheryl Anderson | ✓ Built Dec 19 | 5 figures | Annie's layout (#916), no captions; card `3-.jpeg`; #918 fixes 12-17 applied |
 | todd-schwebel-holidays | Treasures Past and Present Make Holiday Magic | Todd Schwebel | ✓ Built; title, Editor's Note, grid Dec 19 | 42 figures | Judy's title and note with Todd's closing line (#911); cover/card/navthumb `IMG_0495.jpeg` (#912); 13 Mail Drop originals added Dec 19 evening; all at 2400 px. About card still `[pending]`. |
-| joffrey-worlds-fair | The Joffrey's Nutcracker and the World's Fair of 1893 | Judy Carmack Bross | ✓ Built Dec 19 | 14 figures | Ana's layout (#909) + image 14 (#913); photos at 2000 px; #918 fixes 18-21 applied; Q22 "(And a final editor's note:)" pending Judy |
+| joffrey-worlds-fair | The Joffrey's Nutcracker and the World's Fair of 1893 | Judy Carmack Bross | ✓ Built Dec 19 | 14 figures | Ana's layout (#909) + image 14 (#913); photos at 2000 px; #918 fixes 18-21 applied; Q22 closed: Judy keeps the editor's note (#919) |
 | datebook | DateBook | Annie Delfosse | Copied | — | Copied from Dec 13; title/kicker date updated |
 | daily-star-december | Astrochart | Victoria Martin | Copied | — | Copied from Dec 13; Dec 6–19 entries removed; coverage runs to Jan 3 |
 
