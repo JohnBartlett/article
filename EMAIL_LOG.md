@@ -2632,3 +2632,14 @@ Texts: could not read chat.db this session (Full Disk Access denied to this term
 - Cloudflare build took ~15 min; confirmed live by `<title>` on the homepage and all 9 Dec 20 pages (Todd essay 42 photos). EMAIL_LOG.md, CLAUDE.md, STATUS.md return the homepage fallback.
 - Went out with the 4 low-res Haggis stand-ins (#907) and Todd's photos still carrying GPS (strip reminder set for Dec 20, 9:00 AM).
 - Live notice to Judy and Sig (cc Emma, Annie, Ana) SENT (`1a291214042175c1`, labels SENT) after the live check (John: "send it once it's live").
+
+### Check — 2026-12-20 04:45 ET (John: "check"; branch dev2; cutoff epoch 1797726909 / this check's start epoch 1797759906)
+- Sources searched: Tier 1 `after:2026/12/18` filtered by internalDate ≥ cutoff; Tier 2 keywords; cc/to Judy; reader forms; from:me; texts (Judy + Sig only) since cutoff
+- Found: 2 Tier 1 (Judy x2), 9 reader forms, 0 Tier 2. Texts: none from Judy or Sig
+- Result: no site changes needed
+
+| # | Date | From | Item | Status |
+|---|---|---|---|---|
+| 919 | Dec 19, 9:17 PM (`1a2913d38d0c134f`) | Judy → John | Re #918: "make all the changes noted." Dario Monni; "Adam and Tom"; Joffrey: the closing editor's note and the Edith Minturn photo "should be left in, it is part of the article"; David Sweet caption should give his name; 1893 Columbian Exposition confirmed; keep punctuation inside quotes for now | ✅ all already as published; #918 Q22 closed (note stays) |
+| 920 | Dec 19, 9:22 PM (`1a291428aba55eec`) | Judy → John, Sig | Re live notice: "It looks terrific"; will send the Dec 27 lineup Dec 20 | ✅ no action; watch for lineup |
+| 921 | Dec 19, 10:44–11:53 PM (9 forms, prod) | Reader forms | Votes Yes: Todd's Treasures, Golden Angel, Winter Club, Haggis, Joffrey. Votes No x3: Newberry Grasshoppers (11:29, 11:52, 11:53 PM). Comment on Golden Angel (`1a2919ae774e0960`): "Merry Christmas and Happy New Year from Brazil !!" (no email) | ➡️ reader tally on the editors branch (with #917) |
