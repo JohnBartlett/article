@@ -251,6 +251,35 @@
       font-style: italic;
     }
 
+    /* photo layout: no photo taller than the screen; adjacent photos side by side */
+    .article-body figure img {
+      width: auto;
+      max-width: 100%;
+      max-height: 80vh;
+      margin: 0 auto;
+    }
+
+    .fig-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      align-items: start;
+      margin: 36px 0;
+    }
+
+    .fig-row figure {
+      margin: 0;
+    }
+
+    .article-body .fig-row figure img {
+      width: 100%;
+      max-height: none;
+    }
+
+    @media (max-width: 600px) {
+      .fig-row { grid-template-columns: 1fr; gap: 24px; }
+    }
+
     footer {
       background: #333;
       color: #fff;
@@ -335,53 +364,55 @@
         <p>At the Newberry Library’s opening last week of “Impressive Textiles: Printing on Fabric”, Curator Suzanne Karr Schmidt encouraged guests to look closely at the star of the show, a never-before-exhibited satin broadside doctoral thesis published in Puebla, Mexico in 1746 by Manuela Cerezo. Tiny grasshoppers along with a curious fox appearing in an elaborate metallic lace border which also features stamped woodblocks, embroidery and an engraved coat of arms attracted guests who counted critters.</p>
         <p>In Mexico, chapulines were the symbols of water and fertility and Mexico City’s greatest park is called Chapultepec after the insect celebrated by the Aztecs.</p>
         <figure>
-          <img src="2-Suzanne, wearing scarf.jpg" alt="Curator Suzanne Karr Schmidt on Opening Night wore the Suffragette Scarf designed by Susan Aurinko to honor the exhibition.">
+          <img loading="lazy" src="2-Suzanne, wearing scarf.jpg" alt="Curator Suzanne Karr Schmidt on Opening Night wore the Suffragette Scarf designed by Susan Aurinko to honor the exhibition.">
           <figcaption>Curator Suzanne Karr Schmidt on Opening Night wore the Suffragette Scarf designed by Susan Aurinko to honor the exhibition.</figcaption>
         </figure>
         <p>In her welcoming remarks, Karr Schmidt told guests:</p>
         <p>“The exhibition invites visitors to change how they look at textiles. Ours is the first to tell the story of exceedingly rare objects and to highlight new research that bridges the gap between art and book history, textiles and printmaking. The exhibition is about fiber arts, printmaking and storytelling, and we think it is groundbreaking. The fabrics really make a statement, look for the book woven out of silver and black silk. It is an opportunity to learn through history. You have never seen as many fabrics on display here so enjoy it while it lasts. Touching of many items on display is allowed.”</p>
+        <div class="fig-row">
+          <figure>
+            <img loading="lazy" src="3-Guests touching fabric.jpg" alt="How can you resist the invitation to please touch?">
+            <figcaption>How can you resist the invitation to please touch?</figcaption>
+          </figure>
+          <figure>
+            <img loading="lazy" src="4- Crazy quilt.jpeg" alt="An 1898 Midwest crazy quilt from the Newberry’s John High collection.">
+            <figcaption>An 1898 Midwest crazy quilt from the Newberry’s John High collection.</figcaption>
+          </figure>
+        </div>
         <figure>
-          <img src="3-Guests touching fabric.jpg" alt="How can you resist the invitation to please touch?">
-          <figcaption>How can you resist the invitation to please touch?</figcaption>
-        </figure>
-        <figure>
-          <img src="4- Crazy quilt.jpeg" alt="An 1898 Midwest crazy quilt from the Newberry’s John High collection.">
-          <figcaption>An 1898 Midwest crazy quilt from the Newberry’s John High collection.</figcaption>
-        </figure>
-        <figure>
-          <img src="5-Obama dress.jpg" alt="The custom-made cotton textile was used to make a dress commemorating the visit to Michelle and Barack Obama to Ghana in 2009 and includes not only photos but the flags of both countries. On loan from Northwestern University&#x27;s Melville J. Herskovits Library of African Studies.">
+          <img loading="lazy" src="5-Obama dress.jpg" alt="The custom-made cotton textile was used to make a dress commemorating the visit to Michelle and Barack Obama to Ghana in 2009 and includes not only photos but the flags of both countries. On loan from Northwestern University&#x27;s Melville J. Herskovits Library of African Studies.">
           <figcaption>The custom-made cotton textile was used to make a dress commemorating the visit to Michelle and Barack Obama to Ghana in 2009 and includes not only photos but the flags of both countries. On loan from Northwestern University's Melville J. Herskovits Library of African Studies.</figcaption>
         </figure>
         <p>The exhibition beginning in the 15th century, which is open until April 3, features portraits, printed and woven books, maps, garments and more, most from the Newberry’s own collection, and nearly all on fabric. United States presidents are hailed from a handkerchief showing images of George Washington to the dress made to commemorate the Obamas’ visit. In a conversation at the Newberry just before the opening, Karr Schmidt noted: “When art is printed on fabric what happens? It can be bigger, shinier, a whole lot of different things. Many of the printmakers were women. There are several religious images including the Shroud of Turin which have created very physical emotions in the devoted.”</p>
         <figure>
-          <img src="6- Holy Shroud.jpeg" alt="On loan from the Art Institute, an engraving from 1634 which replicates the Holy Shroud of Besançon">
+          <img loading="lazy" src="6- Holy Shroud.jpeg" alt="On loan from the Art Institute, an engraving from 1634 which replicates the Holy Shroud of Besançon">
           <figcaption>On loan from the Art Institute, an engraving from 1634 which replicates the Holy Shroud of Besançon</figcaption>
         </figure>
         <p>A French book of prayers, woven entirely from silk and showcased at the 1889 Paris World’s Fair and Chicago’s 1893 Columbian Exhibition, recalls manuscript illuminations from the fourteenth to sixteenth century. A loan from the Art Institute of Chicago, an engraving on silk from 1634, replicates the Holy Shroud of Besançon, which was said to have contacted the actual body of Christ before being proven a fake in the late eighteenth century.</p>
         <figure>
-          <img src="7-Women at table.jpg" alt="Newberry President Astrida Orle Tantillo with guests at the Newberry opening">
+          <img loading="lazy" src="7-Women at table.jpg" alt="Newberry President Astrida Orle Tantillo with guests at the Newberry opening">
           <figcaption>Newberry President Astrida Orle Tantillo with guests at the Newberry opening</figcaption>
         </figure>
         <p>Newberry President Astrida Orle Tantillo welcomed guests to the opening noting that it reflects an often-neglected field of history. She added that in April the Newberry “will soon be celebrating 140 years of being free and open to the public”.</p>
         <figure>
-          <img src="8-Couple by staircase.jpg" alt="New Newberry Board member Joe Flippin with his wife Meg">
+          <img loading="lazy" src="8-Couple by staircase.jpg" alt="New Newberry Board member Joe Flippin with his wife Meg">
           <figcaption>New Newberry Board member Joe Flippin with his wife Meg</figcaption>
         </figure>
         <p>Guests mingled during cocktails and shopped at the bookshop, surely one of our city’s cleverest destinations. Although Newberry Bookshop Manager and Buyer Jennifer Fastwolf doesn’t stock chocolate covered grasshoppers available for purchase in Oaxaca, she does have impressive articles which reflect the exhibition’s beauty including a rose-colored scarf with printed Suffragette images designed by Susan Aurinko, a tote bag featuring the Manuela Cerezo broadside and the impressive exhibition catalogue edited by Karr Schmidt.</p>
         <p>In the catalogue Karr Schmidt writes:</p>
         <p>“Printing images and texts on luxurious fabrics instead of paper once took portraits, devotional images, and other artworks to the next level, brokering powerful relationships and memorializing important events on resplendent broadsides and serviceable handkerchiefs alike. However, whether fancy or functional, these early imprints from Europe and the Americas and their modern-day equivalents remain understudied and unappreciated for their artistry and deep connections to global economies.”</p>
         <figure>
-          <img src="9-Man beside money frame.jpg" alt="Newberry Scholar in Residence and President of the Chicago Literary Club, the Rev. Dr. Roger Ferlo at the Opening Night">
+          <img loading="lazy" src="9-Man beside money frame.jpg" alt="Newberry Scholar in Residence and President of the Chicago Literary Club, the Rev. Dr. Roger Ferlo at the Opening Night">
           <figcaption>Newberry Scholar in Residence and President of the Chicago Literary Club, the Rev. Dr. Roger Ferlo at the Opening Night</figcaption>
         </figure>
         <figure>
-          <img src="10-George Washington Handkerchiefs.jpeg" alt="George Washington Handkerchiefs (The Love of Truth: Mark the Boy; The Effect of Principle: Behold the Man), 1806, Pennsylvania: Germantown Print Works, engravings (copperplate) in brown ink on glazed cotton">
+          <img loading="lazy" src="10-George Washington Handkerchiefs.jpeg" alt="George Washington Handkerchiefs (The Love of Truth: Mark the Boy; The Effect of Principle: Behold the Man), 1806, Pennsylvania: Germantown Print Works, engravings (copperplate) in brown ink on glazed cotton">
           <figcaption>George Washington Handkerchiefs (<i>The Love of Truth: Mark the Boy; The Effect of Principle: Behold the Man</i>), 1806, Pennsylvania: Germantown Print Works, engravings (copperplate) in brown ink on glazed cotton</figcaption>
         </figure>
         <p>A Getty Paper Project grant for an international workshop held in October 2024 enabled sixteen textile and print experts from around the world to gather at the Newberry and other sites in Chicago, where they discussed the past and future of these tactile treasures and expanded on the textile-print research done to date, preparing the way for the current exhibition.</p>
         <p>To learn more, visit <a href="http://newberry.org" target="_blank" rel="noopener">newberry.org</a></p>
         <figure>
-          <img src="11- Cerezo Thesis.jpeg" alt="Doctoral Thesis Print (Illustris generosus heros illustrissimus (nempe) et reverendissimus D.M. D. Fr. Ignatius de Padilla, et Estrada), 1746, Puebla, Mexico: Manuela Cerezo, cream silk satin with letterpress, stamped woodblocks, engraved coat of arms, embroidery, and metallic passementerie border">
+          <img loading="lazy" src="11- Cerezo Thesis.jpeg" alt="Doctoral Thesis Print (Illustris generosus heros illustrissimus (nempe) et reverendissimus D.M. D. Fr. Ignatius de Padilla, et Estrada), 1746, Puebla, Mexico: Manuela Cerezo, cream silk satin with letterpress, stamped woodblocks, engraved coat of arms, embroidery, and metallic passementerie border">
           <figcaption>Doctoral Thesis Print (<i>Illustris generosus heros illustrissimus (nempe) et reverendissimus D.M. D. Fr. Ignatius de Padilla, et Estrada</i>), 1746, Puebla, Mexico: Manuela Cerezo, cream silk satin with letterpress, stamped woodblocks, engraved coat of arms, embroidery, and metallic passementerie border</figcaption>
         </figure>
 

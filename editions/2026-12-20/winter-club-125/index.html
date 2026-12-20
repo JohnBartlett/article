@@ -251,6 +251,35 @@
       font-style: italic;
     }
 
+    /* photo layout: no photo taller than the screen; adjacent photos side by side */
+    .article-body figure img {
+      width: auto;
+      max-width: 100%;
+      max-height: 80vh;
+      margin: 0 auto;
+    }
+
+    .fig-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      align-items: start;
+      margin: 36px 0;
+    }
+
+    .fig-row figure {
+      margin: 0;
+    }
+
+    .article-body .fig-row figure img {
+      width: 100%;
+      max-height: none;
+    }
+
+    @media (max-width: 600px) {
+      .fig-row { grid-template-columns: 1fr; gap: 24px; }
+    }
+
     footer {
       background: #333;
       color: #fff;
@@ -335,22 +364,23 @@
 
         <p>“After 125 years, little has changed at The Winter Club. Yes, being able to order a steak sandwich may not have been envisioned by the founders, but the club remains a low-key, kid-friendly, four-acre oasis where happy memories continue to be made—and no doubt will continue to be for the next 125 years.”—David A. F. Sweet, writer, editor and producer of the recently released book <em>Celebrating 125 Years: The Winter Club.</em></p>
 
-        <figure>
-          <img src="2 Summer Camp.jpeg" alt="Whatever the season, things are always fun at The Winter Club.">
-          <figcaption>Whatever the season, things are always fun at The Winter Club.</figcaption>
-        </figure>
-
-        <figure>
-          <img src="3 Hockey Team.jpeg" alt="The author (top center) and teammates gather for the team picture of the Roadrunners at The Winter Club circa 1970.">
-          <figcaption>The author (top center) and teammates gather for the team picture of the Roadrunners at The Winter Club circa 1970.</figcaption>
-        </figure>
+        <div class="fig-row">
+          <figure>
+            <img loading="lazy" src="2 Summer Camp.jpeg" alt="Whatever the season, things are always fun at The Winter Club.">
+            <figcaption>Whatever the season, things are always fun at The Winter Club.</figcaption>
+          </figure>
+          <figure>
+            <img loading="lazy" src="3 Hockey Team.jpeg" alt="The author (top center) and teammates gather for the team picture of the Roadrunners at The Winter Club circa 1970.">
+            <figcaption>The author (top center) and teammates gather for the team picture of the Roadrunners at The Winter Club circa 1970.</figcaption>
+          </figure>
+        </div>
 
         <p>As a kid, David Sweet learned sports and how they can shape your life at The Winter Club in Lake Forest, and now he says thank you with a spirited history.</p>
 
         <p>“I played baseball, Nerf football and hockey there and ran around for hours with my friends. My sister Sandy was a counselor there, and my brother Kirk was on the club’s 1968 hockey team that won the state championship,” he said.</p>
 
         <figure>
-          <img src="4 Blackhawks.jpeg" alt="Blackhawks Canadian star Pierre Pilote with some Winter Club team players.">
+          <img loading="lazy" src="4 Blackhawks.jpeg" alt="Blackhawks Canadian star Pierre Pilote with some Winter Club team players.">
           <figcaption>Blackhawks Canadian star Pierre Pilote with some Winter Club team players.</figcaption>
         </figure>
 
@@ -359,7 +389,7 @@
         <p>In writing the tribute, he talked with more than 30 Winter Club alumni from their 20s to their 80s, some who swapped stories of hours of hockey games, squash lessons or swimming for hours all without being chastised or corrected by adults.</p>
 
         <figure>
-          <img src="5 Clubhouse.jpeg" alt="The first clubhouse cost $8,000 and was erected in 1903 before the playing fields. Bowling was the first sport offered indoors.">
+          <img loading="lazy" src="5 Clubhouse.jpeg" alt="The first clubhouse cost $8,000 and was erected in 1903 before the playing fields. Bowling was the first sport offered indoors.">
           <figcaption>The first clubhouse cost $8,000 and was erected in 1903 before the playing fields. Bowling was the first sport offered indoors.</figcaption>
         </figure>
 
@@ -368,19 +398,19 @@
         <p>Frederick C. Aldrich suggested a club for winter athletics in the center of the village “because Onwentsia was too far away to be of access during the snowy season.” Membership would be limited to 100.</p>
 
         <figure>
-          <img src="6 Toboggan.jpeg" alt="Drawing of tobogganers climbing the slide at The Winter Club, signed Vic Turner">
+          <img loading="lazy" src="6 Toboggan.jpeg" alt="Drawing of tobogganers climbing the slide at The Winter Club, signed Vic Turner">
         </figure>
 
         <p>The Sheridan Road location was an immediate hit and skating, the new fad of curling and even tobogganing over Sheridan Road was offered, with the <em>Chicago Tribune</em> reporting that it was “both a joy and a terror for those young and old as they were dumped on the other side of Sheridan Road after a wild ride.”</p>
 
         <figure>
-          <img src="7 Run.jpeg" alt="A small boy in the snow before the toboggan slide">
+          <img loading="lazy" src="7 Run.jpeg" alt="A small boy in the snow before the toboggan slide">
         </figure>
 
         <p>A costumed Winter Carnival was inaugurated in 1902, a tradition to this day. The Winter Club’s pre-school flourishes after 100 years, still with the special gift of skating lessons as part of the curriculum. Many other traditions survive such as the “Big Splash” when middle-aged adults jump off the high dive and pull their legs into cannonball position as the kids’ cheer.</p>
 
         <figure>
-          <img src="8 Big Splash.jpeg" alt="The “Big Splash” is still a Winter Club tradition.">
+          <img loading="lazy" src="8 Big Splash.jpeg" alt="The “Big Splash” is still a Winter Club tradition.">
           <figcaption>The “Big Splash” is still a Winter Club tradition.</figcaption>
         </figure>
 
