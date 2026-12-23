@@ -2679,7 +2679,7 @@ Texts: could not read chat.db this session (Full Disk Access denied to this term
 
 ### Check — 2026-12-23 17:28 ET (John: "check"; branch dev2; cutoff epoch 1797800404 / this check's start epoch 1798064939)
 - Sources searched: Tier 1 addresses, Tier 2 keywords, reader forms, Judy to/cc, from:me; Gmail searched `after:2026/12/20` and filtered by internalDate ≥ cutoff
-- Found: 12 Tier 1 emails, 2 writer applications, 22 reader forms, 0 unknown writers (Tier 2: one Italian newsletter, not CCM); none already logged
+- Found: 12 Tier 1 emails, 2 writer applications, 23 reader forms, 0 unknown writers (Tier 2: one Italian newsletter, not CCM); none already logged
 - Texts: chat.db read. Judy: meeting today 4:30 PM at the Viceroy, confirmed by John (#949). Sig: one personal family text, not magazine. Calls/voicemail: asked John
 - Result: 14 rows (#937–#950)
 
@@ -2696,4 +2696,4 @@ Texts: could not read chat.db this session (Full Disk Access denied to this term
 | 947 | Dec 23, 2:28 PM (`1a2a460c9f19d136`) | Sig, to Judy + John | Blast text: Margaret Honda's "Double Feature with Short Subject (2023,)" at the Modern Wing, Art Institute of Chicago. | ⏳ Dec 27 Blast |
 | 948 | Dec 23, 2:34 PM (`1a2a4665a5b31206`) | Sig, to Judy + John | Blast image `IMG_0587.jpeg`, credit: Margaret Honda / Installation View / "Double Feature with Short Subject (2023,)" Griffin Court, Modern Wing, Courtesy the Art Institute of Chicago. | ⏳ Dec 27 Blast |
 | 949 | Dec 23, 6:10 AM – 4:57 PM (texts) | Judy ↔ John | Meeting today at the Viceroy; John chose 4:30 PM, Judy confirmed. | ✅ |
-| 950 | Dec 20, 6:43 PM – Dec 23, 3:01 PM (22 forms) | Reader forms | 13 Yes votes: Bob Glaze 4, Todd Schwebel 3, Haggis 2, Newberry 1, Winter Club 1, Golden Angel 1, Joffrey 1; Edward Hall (Nov 29) 1. No No votes. 6 comments with text: Todd "Beautiful photos! I'm in the Christmas spirit just looking at them!" (signed with an email) and "'Loved the pictures."; Haggis "Wonderfully written and very informative!"; Bob Glaze "Excellent!", "So interesting and so many unique ideas!", "Great suggestions!". 3 empty comments. | ➡️ reader tally on the editors branch |
+| 950 | Dec 20, 6:43 PM – Dec 23, 3:01 PM (23 forms) | Reader forms | 14 Yes votes: Bob Glaze 4, Todd Schwebel 3, Haggis 2, Newberry 1, Winter Club 1, Golden Angel 1, Joffrey 1; Edward Hall (Nov 29) 1. No No votes. 6 comments with text: Todd "Beautiful photos! I'm in the Christmas spirit just looking at them!" (signed with an email) and "'Loved the pictures."; Haggis "Wonderfully written and very informative!"; Bob Glaze "Excellent!", "So interesting and so many unique ideas!", "Great suggestions!". 3 empty comments. | ➡️ reader tally on the editors branch |
