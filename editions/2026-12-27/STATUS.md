@@ -2,7 +2,7 @@
 
 _Updated: 2026-12-24_
 
-Skeleton built Dec 24: 9 stubs, nav chain wired, DateBook and Astrochart copied from Dec 20. Five pieces are already in hand (Francesco, Scott, Ethan, Jean, Jack LeJeune); none built yet.
+Skeleton built Dec 24. Built Dec 24 and source-audited: Francesco, Scott, Jean, Home Alone (Ready); Ethan's text (photos not placed). Waiting: Susan Aurinko, Sig, Nourishment Projects, Best Books.
 
 ## Judy's official lineup (`1a295a6f3476ab70`, received 2026-12-20; Home Alone added `1a2a7c856cb872a7`, 2026-12-24)
 
@@ -41,6 +41,8 @@ Nav chain order (hero → last):
 
 ## Blockers
 
+- **Scott's Yerkes date line is wrong** (copied from Nov 1) — Judy/Scott to confirm the correct line before publishing.
+- **Ethan Cotton photos** — which of 15, order, captions: John's call or ask Ethan.
 - **Home Alone position** — Judy gave no slot; placed last (9). Confirm with Judy.
 - **Astrochart January** — December page covers through Jan 3; email Victoria Martin for the January forecast before the Jan 3 edition.
 
@@ -48,15 +50,15 @@ Nav chain order (hero → last):
 
 | Slug | Title | Author | HTML | Photos | Notes |
 |------|-------|--------|------|--------|-------|
-| francesco-new-years-eve-tangier | New Year's Eve in Tangier | Francesco Bianchini | Placeholder | — | In hand: docx + 6 photos (#868); photo 5 credit "Photograph by Ana Lui" |
+| francesco-new-years-eve-tangier | New Year's Eve in Tangier | Francesco Bianchini | ✓ Built Dec 24 | 6 figures | Hero photo 1; homepage card photo 3; captions verbatim, photo 5 credit kept; placement by subject (no source order). Typos for Judy: "Dadreb" (Dradeb?), "Marshem" (Marshan?); chorba called Algerian |
 | susan-aurinko-florida | Florida travel | Susan Aurinko | Placeholder | — | Awaiting Emma |
 | sig-margaret-honda | Margaret Honda | Sigalit Zetouni | Placeholder | — | Due Dec 25 night |
-| this-day-in-history | This Date in History | Scott Holleran | Placeholder | — | In hand: docx + 3 photos (#938) |
+| this-day-in-history | This Date in History | Scott Holleran | ✓ Built Dec 24 | 3 figures | **Yerkes date line reads "Born on November 15, 1874 in Iowa" (copied from Nov 1's Merriam); his text says born June 25, 1837, Philadelphia, died Dec 29, 1905. Must fix before publish.** ~11 minor typos (includes/include, seeking find, an ruthless, Larabee, Skinner vs Sawyer). Photos small (1009/408/320 px) |
 | nourishment-projects | The Nourishment Projects NFP | Judy Carmack Bross | Placeholder | — | Awaiting Emma's layout; cover = image 2 (#942) |
-| ethan-cotton-landscapes | Landscape photography | Ethan Cotton | Placeholder | — | In hand: PDF + Drive folder (#904) |
-| jean-colonomos-poems | Two poems | Jean Colonomos | Placeholder | — | In hand (#935); cover `IMG_2856.jpeg` |
+| ethan-cotton-landscapes | Beyond the Postcard: Landscape Photography with Depth and Emotion | Ethan Cotton | Text built Dec 24 | 0 of 15 placed | 15 Drive photos processed in folder (2 HEIC converted to .jpg); no placement or captions in source; 5 are ~1,200 px. Card: Ronda Spain.jpg. Typo: "travler" |
+| jean-colonomos-poems | Ringing out 2026, with wisdom from our poet Jean Colonomos | Jean Colonomos | ✓ Built Dec 24 | cover | Both poems verbatim (8 items; 15 lines/5 stanzas); cover IMG_2856.jpeg saved upright, caption "By Suzette Bulley". Item 8 lacks a period |
 | best-books-2026 | Best Books of 2026 | Judy Carmack Bross | Placeholder | — | Maybe |
-| lejeune-home-alone | Home Alone review | Jackson LeJeune | Placeholder | — | In hand: PDF + 4 images (#951) |
+| lejeune-home-alone | Home Alone – A Comfortable Chicago Christmas Classic | Jackson LeJeune | ✓ Built Dec 24 | hero + 3 figures | Email and PDF match; captions verbatim. Typos for Judy: Feburary, buffonish, "planning always", "choir and Kevin", "just as brash", "may have well"; closing heading repeats "Summary" |
 | datebook | DateBook | Annie Delfosse | Copied | — | From Dec 20 |
 | daily-star-december | Astrochart | Victoria Martin | Copied | — | Dec 20–26 removed; runs to Jan 3 |
 
