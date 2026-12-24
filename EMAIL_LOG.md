@@ -2697,3 +2697,15 @@ Texts: could not read chat.db this session (Full Disk Access denied to this term
 | 948 | Dec 23, 2:34 PM (`1a2a4665a5b31206`) | Sig, to Judy + John | Blast image `IMG_0587.jpeg`, credit: Margaret Honda / Installation View / "Double Feature with Short Subject (2023,)" Griffin Court, Modern Wing, Courtesy the Art Institute of Chicago. | ⏳ Dec 27 Blast |
 | 949 | Dec 23, 6:10 AM – 4:57 PM (texts) | Judy ↔ John | Meeting today at the Viceroy; John chose 4:30 PM, Judy confirmed. | ✅ |
 | 950 | Dec 20, 6:43 PM – Dec 23, 3:01 PM (23 forms) | Reader forms | 14 Yes votes: Bob Glaze 4, Todd Schwebel 3, Haggis 2, Newberry 1, Winter Club 1, Golden Angel 1, Joffrey 1; Edward Hall (Nov 29) 1. No No votes. 6 comments with text: Todd "Beautiful photos! I'm in the Christmas spirit just looking at them!" (signed with an email) and "'Loved the pictures."; Haggis "Wonderfully written and very informative!"; Bob Glaze "Excellent!", "So interesting and so many unique ideas!", "Great suggestions!". 3 empty comments. | ➡️ reader tally on the editors branch |
+
+### Check — 2026-12-24 13:18 ET (John: "check"; branch dev2; cutoff epoch 1798064939 / this check's start epoch 1798136304)
+- Sources searched: Tier 1 addresses, Tier 2 keywords, reader forms, Judy to/cc, from:me; Gmail searched `after:2026/12/23` and filtered by internalDate ≥ cutoff
+- Found: 2 Tier 1 emails, 1 writer application, 2 reader forms, 0 unknown writers; none already logged
+- Texts: chat.db read. Judy: thanks for the meeting, likes the Monday-morning idea (#955); dropped off an envelope at the desk today, John thanked her. Sig: none. Calls/voicemail: ask John
+- Result: 5 rows (#951–#955)
+
+| 951 | Dec 24, 6:20 AM (`1a2a7c856cb872a7`) | Judy (fwd Jackson LeJeune, Dec 23) | **Run on Dec 27.** Jack's "Home Alone – A Comfortable Chicago Christmas Classic" review: PDF `CC Home Alone Review.pdf`, 4 named images (`CC Home Alone Title Image.jpeg`, `CC Home Alone Reunion.png`, `CC Home Alone Confrontation.png`, `CC Home Alone Party.png`) plus 4 inline `image.png` copies, and the text in the email body with captions. Judy also: "Haven't seen Fabrizio's and we can probably wait." | ⏳ Dec 27 |
+| 952 | Dec 24, 2:46 AM (`1a2a703ddd557505`) | Annie, to Judy, cc John | Thanks Judy for her holiday gift; lunch in the new year. No request. | ✅ FYI |
+| 953 | Dec 24, 11:20 AM (`1a2a8da54e6ba56c`) | Writer application (cc Judy) | Christopher M. Ahmad, Chicago medical student: proposes a profile/interview or contributed piece, "Five Degrees and an Open Table: Bringing the Spirit of Damascus to Chicago" (Syrian-American hospitality, his Zaytun Collective, a North Shore "Old Damascus" wedding home); cites Judy's Charlevoix hospitality book. | ⏳ John/Judy |
+| 954 | Dec 23, 8:39 – 8:44 PM (2 forms) | Reader forms | Newberry: 1 Yes vote; 1 comment: "I'm so happy to be able to see these precious Exhibits from a distant country." (no email) | ⏳ editors branch |
+| 955 | Dec 23, 7:38 PM – Dec 24, 11:38 AM (texts) | Judy ↔ John | "Loved seeing you … Like the idea of the Monday morning so much!"; envelope dropped off at the desk. | ✅ FYI |
