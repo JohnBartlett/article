@@ -118,5 +118,5 @@ Happy New Year from all of us at Classic Chicago. We'll see you next Sunday.
 - Before publishing, check:
   - Whether Joe Daddezio and Victoria Martin are comfortable being named.
   - The Megan line, given her health; it is kept to her role only.
-  - The Sig paragraph's "teasers for our Sunday email" line. It comes from the CLAUDE.md note that she writes Blast teasers; confirm that the "Blast" is the Sunday email.
+  - (Confirmed by John, Dec 25: the "Blast" is the Sunday email, so Sig's teaser line stands.)
   - Lines written from general knowledge rather than the record: Suzette "has helped ever since", Ana's "grace and good humor", Emma "often on a Saturday".
