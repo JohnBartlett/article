@@ -43,7 +43,7 @@ When we started over in February, the goal was simple: put out a complete magazi
 
 ## Thank you
 
-First, to our writers. You send us your words and trust us with them. Every week you remind me how much of Chicago's life happens in places a daily paper never gets to.
+First, to our writers, from those who have been with us since the beginning to newer voices like Fabrizio E. Paco. You send us your words and trust us with them. Every week you remind me how much of Chicago's life happens in places a daily paper never gets to.
 
 To our photographers, who make this a magazine worth looking at. That includes Todd Schwebel, Ethan Cotton, Nick Wilder and John Makowski, and every writer who sent photos with a story. A few of you sent forty photos for a single piece; every one of them was looked at.
 
@@ -57,7 +57,7 @@ But my deepest thanks this year go to the people whose names rarely appear in a 
 
 **Emma Muhleman** is a UIC student and our intern. She is also, quietly, our production assistant. When a writer's text and photos need gathering, sorting and sending on, it's usually Emma who does it, often on a Saturday, and always with care.
 
-**Jen Huang, Drake Boehm and Fabrizio E. Paco**, our interns, brought new energy and new stories. They also reminded the rest of us why we started.
+**Jen Huang and Drake Boehm**, our interns, brought new energy and new stories. They also reminded the rest of us why we started.
 
 **Victoria Martin** sends the Astrochart month after month. **Joe Daddezio** gets the Sunday email out to our readers every week. **Suzette Bross Bulley** sent the text that started it all and has helped ever since.
 
@@ -90,4 +90,5 @@ Happy New Year from all of us at Classic Chicago. We'll see you next Sunday.
 - Origin: Network Solutions took down the WordPress site in late January; Suzette texted on Jan 30; the new site went live Feb 6; the first edition was Feb 8.
 - Before publishing, check:
   - Whether Joe Daddezio and Victoria Martin are comfortable being named.
-  - The Megan line, given her health; it is kept to her role only.
+  - Fabrizio is thanked as a writer, not an intern (John, Dec 25).
+- The Megan line, given her health; it is kept to her role only.
