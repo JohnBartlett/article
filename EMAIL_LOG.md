@@ -2711,3 +2711,14 @@ Texts: could not read chat.db this session (Full Disk Access denied to this term
 | 955 | Dec 23, 7:38 PM – Dec 24, 11:38 AM (texts) | Judy ↔ John | "Loved seeing you … Like the idea of the Monday morning so much!"; envelope dropped off at the desk. | ✅ FYI |
 | 956 | Dec 24 (`1a2a94d5b78633cf`, SENT via gmail_api.py; John: "send it") | John → Judy, cc Sig | "Classic Chicago: December 27 Edition Structure Ready": 9-piece order with Home Alone added, dev2 link. Asks: Home Alone position (placed last)? Bio for Ethan Cotton, or ask him? | ⏳ awaiting Judy |
 | 957 | Dec 24 (`1a2a955c7f1bdc18`, SENT; John: "send it") | John → Judy, cc Sig | "December 27: typos to fix": 26 numbered items across Scott (Yerkes date line copied from Nov 1, plus 13 others), Francesco (Dadreb, Marshem, chorba), Jack LeJeune (6 + repeated "Summary" heading), Ethan ("travler"), Jean (item 8 period, leave). Asks: fix as suggested? | ⏳ awaiting Judy |
+
+### Check — 2026-12-24 19:26 ET (John: "check"; branch dev2; cutoff epoch 1798136304 / this check's start epoch 1798158385)
+- Sources searched: Tier 1 addresses, Tier 2 keywords, reader forms, Judy to/cc, from:me; Gmail searched `after:2026/12/24` and filtered by internalDate ≥ cutoff
+- Found: 3 Tier 1 emails (all Judy), 0 reader forms, 0 unknown writers; none already logged
+- Texts: chat.db read. Judy: none. Sig: a "Merry Christmas" card image and two "Loved" reactions (#961). Calls/voicemail: ask John
+- Result: 4 rows (#958–#961)
+
+| 958 | Dec 24, 3:25 PM (`1a2a9844549d848e`) | Judy, to Ana, cc John | Russell Kelley's Letter from Paris: saving it for **Jan 3** (matches STATUS). She will rewrite the opening paragraphs about the Alliance Française lecture sign-up so it reads less like an advertisement, and send that section to John "today or tomorrow." | ⏳ Jan 3, await Judy's revised opening |
+| 959 | Dec 24, 3:44 PM (`1a2a995e7441c6c3`) | Judy, to Lauren DeMaria (Curich Weiss PR; daughter of former writer Theresa DeMaria), cc John, Annie | McGregor, Iowa feature (NYE riverfront drone show, ice rink): Lauren offered to write it with images "on Monday"; Judy asks for it by tomorrow (Dec 25) to fit Dec 27, otherwise Jan 3. Suggests Annie may put the events in the DateBook. Attachment: 1 inline png (Lauren's promo image). Not in the Dec 27 skeleton. | ⏳ Dec 27 if it arrives, else Jan 3 |
+| 960 | Dec 24, 3:54 PM (`1a2a99ed4b13982f`) | Judy (fwd #953 Christopher Ahmad application) | "Let me know what you think about the three requests (that seem not to be AI), I will be happy to do them. What about the below? No hurry." Three requests = #941 David Pierce, #945 LaKeisha Walker, #953 Christopher Ahmad (reading). | ⏳ John's view |
+| 961 | Dec 24, 5:01 – 5:09 PM (texts) | Sig | Christmas card image; "Loved" two Merry Christmas messages. No request. | ✅ FYI |
