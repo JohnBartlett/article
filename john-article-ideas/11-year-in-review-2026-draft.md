@@ -8,13 +8,13 @@
 
 ---
 
-At the end of January, Classic Chicago went dark. The company that hosted our old website took it down, and the magazine Judy Carmack Bross and Megan McKinney had built since 2014 suddenly had nowhere to live. On January 30, Suzette Bross Bulley sent me a text asking whether anything could be done. Six days later a new site was up, and on Sunday, February 8, we published our first edition.
+At the end of January, Classic Chicago went dark. The company that hosted our website suffered a catastrophic loss of its hardware, and thousands of its clients lost their websites. Classic Chicago was one of them, and the magazine Judy Carmack Bross and Megan McKinney had built since 2014 suddenly had nowhere to live. On January 30, Suzette Bross Bulley sent me a text asking whether anything could be done. Six days later, a website with content and a look and feel that called back to the original was up and running, and on Sunday, February 8, it published our first Sunday edition.
 
-That was forty-six Sundays ago. This week's edition is our forty-seventh and the last of 2026, and we haven't missed a single Sunday along the way. Before we turn the page, I want to look back at what this small magazine did this year, and thank the people who did it.
+That was forty-six Sundays ago. This week's edition is our forty-seventh and the last of 2026, and we haven't missed a single Sunday along the way. Before we turn this electronic page, I want to look back at what this small magazine did this year, and thank the people who did it.
 
 ## The year in numbers
 
-- **46 Sunday editions** from February 8 to December 20, one every week, with the 47th this morning.
+- **46 Sunday editions** from February 8 to December 20, published every Saturday night for delivery to each one of your devices Sunday morning. The 47th arrived this morning.
 - **More than 350 articles.**
 - **More than 3,500 photographs.**
 - **Well over a quarter of a million words.**
@@ -43,7 +43,7 @@ One writer published more than anyone else this year, and I'll come back to her 
 
 When we started over in February, the goal was simple: put out a complete magazine every Sunday morning, on time, and get every name, caption and photo credit right. Along the way, the magazine grew.
 
-- You can now vote on every article and leave a comment, and the writers see what you say.
+- You can now vote on every article and leave a comment, and the editors read every one.
 - The DateBook, Annie Delfosse's weekly calendar of things worth doing in Chicago, comes out every week. So does Victoria Martin's Astrochart.
 - In June we added the Editors' Page, and in July the subscribe form went live.
 - Week after week, our columnists came back. Besides the writers above, there was Russell Kelley's Letter from Paris, Bob Glaze's road trips, Susan Aurinko's My Silk Roads, Jill Lowe and Philip Vidal's About the Town.
