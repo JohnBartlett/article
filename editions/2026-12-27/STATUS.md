@@ -2,7 +2,7 @@
 
 _Updated: 2026-12-25_
 
-Skeleton built Dec 24. Built Dec 24 and source-audited: Francesco, Scott, Jean, Home Alone (Ready); Ethan's text (photos not placed). Dec 25: Ethan's 15 photos placed (captions = his filenames). John's year-in-review added as a homepage banner article, first in the nav chain (John, Dec 25); its bracketed editor notes (Why it matters, Chicago turn, Judy's last word) must be filled or removed before /stage. Waiting: Susan Aurinko, Sig, Nourishment Projects, Best Books.
+Skeleton built Dec 24. Built Dec 24 and source-audited: Francesco, Scott, Jean, Home Alone (Ready); Ethan's text (photos not placed). Dec 25: Ethan's 15 photos placed (captions = his filenames). John's year-in-review added as a homepage banner article, first in the nav chain (John, Dec 25); its three gaps drafted in John's voice Dec 25, awaiting his read. Waiting: Susan Aurinko, Sig, Nourishment Projects, Best Books.
 
 ## Judy's official lineup (`1a295a6f3476ab70`, received 2026-12-20; Home Alone added `1a2a7c856cb872a7`, 2026-12-24)
 

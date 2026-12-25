@@ -52,7 +52,7 @@ When we started over in February, the goal was simple: put out a complete magazi
 
 ## Why it matters
 
-[One paragraph in your own words. Suggested direction: Chicago has always had small publications run by people who love the city. They write about its gardens and galas, its history and its restaurants, because nobody else will tell those stories with the same care. Classic Chicago is one of them, and this year proved it can keep going.]
+A magazine like this one doesn't run on a big newsroom or a big budget. It runs on people who care enough to get it right: a writer who double-checks the spelling of a gala chair's name, an assistant who sorts forty photos on a Saturday night, an editor who reads every page before it goes out. Chicago has always had publications like that, small ones run by people who love the city, writing about its gardens and galas, its history and its restaurants. Nobody else is going to tell those stories with the same care. This year proved that Classic Chicago can keep telling them, every single Sunday.
 
 ## Thank you
 
@@ -82,7 +82,7 @@ Sigalit Zetouni, our Arts Editor, deserves a thank-you of her own. Sig brings th
 
 ## The Chicago turn
 
-[Optional: tie the year to the city. For example: this was the year Chicago marked America's 250th and Route 66 turned 100, and the Newberry, the Driehaus and the Joffrey all gave us stories. A city this rich in stories deserves a magazine that tells them every Sunday.]
+It helps that Chicago never runs out of stories. This was the year the nation turned 250, and Chicagoans celebrated from the Newberry to Peoria to Versailles. Route 66, which starts right here in Chicago, turned 100. The Driehaus filled its rooms with Tiffany, the Joffrey brought the World's Fair of 1893 back to the Nutcracker, and the Newberry hid grasshoppers in its exhibition for our readers to find. A city with this many stories deserves a magazine that tells them every Sunday.
 
 ## Judy
 
@@ -92,7 +92,7 @@ This year Judy wrote 103 articles for Classic Chicago, more than two every Sunda
 
 There would be no Classic Chicago without her. Thank you, Judy.
 
-[Last word: a sentence or two from Judy on what 2026 meant, or what she hopes for in 2027. Ask her for it, or close with your own line.]
+Next Sunday brings our forty-eighth edition and the first of 2027. Somewhere a writer is already sorting photos, Judy is already planning the lineup, and I'm already looking forward to seeing what they send. Thank you for reading.
 
 Happy New Year from all of us at Classic Chicago. We'll see you next Sunday.
 
@@ -119,4 +119,5 @@ Happy New Year from all of us at Classic Chicago. We'll see you next Sunday.
   - Whether Joe Daddezio and Victoria Martin are comfortable being named.
   - The Megan line, given her health; it is kept to her role only.
   - (Confirmed by John, Dec 25: the "Blast" is the Sunday email, so Sig's teaser line stands.)
+  - The three gaps (Why it matters, The Chicago turn, closing paragraph) were drafted in John's voice on Dec 25. The close is John's own line; a quote from Judy could replace it.
   - Lines written from general knowledge rather than the record: Suzette "has helped ever since", Ana's "grace and good humor", Emma "often on a Saturday".
