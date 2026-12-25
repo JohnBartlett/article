@@ -20,11 +20,24 @@ That was forty-six Sundays ago. This week's edition is our forty-seventh and the
 - **Well over a quarter of a million words.**
 - **More than 50 writers, photographers and editors**, from Chicago, the North Shore, Paris, Antibes, Tangier, Murray Bay and points in between.
 - **More than 112,000 pages read by about 43,000 readers.**
-- **Judy Carmack Bross wrote more than 100 of those articles herself.** That's more than two a week, on top of choosing and editing everything else.
 
 Our most-read article of the year was "A Blakely Fourth." Close behind it were "The Promise of Liberty: Peoria's Gift to the 250th Celebration" and "Dr. Rebecca Tilles: A European Soul, Born in Chicago." The piece that got you talking most was "R.S.V.P. to Enchantment," with eleven comments. Thank you for every vote and every comment; we read them all.
 
 [Photo: a collage of six or eight homepage cards from across the year.]
+
+## Our most prolific writers
+
+One writer published more than anyone else this year, and I'll come back to her at the end. Behind her, five writers each gave us more than a dozen stories.
+
+**David A. F. Sweet: 29 articles.** David's Unsung Gems column finds the North Shore people and places that rarely make the news: a Winnetka backgammon club, the renovation of the classic Lake Forest High School building, the Mothers Trust, and authors from Ragdale and Winnetka. His Sporting Life pieces ranged from the Kentucky Derby and Olympia, the birthplace of the Olympics, to Deerpath Golf Course at 100 and a scholarship fund that lifts teenage caddies. His "Game-Changers," about a North Shore high school's impact on the world of sports, was one of our ten most-read articles of the year.
+
+**Sigalit Zetouni: 19 articles.** Sig takes our readers inside the world's museums and galleries: textiles at The Met, the Fondazione Prada in Milan, the art in the Sky Room at the Obama Presidential Center, and Chicago's own artists and shows. There's more about Sig below.
+
+**Scott Holleran: 16 articles, and a 17th this week.** Scott brings us Chicago's past and his own fiction. He writes the This Date in History series and "Ernest Hemingway in Chicago," and short stories such as "Honey Child" and "The Reading Room." He interviewed Judith Guest about *Ordinary People* and Jonathan Hoenig about investing. He also wrote "Song for Kathy," his tribute to a Chicago teacher.
+
+**Francesco Bianchini: 15 articles, counting this week's.** Francesco took us from the Guardian of San Pietro and a first Guinness on Inis Mór to Madeira, Iguazú and, this week, New Year's Eve in Tangier. Along the way he fed us well: an omelette and a glass of wine, a Romanian ciorba, dinner under a Tiepolo sky, a soup in winter. Few writers have taken our readers farther.
+
+**Elizabeth Dunlop Richter: 13 articles.** Libbet's travel writing ranged from Detroit and the Olympic Peninsula to Kanuga and a getaway north of the border. Her "A Blakely Fourth" was our most-read article of the year, and "The 60th Reunion Is Worth Celebrating!" was among the most commented. Closer to home she covered TimeLine Theatre, Dumpling Fest, the National Museum of Mexican Art and the Chicago History Museum's Michael Anderson. Last week, she took us dancing at the Feast of the Haggis.
 
 ## What we built
 
@@ -33,8 +46,7 @@ When we started over in February, the goal was simple: put out a complete magazi
 - You can now vote on every article and leave a comment, and the writers see what you say.
 - The DateBook, Annie Delfosse's weekly calendar of things worth doing in Chicago, comes out every week. So does Victoria Martin's Astrochart.
 - In June we added the Editors' Page, and in July the subscribe form went live.
-- Francesco Bianchini sent us fifteen stories this year, from the Guardian of San Pietro and a first Guinness on Inis Mór to Madeira, Iguazú and, this week, New Year's Eve in Tangier. Few writers have taken our readers farther, or fed them better along the way.
-- Some writers stayed with us all year. Russell Kelley's Letter from Paris, David A. F. Sweet's Unsung Gems, Bob Glaze's road trips, Susan Aurinko's My Silk Roads and Sigalit Zetouni's arts coverage came back week after week. So did Scott Holleran's history and Philip Vidal's About the Town.
+- Week after week, our columnists came back. Besides the writers above, there was Russell Kelley's Letter from Paris, Bob Glaze's road trips, Susan Aurinko's My Silk Roads, Jill Lowe and Philip Vidal's About the Town.
 - America's 250th anniversary ran through the whole year, from Peoria to Versailles.
 - New voices kept arriving right up to December. Todd Schwebel sent his first photo essay this month, and Ethan Cotton's landscape photography makes its debut this week.
 
@@ -62,19 +74,25 @@ But my deepest thanks this year go to the people whose names rarely appear in a 
 
 **Victoria Martin** sends the Astrochart month after month. **Joe Daddezio** gets the Sunday email out to our readers every week. **Suzette Bross Bulley** sent the text that started it all and has helped ever since.
 
-**Sigalit Zetouni**, our Arts Editor, writes, edits and catches what the rest of us miss.
-
 **Megan McKinney** co-founded this magazine. Everything we published this year stands on what she built.
 
-And **Judy Carmack Bross**, our Editor-in-Chief: you choose every story, answer every writer and still find time to write more than two articles a week. There would be no Classic Chicago without you.
+## A special thanks to Sig
+
+Sigalit Zetouni, our Arts Editor, deserves a thank-you of her own. Sig brings the art world to Classic Chicago. She writes like someone who has stood in front of the work. She tells you what is on the walls, and then why it matters and why Chicago belongs in that conversation. She covers the great museums of New York and Milan with the same care as a new show down the street. She writes the teasers for our Sunday email. And she reads every page closely enough to catch the comma the rest of us missed. When a question comes up about an artist, a gallery or a show, Sig is the one we ask. This magazine is richer, and more serious about the arts, because of her.
 
 ## The Chicago turn
 
-[Optional: tie the year to the city. Suggestion: this was the year Chicago marked America's 250th, Route 66 turned 100 and the Newberry, the Driehaus and the Joffrey all gave us stories. A city this rich in stories deserves a magazine that tells them every Sunday.]
+[Optional: tie the year to the city. For example: this was the year Chicago marked America's 250th and Route 66 turned 100, and the Newberry, the Driehaus and the Joffrey all gave us stories. A city this rich in stories deserves a magazine that tells them every Sunday.]
 
-## Last word
+## Judy
 
-[Give Judy the last word: a sentence or two from her on what 2026 meant, or what she hopes for in 2027. Ask her for it, or close with your own line.]
+And finally, Judy Carmack Bross, our Editor-in-Chief and founder.
+
+This year Judy wrote 103 articles for Classic Chicago, more than two every Sunday. She covered the galas that keep this city's hospitals, museums and charities going, from the Rush Woman's Board to the Breakthrough Ball. She covered openings at the Driehaus, the Newberry and the Smart. She interviewed authors such as Neil Harris and Dominic Pacyga, and she traveled to Banff, St. Louis and Murray Bay. She did all of it while choosing every story we ran, answering every writer and reading every page before it went out.
+
+There would be no Classic Chicago without her. Thank you, Judy.
+
+[Last word: a sentence or two from Judy on what 2026 meant, or what she hopes for in 2027. Ask her for it, or close with your own line.]
 
 Happy New Year from all of us at Classic Chicago. We'll see you next Sunday.
 
@@ -85,10 +103,20 @@ Happy New Year from all of us at Classic Chicago. We'll see you next Sunday.
 - Editions and articles: counted from the `master` branch, 2026-02-08 to 2026-12-20. 352 articles linked from their edition pages; 46 editions, one every Sunday.
 - Photographs: 3,607 image files in published article folders, excluding thumbnails and placeholders. That count may include a few cover copies, so the draft says "more than 3,500".
 - Words: about 296,000 counted in articles that use the current page layout. Older layouts weren't counted, so the real total is higher; the draft says "well over a quarter of a million".
-- Bylines (recounted Dec 25 from each article's byline line, all page layouts), through Dec 20: Judy 103 (incl. one "Judy Bross"), David A. F. Sweet 29, Sigalit Zetouni 19, Scott Holleran 16, Francesco Bianchini 14 (15 with Dec 27 Tangier), Elizabeth Dunlop Richter 13. Francesco's 14: Mar 1 Missing Caramel, Mar 15 San Pietro, Apr 12 Shape of Bread, Apr 26 Madeira, May 10 Inis Mór, May 31 Omelette, Jun 21 Ciorba, Jul 5 Tiepolo Sky, Jul 26 Heatstroke soup, Sep 6 Chopsticks, Oct 4 Philosophenweg, Oct 25 Chez Baillagou, Nov 15 Iguazu (Осторожно), Dec 13 A Soup in Winter. Contributors: 46 people on the About page's Our Writers grid, plus the team and interns.
+- Bylines (recounted Dec 25 from each article's byline line, all page layouts), through Dec 20:
+  - Judy: 103, all distinct 2026 pieces, Lincoln Park (Feb 8) through three on Dec 20; one is bylined "Judy Bross". Dec 27's Nourishment Projects and Best Books would add more if they run.
+  - David A. F. Sweet: 29. The two "Ragdale Author" pieces (Apr 5 Jessamine Chan, Apr 26 Christina Clancy) are different articles.
+  - Sigalit Zetouni: 19.
+  - Scott Holleran: 16, or 17 with Dec 27's This Date in History.
+  - Francesco Bianchini: 14, or 15 with Dec 27 Tangier. The 14: Missing Caramel (Mar 1), San Pietro (Mar 15), Shape of Bread (Apr 12), Madeira (Apr 26), Inis Mór (May 10), Omelette (May 31), Ciorba (Jun 21), Tiepolo Sky (Jul 5), Heatstroke soup (Jul 26), Chopsticks (Sep 6), Philosophenweg (Oct 4), Chez Baillagou (Oct 25), Iguazu (Осторожно, Nov 15), A Soup in Winter (Dec 13).
+  - Elizabeth Dunlop Richter: 13.
+  - Contributors: 46 people on the About page's Our Writers grid, plus the team and interns.
+- Writer topics: taken from the titles of each writer's published 2026 articles.
 - Readers: editors dashboard, refreshed Dec 25, 2026. 112,095 pageviews, 43,017 users and 68,171 sessions since Feb 8. "Users" is Google's count of distinct visitors and devices, so "about 43,000 readers" is approximate.
-- Most-read: dashboard All-Time Top 10. Most-commented: the dashboard's Comment Leaderboard ("R.S.V.P. to Enchantment", 6/28, 11 comments).
+- Most-read: dashboard All-Time Top 10. Most-commented: the dashboard's Comment Leaderboard ("R.S.V.P. to Enchantment", 6/28, 11 comments; "The 60th Reunion", 6/14, 8 comments).
 - Origin: Network Solutions took down the WordPress site in late January; Suzette texted on Jan 30; the new site went live Feb 6; the first edition was Feb 8.
 - Before publishing, check:
   - Whether Joe Daddezio and Victoria Martin are comfortable being named.
-- The Megan line, given her health; it is kept to her role only.
+  - The Megan line, given her health; it is kept to her role only.
+  - The Sig paragraph's "teasers for our Sunday email" line. It comes from the CLAUDE.md note that she writes Blast teasers; confirm that the "Blast" is the Sunday email.
+  - Lines written from general knowledge rather than the record: Suzette "has helped ever since", Ana's "grace and good humor", Emma "often on a Saturday".
