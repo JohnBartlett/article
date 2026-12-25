@@ -1,12 +1,13 @@
 # December 27, 2026 Edition — Status
 
-_Updated: 2026-12-24_
+_Updated: 2026-12-25_
 
-Skeleton built Dec 24. Built Dec 24 and source-audited: Francesco, Scott, Jean, Home Alone (Ready); Ethan's text (photos not placed). Waiting: Susan Aurinko, Sig, Nourishment Projects, Best Books.
+Skeleton built Dec 24. Built Dec 24 and source-audited: Francesco, Scott, Jean, Home Alone (Ready); Ethan's text (photos not placed). Dec 25: Ethan's 15 photos placed (captions = his filenames). John's year-in-review added as a homepage banner article, first in the nav chain (John, Dec 25); its bracketed editor notes (Why it matters, Chicago turn, Judy's last word) must be filled or removed before /stage. Waiting: Susan Aurinko, Sig, Nourishment Projects, Best Books.
 
 ## Judy's official lineup (`1a295a6f3476ab70`, received 2026-12-20; Home Alone added `1a2a7c856cb872a7`, 2026-12-24)
 
-Nav chain order (hero → last):
+Nav chain order (banner → hero → last):
+0. `year-in-review-2026` — Forty-Seven Sundays: Classic Chicago's 2026 by John Bartlett (homepage banner above the hero; John, Dec 25; not in Judy's lineup)
 1. `francesco-new-years-eve-tangier` — New Year's Eve in Tangier by Francesco Bianchini
 2. `susan-aurinko-florida` — Florida travel by Susan Aurinko
 3. `sig-margaret-honda` — Margaret Honda by Sigalit Zetouni
@@ -21,6 +22,7 @@ Nav chain order (hero → last):
 
 | Order | Slug | Title | Author | Coordinator |
 |---|---|---|---|---|
+| 0 | year-in-review-2026 | Forty-Seven Sundays: Classic Chicago's 2026 (banner) | John Bartlett | John |
 | 1 | francesco-new-years-eve-tangier | New Year's Eve in Tangier | Francesco Bianchini | Francesco to John |
 | 2 | susan-aurinko-florida | Susan Aurinko: Florida Travel | Susan Aurinko | Emma |
 | 3 | sig-margaret-honda | Margaret Honda: Double Feature with Short Subject | Sigalit Zetouni | Sig to John |
@@ -70,9 +72,10 @@ Nav chain order (hero → last):
 - ethan-cotton-landscapes: 1a28532b98cc4213
 - jean-colonomos-poems: 1a294c8285b32a10
 - lejeune-home-alone: 1a2a7c856cb872a7
+- year-in-review-2026: John's own draft, john-article-ideas/11-year-in-review-2026-draft.md (no email source)
 
 ## Notes
 
-- Nav chain order (hero → last): francesco-new-years-eve-tangier → susan-aurinko-florida → sig-margaret-honda → this-day-in-history → nourishment-projects → ethan-cotton-landscapes → jean-colonomos-poems → best-books-2026 → lejeune-home-alone.
+- Nav chain order (banner → hero → last): year-in-review-2026 → francesco-new-years-eve-tangier → susan-aurinko-florida → sig-margaret-honda → this-day-in-history → nourishment-projects → ethan-cotton-landscapes → jean-colonomos-poems → best-books-2026 → lejeune-home-alone.
 - Held: Russell Kelley's Letter from Paris (Jan 3; Ana's layout #944), Fabrizio Paco (can wait). Kipper Lance dropped.
 - Homepage: Dec 20 moved into Past Editions (Nov 15 dropped, five kept); Dec 20 landing page built.
