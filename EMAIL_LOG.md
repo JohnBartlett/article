@@ -2763,6 +2763,6 @@ Texts: could not read chat.db this session (Full Disk Access denied to this term
 | 977 | Dec 26, 11:18 AM (`1a2b3254d429e769`, SENT; John: "send it") | John → Judy | Re: Christopher Ahmad application (#976): asked Judy to write to Ahmad herself ("it will mean more coming from you"). | ✅ sent; Judy writes to Ahmad |
 
 ### Check — 2026-12-26 12:11 ET (John: "check"; branch dev2; cutoff epoch 1798301758 / this check's start epoch 1798305100)
-- Gmail `after:2026/12/26` (all but promotions/social/updates/forums), filtered by internalDate: nothing new after #977. Texts: chat.db readable, no messages at all since 11:15 AM (latest 9:55 AM).
+- Gmail `after:2026/12/26` (all but promotions/social/updates/forums), filtered by internalDate: nothing new after #977. Texts: chat.db readable, no messages at all since 11:15 AM (latest 9:55 AM).; calls/voicemail: asked John, none.
 - Still not arrived: Sig's Margaret Honda (#973), Emma's Nourishment Projects (#970), Susan Aurinko, Best Books.
 - Result: 0 rows
