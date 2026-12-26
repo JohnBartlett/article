@@ -82,6 +82,8 @@ if __name__ == "__main__":
         r = requests.post("https://gmail.googleapis.com/gmail/v1/users/me/messages/send",
                           headers={"Authorization": f"Bearer {get_access_token()}"},
                           json={"raw": base64.urlsafe_b64encode(msg.as_bytes()).decode()})
-        r.raise_for_status(); j = r.json(); print(j.get("id"), j.get("labelIds"))
+        r.raise_for_status(); j = r.json()
+        from gmail_api import _print_sent_time
+        _print_sent_time(get_access_token(), j.get("id"))
     else:
         print(PLAIN)

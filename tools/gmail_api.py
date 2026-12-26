@@ -140,7 +140,20 @@ def send_email(token, to, subject, body, cc=None, attachments=None):
     r = requests.post("https://gmail.googleapis.com/gmail/v1/users/me/messages/send",
         headers={"Authorization": f"Bearer {token}"}, json={"raw": raw})
     r.raise_for_status()
-    return r.json()
+    sent = r.json()
+    _print_sent_time(token, sent.get("id"))
+    return sent
+
+def _print_sent_time(token, msg_id):
+    """Print the message's own send time so log rows never carry a remembered time (CLAUDE.md #78)."""
+    import sys, datetime
+    try:
+        m = requests.get(f"https://gmail.googleapis.com/gmail/v1/users/me/messages/{msg_id}",
+            headers={"Authorization": f"Bearer {token}"}, params={"format": "minimal"}).json()
+        t = datetime.datetime.fromtimestamp(int(m["internalDate"]) / 1000)
+        print(f"sent at {t:%b %-d, %-I:%M %p} (internalDate), id {msg_id}, labels {m.get('labelIds')}", file=sys.stderr)
+    except Exception as e:
+        print(f"sent, id {msg_id}; could not read internalDate: {e}", file=sys.stderr)
 
 def reply_to_message(token, msg_id, to, body, cc=None, attachments=None):
     """Reply in-thread to an existing message.
@@ -189,7 +202,9 @@ def reply_to_message(token, msg_id, to, body, cc=None, attachments=None):
     r = requests.post("https://gmail.googleapis.com/gmail/v1/users/me/messages/send",
         headers={"Authorization": f"Bearer {token}"}, json=payload)
     r.raise_for_status()
-    return r.json()
+    sent = r.json()
+    _print_sent_time(token, sent.get("id"))
+    return sent
 
 def get_html_body(token, msg_id):
     r = requests.get(f"https://gmail.googleapis.com/gmail/v1/users/me/messages/{msg_id}",
