@@ -39,7 +39,7 @@ Nav chain order (banner → hero → last):
 - **Sig's Margaret Honda article** (Sigalit Zetouni) — due Dec 25 night (#928). Blast text and image in hand.
 - **The Nourishment Projects NFP** (Judy) — Emma's layout. Photos in hand via Judy (#942).
 - **Best Books of 2026** (Judy, Roberta Rubin interview) — Annie; may not come through.
-- **Ethan Cotton's bio** — needed for about.html.
+- ~~Ethan Cotton's bio~~ — Judy's new bio placed in about.html Dec 26 (#969); "Clybourne" is her spelling (street is Clybourn), flagged.
 
 ## Blockers
 

@@ -48,7 +48,7 @@ When we started over in February, the goal was simple: put out a complete magazi
 - In June we added the Editors' Page, and in July the subscribe form went live.
 - Week after week, our columnists came back. Besides the writers above, there was Russell Kelley's Letter from Paris, Bob Glaze's road trips, Susan Aurinko's My Silk Roads, Jill Lowe and Philip Vidal's About the Town.
 - America's 250th anniversary ran through the whole year, from Peoria to Versailles.
-- New voices kept arriving right up to December. Todd Schwebel sent his first photo essay this month, and Ethan Cotton's landscape photography makes its debut this week.
+- New voices kept arriving right up to December. Todd Schwebel sent his first photo essay this month.
 
 ## Why it matters
 

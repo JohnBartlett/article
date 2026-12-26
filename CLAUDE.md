@@ -31,7 +31,7 @@ A weekly digital magazine about Chicago culture, dining, arts, and society. Stat
 - Sydney Armstrong — Contributing Writer (new March 2026)
 - Marcy Carmack (`marcycarmack@icloud.com`) — Fashion Trends writer (new March 2026)
 - Todd Schwebel (`tschwebel@aol.com`, `toddschwebel@icloud.com`) — photo essays (new Dec 2026; bio still needed)
-- Ethan Cotton (`ethan.cotton@gmail.com`) — landscape photography column (new Dec 2026, debuting Dec 27; bio still needed)
+- Ethan Cotton (`ethan.cotton@gmail.com`) — photographer and columnist (bio on about.html since Jul 2026; first article Oct 4, 2026; Judy's updated bio Dec 26)
 
 When a writer, contributor, editor or staff member emails from an address not listed in this roster, add it here and to `/check-emails`' Tier 1 list and query in the same session (John, Dec 15, 2026).
 
