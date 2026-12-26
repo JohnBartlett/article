@@ -44,7 +44,7 @@ Nav chain order (banner → hero → last), matched to Judy's Dec 27 Blast order
 ## Blockers
 
 - ~~Scott's Yerkes date line~~ — was "Born on November 15, 1874 in Iowa" (in Scott's docx, copied from Nov 1's Merriam); changed to "Died on December 29th, 1905 in London" from his own text (John, Dec 26). Tell Judy it's done.
-- **Typo list (#957)** — option B applied Dec 26 (John): 22 fixes. Still for Judy: Skinner vs Sawyer, "By 1892" order, chorba "Algerian", Jack's repeated "Summary" heading, Jean item 8 period. Tell Judy with the Yerkes fix.
+- **Typo list (#957)** — option B applied Dec 26 (John): 22 fixes. Skinner kept as written (John). Still for Judy: "By 1892" order, chorba "Algerian", Jack's repeated "Summary" heading, Jean item 8 period. Tell Judy with the Yerkes fix.
 - **Ethan Cotton photos** — which of 15, order, captions: John's call or ask Ethan.
 - ~~Home Alone position~~ — set to the Blast order (7, before Jean), John Dec 26.
 - **Astrochart January** — December page covers through Jan 3; email Victoria Martin for the January forecast before the Jan 3 edition.
@@ -56,7 +56,7 @@ Nav chain order (banner → hero → last), matched to Judy's Dec 27 Blast order
 | francesco-new-years-eve-tangier | New Year's Eve in Tangier | Francesco Bianchini | ✓ Built Dec 24 | 6 figures | Hero photo 1; homepage card photo 3; captions verbatim, photo 5 credit kept; placement by subject (no source order). Dradeb and Marshan fixed Dec 26 (John, option B); for Judy: chorba called Algerian |
 | susan-aurinko-florida | Florida travel | Susan Aurinko | Placeholder | — | Awaiting Emma |
 | sig-margaret-honda | Margaret Honda | Sigalit Zetouni | Placeholder | — | Due Dec 25 night |
-| this-day-in-history | This Date in History | Scott Holleran | ✓ Built Dec 24 | 3 figures | **Yerkes date line reads "Born on November 15, 1874 in Iowa" (copied from Nov 1's Merriam); his text says born June 25, 1837, Philadelphia, died Dec 29, 1905. Must fix before publish.** 11 typos fixed Dec 26 (John, option B); for Judy: "Skinner" vs "Sawyer", "By 1892" after 1895-97 events. Photos small (1009/408/320 px) |
+| this-day-in-history | This Date in History | Scott Holleran | ✓ Built Dec 24 | 3 figures | **Yerkes date line reads "Born on November 15, 1874 in Iowa" (copied from Nov 1's Merriam); his text says born June 25, 1837, Philadelphia, died Dec 29, 1905. Must fix before publish.** 11 typos fixed Dec 26 (John, option B); "Skinner" kept as Scott wrote it (John, Dec 26); for Judy: "By 1892" after 1895-97 events. Photos small (1009/408/320 px) |
 | nourishment-projects | The Nourishment Projects NFP | Judy Carmack Bross | Placeholder | — | Awaiting Emma's layout; cover = image 2 (#942) |
 | ethan-cotton-landscapes | Beyond the Postcard: Landscape Photography with Depth and Emotion | Ethan Cotton | Text built Dec 24 | 0 of 15 placed | 15 Drive photos processed in folder (2 HEIC converted to .jpg); no placement or captions in source; 5 are ~1,200 px. Card: Ronda Spain.jpg. "travler" and captions Fuji / Port Clyde fixed Dec 26 (filenames kept) |
 | jean-colonomos-poems | Ringing out 2026, with wisdom from our poet Jean Colonomos | Jean Colonomos | ✓ Built Dec 24 | cover | Both poems verbatim (8 items; 15 lines/5 stanzas); cover IMG_2856.jpeg saved upright, caption "By Suzette Bulley". Item 8 lacks a period |
