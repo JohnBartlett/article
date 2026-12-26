@@ -88,7 +88,7 @@ It helps that Chicago never runs out of stories. This was the year the nation tu
 
 And finally, Judy Carmack Bross, our Editor-in-Chief and founder.
 
-This year Judy wrote 103 articles for Classic Chicago, more than two every Sunday. She covered the galas that keep this city's hospitals, museums and charities going, from the Rush Woman's Board to the Breakthrough Ball. She covered openings at the Driehaus, the Newberry and the Smart. She interviewed authors such as Neil Harris and Dominic Pacyga, and she traveled to Banff, St. Louis and Murray Bay. She did all of it while choosing every story we ran, answering every writer and reading every page before it went out.
+This year Judy wrote 104 articles for Classic Chicago, more than two every Sunday. She covered the galas that keep this city's hospitals, museums and charities going, from the Rush Woman's Board to the Breakthrough Ball. She covered openings at the Driehaus, the Newberry and the Smart. She interviewed authors such as Neil Harris and wrote about Dominic Pacyga's Chicago Book Award, and she traveled to Banff, St. Louis and Murray Bay. She did all of it while choosing every story we ran, answering every writer and reading every page before it went out.
 
 There would be no Classic Chicago without her. Thank you, Judy.
 
@@ -104,7 +104,7 @@ Happy New Year from all of us at Classic Chicago. We'll see you next Sunday.
 - Photographs: 3,607 image files in published article folders, excluding thumbnails and placeholders. That count may include a few cover copies, so the draft says "more than 3,500".
 - Words: about 296,000 counted in articles that use the current page layout. Older layouts weren't counted, so the real total is higher; the draft says "well over a quarter of a million".
 - Bylines (recounted Dec 25 from each article's byline line, all page layouts), through Dec 20:
-  - Judy: 103, all distinct 2026 pieces, Lincoln Park (Feb 8) through three on Dec 20; one is bylined "Judy Bross". Dec 27's Nourishment Projects and Best Books would add more if they run.
+  - Judy: 104 (recounted Dec 26; Mar 1 Wells Street was missed because the Mar 1 landing page omits it), all distinct 2026 pieces, Lincoln Park (Feb 8) through three on Dec 20; one is bylined "Judy Bross". Dec 27's Nourishment Projects and Best Books would add more if they run.
   - David A. F. Sweet: 29. The two "Ragdale Author" pieces (Apr 5 Jessamine Chan, Apr 26 Christina Clancy) are different articles.
   - Sigalit Zetouni: 19.
   - Scott Holleran: 16, or 17 with Dec 27's This Date in History.
