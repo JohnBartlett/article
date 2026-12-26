@@ -6,17 +6,17 @@ Skeleton built Dec 24. Built Dec 24 and source-audited: Francesco, Scott, Jean, 
 
 ## Judy's official lineup (`1a295a6f3476ab70`, received 2026-12-20; Home Alone added `1a2a7c856cb872a7`, 2026-12-24)
 
-Nav chain order (banner → hero → last):
+Nav chain order (banner → hero → last), matched to Judy's Dec 27 Blast order (John, Dec 26):
 0. `year-in-review-2026` — Forty-Seven Sundays: Classic Chicago's 2026 by John Bartlett (homepage banner above the hero; John, Dec 25; not in Judy's lineup)
 1. `francesco-new-years-eve-tangier` — New Year's Eve in Tangier by Francesco Bianchini
-2. `susan-aurinko-florida` — Florida travel by Susan Aurinko
-3. `sig-margaret-honda` — Margaret Honda by Sigalit Zetouni
+2. `sig-margaret-honda` — Margaret Honda by Sigalit Zetouni
+3. `susan-aurinko-florida` — Florida travel by Susan Aurinko
 4. `this-day-in-history` — This Date in History by Scott Holleran
 5. `nourishment-projects` — The Nourishment Projects NFP by Judy Carmack Bross
 6. `ethan-cotton-landscapes` — Landscape photography by Ethan Cotton
-7. `jean-colonomos-poems` — Two poems by Jean Colonomos
-8. `best-books-2026` — Best Books of 2026 by Judy Carmack Bross
-9. `lejeune-home-alone` — Home Alone review by Jackson LeJeune
+7. `lejeune-home-alone` — Home Alone review by Jackson LeJeune
+8. `jean-colonomos-poems` — Two poems by Jean Colonomos
+9. `best-books-2026` — Best Books of 2026 by Judy Carmack Bross (not in the Blast; last if it comes)
 
 ## Lineup
 
@@ -24,14 +24,14 @@ Nav chain order (banner → hero → last):
 |---|---|---|---|---|
 | 0 | year-in-review-2026 | Forty-Seven Sundays: Classic Chicago's 2026 (banner) | John Bartlett | John |
 | 1 | francesco-new-years-eve-tangier | New Year's Eve in Tangier | Francesco Bianchini | Francesco to John |
-| 2 | susan-aurinko-florida | Susan Aurinko: Florida Travel | Susan Aurinko | Emma |
-| 3 | sig-margaret-honda | Margaret Honda: Double Feature with Short Subject | Sigalit Zetouni | Sig to John |
+| 2 | sig-margaret-honda | Margaret Honda: Double Feature with Short Subject | Sigalit Zetouni | Sig to John |
+| 3 | susan-aurinko-florida | Susan Aurinko: Florida Travel | Susan Aurinko | Emma |
 | 4 | this-day-in-history | This Date in History | Scott Holleran | Judy to John |
 | 5 | nourishment-projects | The Nourishment Projects NFP | Judy Carmack Bross | Emma |
 | 6 | ethan-cotton-landscapes | Ethan Cotton: Landscape Photography | Ethan Cotton | Ethan to John |
-| 7 | jean-colonomos-poems | Ringing out 2026, with wisdom from our poet Jean Colonomos | Jean Colonomos | Judy to John |
-| 8 | best-books-2026 | Best Books of 2026 | Judy Carmack Bross | Annie |
-| 9 | lejeune-home-alone | Home Alone – A Comfortable Chicago Christmas Classic | Jackson LeJeune | Judy to John |
+| 7 | lejeune-home-alone | Home Alone – A Comfortable Chicago Christmas Classic | Jackson LeJeune | Judy to John |
+| 8 | jean-colonomos-poems | Ringing out 2026, with wisdom from our poet Jean Colonomos | Jean Colonomos | Judy to John |
+| 9 | best-books-2026 | Best Books of 2026 | Judy Carmack Bross | Annie |
 
 ## Pending Deliveries
 
@@ -45,7 +45,7 @@ Nav chain order (banner → hero → last):
 
 - **Scott's Yerkes date line is wrong** (copied from Nov 1) — Judy/Scott to confirm the correct line before publishing.
 - **Ethan Cotton photos** — which of 15, order, captions: John's call or ask Ethan.
-- **Home Alone position** — Judy gave no slot; placed last (9). Confirm with Judy.
+- ~~Home Alone position~~ — set to the Blast order (7, before Jean), John Dec 26.
 - **Astrochart January** — December page covers through Jan 3; email Victoria Martin for the January forecast before the Jan 3 edition.
 
 ## Articles
@@ -76,6 +76,6 @@ Nav chain order (banner → hero → last):
 
 ## Notes
 
-- Nav chain order (banner → hero → last): year-in-review-2026 → francesco-new-years-eve-tangier → susan-aurinko-florida → sig-margaret-honda → this-day-in-history → nourishment-projects → ethan-cotton-landscapes → jean-colonomos-poems → best-books-2026 → lejeune-home-alone.
+- Nav chain order (banner → hero → last): year-in-review-2026 → francesco-new-years-eve-tangier → sig-margaret-honda → susan-aurinko-florida → this-day-in-history → nourishment-projects → ethan-cotton-landscapes → lejeune-home-alone → jean-colonomos-poems → best-books-2026 (Blast order, Dec 26).
 - Held: Russell Kelley's Letter from Paris (Jan 3; Ana's layout #944), Fabrizio Paco (can wait). Kipper Lance dropped.
 - Homepage: Dec 20 moved into Past Editions (Nov 15 dropped, five kept); Dec 20 landing page built.
