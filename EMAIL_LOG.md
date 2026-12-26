@@ -2739,3 +2739,9 @@ Texts: could not read chat.db this session (Full Disk Access denied to this term
 | 969 | Dec 26, 6:12 AM (`1a2b20d5e934045c`) | Judy | Brief bio of Ethan Cotton for the About page. Replaced his July bio Dec 26; "Clybourne" kept verbatim, flagged. | ✅ placed |
 | 970 | Dec 26, 6:14 AM (`1a2b20f954a6c1e9`) | Judy → Emma, cc John | "Would you let us know when to expect the Soma Roy article today?" (= Nourishment Projects, slot 5). | ⏳ waiting on Emma |
 | 971 | Dec 25, 11:36 AM (`1a2ae0fb139746e1`) | Reader form | Quick Vote Yes: The Winter Club at 125 (Dec 20). | ✅ |
+
+### Check — 2026-12-26 08:28 ET (John: "check the emails again"; branch dev2; cutoff epoch 1798290085 / this check's start epoch 1798291688)
+- Found: no new incoming magazine email; texts: none from Judy or Sig. John's own replies to Judy (8:16–8:22 AM) recorded below.
+- Result: 1 row (#972)
+
+| 972 | Dec 26, 8:16 – 8:22 AM (`1a2b27f22f526acd`, `1a2b27fbe0394e3d`, `1a2b2841fd84ea8c`) | John → Judy | Thanked her for Ethan's bio (#969); agreed NestVita (#966) is too AI and the Honorable Women piece is a good choice; on Ahmad (#967): "not completely sure… some items to look into." | ✅ #966 answered; #967 John looking into it |
