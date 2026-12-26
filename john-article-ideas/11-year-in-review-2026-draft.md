@@ -8,7 +8,7 @@
 
 ---
 
-At the end of January, Classic Chicago went dark. The company that hosted our website suffered a catastrophic loss of its hardware, and thousands of its clients lost their websites. Classic Chicago was one of them, and the magazine Judy Carmack Bross and Megan McKinney had built since 2014 suddenly had nowhere to live. On January 30, Suzette Bross Bulley sent me a text asking whether anything could be done. Six days later, a website with content and a look and feel that called back to the original was up and running, and on Sunday, February 8, it published our first Sunday edition.
+At the end of January, Classic Chicago went dark. The company that hosted our website suffered a catastrophic loss of its hardware, and thousands of its clients lost their websites. Classic Chicago was one of them, and the magazine Judy Carmack Bross and Megan McKinney had built since 2014 suddenly had nowhere to live. On January 30, Suzette Bross Bulley sent me a text asking whether anything could be done. Six days later, a website with content and a look and feel that called back to the original was up and running, and on Sunday, February 8, we published our first Sunday edition.
 
 That was forty-six Sundays ago. This week's edition is our forty-seventh and the last of 2026, and we haven't missed a single Sunday along the way. Before we turn this electronic page, I want to look back at what this small magazine did this year, and thank the people who did it.
 
