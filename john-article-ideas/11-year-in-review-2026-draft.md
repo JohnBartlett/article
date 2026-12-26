@@ -21,7 +21,7 @@ That was forty-six Sundays ago. This week's edition is our forty-seventh and the
 - **More than 50 writers, photographers and editors**, from Chicago, the North Shore, Paris, Antibes, Tangier, Murray Bay and points in between.
 - **More than 112,000 pages read by about 43,000 readers.**
 
-Our most-read article of the year was "A Blakely Fourth." Close behind it were "The Promise of Liberty: Peoria's Gift to the 250th Celebration" and "Dr. Rebecca Tilles: A European Soul, Born in Chicago." The piece that got you talking most was "R.S.V.P. to Enchantment," with eleven comments. Thank you for every vote and every comment; we read them all.
+Our most-read article of the year was "A Blakely Fourth." Close behind it were "The Promise of Liberty: Peoria's Gift to the 250th Celebration" and "Dr. Rebecca Tilles: A European Soul, Born in Chicago." The piece that got you talking most was "R.S.V.P. to Enchantment," with eleven comments. Thank you for every vote and every comment; we in the editorial staff read them all.
 
 [Photo: a collage of six or eight homepage cards from across the year.]
 
