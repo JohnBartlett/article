@@ -2766,3 +2766,4 @@ Texts: could not read chat.db this session (Full Disk Access denied to this term
 - Gmail `after:2026/12/26` (all but promotions/social/updates/forums), filtered by internalDate: nothing new after #977. Texts: chat.db readable, no messages at all since 11:15 AM (latest 9:55 AM).; calls/voicemail: asked John, none.
 - Still not arrived: Sig's Margaret Honda (#973), Emma's Nourishment Projects (#970), Susan Aurinko, Best Books.
 - Result: 0 rows
+| 978 | Dec 26, 12:19 PM (`1a2b35d26944be8f`, SENT; John: "send it") | John → Ethan, cc Judy | Reply in Ethan's Dec 17 thread: asked for captions (filenames used for now; IMG_0070 and IMG_4605 uncaptioned) and full-size Ronda Spain, Southern Spain, Southern Spain 2 and IMG_4605 in the same Drive folder, by this afternoon for Sunday; otherwise runs as is. | ⏳ awaiting Ethan |
