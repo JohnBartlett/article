@@ -2745,3 +2745,10 @@ Texts: could not read chat.db this session (Full Disk Access denied to this term
 - Result: 1 row (#972)
 
 | 972 | Dec 26, 8:16 – 8:22 AM (`1a2b27f22f526acd`, `1a2b27fbe0394e3d`, `1a2b2841fd84ea8c`) | John → Judy | Thanked her for Ethan's bio (#969); agreed NestVita (#966) is too AI and the Honorable Women piece is a good choice; on Ahmad (#967): "not completely sure… some items to look into." | ✅ #966 answered; #967 John looking into it |
+
+### Check — 2026-12-26 08:30 ET (John: "check my emails and text messages"; branch dev2; cutoff epoch 1798291688 / this check's start epoch 1798291829)
+- Wider search (`after:2026/12/26`, all categories but promotions/social/updates/forums) found a Sig email from Dec 25 that the 08:01 check missed (its targeted query didn't return it). Texts: none from Judy or Sig.
+- Result: 2 rows (#973–#974)
+
+| 973 | Dec 25, 2:37 PM (`1a2aeb5cc0da82ca`); John's reply Dec 26, 8:13 AM (`1a2b27c09ea5a6ca`) | Sig; John → Sig | Sig: she'll email the Margaret Honda article, images and credit by 7 AM Dec 26 (leaving for O'Hare at 8). John: "Article by today, Saturday, is fine. I'll lay out the articles today in any case." Not received as of 8:30 AM. | ⏳ awaiting Sig's article (today) |
+| 974 | Dec 26, 8:24 – 8:27 AM (`1a2b2863f2044272`, `1a2b286bcb2747b4`, `1a2b288c1b1cd70b`) | John → Judy; John → Annie, cc Judy | To Judy on the Home Alone thread: "Got it. Thanks!" (Judy's Dec 24 note: OK to run; position still unanswered, #956). To Annie on the Dec 20 Grasshoppers thread: "Got it. Thank you!", then "that last message was in my drafts and didn't need to be sent." | ✅ FYI |
