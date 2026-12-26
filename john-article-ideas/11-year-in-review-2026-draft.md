@@ -94,7 +94,7 @@ I want to add something more personal. Judy is gracious, always considerate and 
 
 There would be no Classic Chicago without her. Thank you, Judy.
 
-Next Sunday brings the first edition of 2027, and with it a look at the year ahead. A lot will change at Classic Chicago in 2027, and we think our readers will enjoy what's coming. We'll lay it all out next week in our first State of the Magazine. In the meantime, somewhere a writer is already sorting photos, Judy is already planning the lineup, and I'm already looking forward to seeing what they send. Thank you for reading.
+Happy New Year from all of us at Classic Chicago. We'll see you next Sunday, when our first edition of 2027 will bring with it a look at the year ahead. A lot will change at Classic Chicago in 2027, and we think our readers will enjoy what's coming. We'll lay it all out next week in our first State of the Magazine. In the meantime, somewhere a writer is already sorting photos, Judy is already planning the lineup, and I'm already looking forward to seeing what they send. Thank you for reading.
 
 Happy New Year from all of us at Classic Chicago. We'll see you next Sunday.
 
