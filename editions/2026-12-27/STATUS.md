@@ -43,7 +43,7 @@ Nav chain order (banner → hero → last), matched to Judy's Dec 27 Blast order
 
 ## Blockers
 
-- **Scott's Yerkes date line is wrong** (copied from Nov 1) — Judy/Scott to confirm the correct line before publishing.
+- ~~Scott's Yerkes date line~~ — was "Born on November 15, 1874 in Iowa" (in Scott's docx, copied from Nov 1's Merriam); changed to "Died on December 29th, 1905 in London" from his own text (John, Dec 26). Tell Judy it's done.
 - **Ethan Cotton photos** — which of 15, order, captions: John's call or ask Ethan.
 - ~~Home Alone position~~ — set to the Blast order (7, before Jean), John Dec 26.
 - **Astrochart January** — December page covers through Jan 3; email Victoria Martin for the January forecast before the Jan 3 edition.
