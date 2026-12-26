@@ -2759,4 +2759,5 @@ Texts: could not read chat.db this session (Full Disk Access denied to this term
 - Not yet arrived: Sig's Margaret Honda (promised 7 AM), Susan Aurinko and Nourishment Projects (Emma), Best Books.
 - Result: 1 row (#976)
 
-| 976 | Dec 26, 9:39 AM (`1a2b2e5d980d21fe`) | Judy → John | Re: Christopher Ahmad application (#975): agrees with the approach and "Love the idea of just hospitality". Offers to write to him herself if that saves John time; asks which John prefers. | ⏳ John: who writes to Ahmad |
+| 976 | Dec 26, 9:39 AM (`1a2b2e5d980d21fe`) | Judy → John | Re: Christopher Ahmad application (#975): agrees with the approach and "Love the idea of just hospitality". Offers to write to him herself if that saves John time; asks which John prefers. | ✅ answered #977 |
+| 977 | Dec 26, 11:18 AM (`1a2b3254d429e769`, SENT; John: "send it") | John → Judy | Re: Christopher Ahmad application (#976): asked Judy to write to Ahmad herself ("it will mean more coming from you"). | ✅ sent; Judy writes to Ahmad |
