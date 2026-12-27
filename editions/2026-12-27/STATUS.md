@@ -1,6 +1,6 @@
 # December 27, 2026 Edition — Status
 
-_Updated: 2026-12-26 evening_
+_Updated: 2026-12-26 evening — PUBLISHED 9:12 PM ET (master `d15c44e9`; staged `a85ff07b`)_
 
 Skeleton built Dec 24. Built Dec 24 and source-audited: Francesco, Scott, Jean, Home Alone (Ready); Ethan's text (photos not placed). Dec 25: Ethan's 15 photos placed (captions = his filenames). John's year-in-review added as a homepage banner article, first in the nav chain (John, Dec 25); its three gaps drafted in John's voice Dec 25, awaiting his read. Waiting: Susan Aurinko, Sig, Nourishment Projects, Best Books. Dec 26 evening: Sig, Susan and Nourishment Projects built from sources (Judy forwarded Susan's and Soma's pieces; Emma silent); Best Books moved to Jan 3 (Judy, #982).
 
