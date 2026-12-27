@@ -2831,3 +2831,7 @@ Texts: could not read chat.db this session (Full Disk Access denied to this term
 | 1014 | Dec 27, 6:49 AM (`1a2b755f32ca3511`) | Judy → Francesco | Thanks Francesco; suggests an Italy reunion and a future book of his CCM columns. | ✅ no action
 | 1015 | Dec 27, 6:57 AM (text) | Judy | Year-in-review "fabulous … just what we need to sell ads"; the columnists will love it. | ✅ no action
 | 1016 | Dec 27, 6:31–10:15 AM | Reader forms (prod) | 5 comments with text: year-in-review ×3 (one unsigned, Todd Schwebel, a reader on Judy's succession), Ethan Cotton ×2 (praise). Quick Votes: 13 Yes, 1 No (My Silk Roads). | ⏳ reader-comments.html on `editors`
+
+### Check — 2026-12-27 14:43 ET (John: "check"; branch dev2; cutoff epoch 1798386994 / this check's start epoch 1798400997)
+- Result: 1 row
+| 1017 | Dec 27, 11:36 AM–12:31 PM | Reader forms (prod) | 2 comments with text: year-in-review ("CONGRATULATIONS! to Judy and the entire … team"), Tangier ("I must go to Tangier!"). Quick Votes: 8 Yes (Tangier 2, Jean 2, Nourishment, This Date in History, year-in-review, Glessner House). No team emails or texts. | ⏳ reader-comments.html on `editors` (with #1016)
