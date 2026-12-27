@@ -2805,3 +2805,8 @@ Texts: could not read chat.db this session (Full Disk Access denied to this term
 - Result: 1 row
 | 1003 | Dec 26, 8:13 PM (`1a2b50f2ffec6966`) | Sig | Image and credit 7 of 7: `IMG_0587.jpeg` (1200×800), Margaret Honda installation view, "Double Feature with Short Subject (2023,)" Griffin Court, Modern Wing, Courtesy the Art Institute of Chicago. Her last image. | ✅ placed after the Honda paragraph; "(2023,)" → "(2023)," as in her text |
 | 1004 | Dec 26, 8:38 PM (iMessage, Judy+Emma group; John: "send it") | John → Emma (Judy in thread) | No need to lay out the two pieces (built from Judy's forwards); asked her to download Soma's 9 Drive photos (Pam, Responses, High School, Elementary School, Sir Peter, Students, Seconds, Introduction, Reminiscence; shared with her, not John) and email them tonight. | ⏳ awaiting Emma |
+
+### Check — 2026-12-26 21:02 ET (pre-publish; branch dev2; cutoff epoch 1798334589 / this check's start epoch 1798336923)
+- Gmail filtered by internalDate: only John's own automated "Evening wrap" (not magazine mail). Texts: only John's 8:38 PM text to Emma (#1004); nothing from Judy, Sig or Emma.
+- Full source audit (all 8 sourced articles) before publish: every difference is a layout note, an added caption, or an approved typo fix; Ethan "bold" flag is a false positive (PDF renders only the title bold); Jean's poem titles are headings by layout.
+- Result: 0 rows
