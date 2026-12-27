@@ -28,22 +28,22 @@ Nav chain order (banner → hero → last), matched to Judy's Dec 27 Blast order
 | 3 | susan-aurinko-florida | My Silk Roads: December Dispatch from Florida | Susan Aurinko | Judy (fwd) |
 | 4 | this-day-in-history | This Date in History | Scott Holleran | Judy to John |
 | 5 | nourishment-projects | Humility and Magnanimity: 2027 New Year's Resolutions | Judy Carmack Bross | Judy (fwd) |
-| 6 | ethan-cotton-landscapes | Ethan Cotton: Landscape Photography | Ethan Cotton | Ethan to John |
+| 6 | ethan-cotton-landscapes | Beyond the Postcard: Landscape Photography with Depth and Emotion | Ethan Cotton | Ethan to John |
 | 7 | lejeune-home-alone | Home Alone – A Comfortable Chicago Christmas Classic | Jackson LeJeune | Judy to John |
 | 8 | jean-colonomos-poems | Ringing out 2026, with wisdom from our poet Jean Colonomos | Jean Colonomos | Judy to John |
 
 ## Pending Deliveries
 
-- **Susan Aurinko's Florida travel** (Susan Aurinko) — Emma has text and photos. Not received.
-- **Sig's Margaret Honda article** (Sigalit Zetouni) — due Dec 25 night (#928). Blast text and image in hand.
-- **The Nourishment Projects NFP** (Judy) — Emma's layout. Photos in hand via Judy (#942).
-- **Best Books of 2026** (Judy, Roberta Rubin interview) — Annie; may not come through.
+- ~~Susan Aurinko's Florida travel~~ — built Dec 26 from Judy's forwards (#990, #991); Emma's layout (#1008) matches.
+- ~~Sig's Margaret Honda article~~ — "Visual Motion," built Dec 26 (#995–#1003).
+- ~~The Nourishment Projects NFP~~ — built Dec 26; Soma's 9 Drive photos placed Dec 27 (#1010), live.
+- ~~Best Books of 2026~~ — moved to the Jan 3 edition (Judy).
 - ~~Ethan Cotton's bio~~ — Judy's new bio placed in about.html Dec 26 (#969); "Clybourne" is her spelling (street is Clybourn), flagged.
 
 ## Blockers
 
-- ~~Scott's Yerkes date line~~ — was "Born on November 15, 1874 in Iowa" (in Scott's docx, copied from Nov 1's Merriam); changed to "Died on December 29th, 1905 in London" from his own text (John, Dec 26). Tell Judy it's done.
-- **Typo list (#957)** — option B applied Dec 26 (John): 22 fixes. Skinner kept as written (John). "By 1892" and chorba kept, Jack closing heading → "Final Thoughts" (John). Still open: Jean item 8 period. Tell Judy with the Yerkes fix.
+- ~~Scott's Yerkes date line~~ — changed to "Died on December 29th, 1905 in London" from his own text (John, Dec 26); reported to Judy in the Dec 26 status email (#981).
+- ~~Typo list (#957)~~ — option B applied Dec 26 (22 fixes); Jean item 8 period added (#983).
 - ~~Ethan Cotton photos~~ — all 15 placed Dec 25 by subject, captions from filenames; John confirmed placement Dec 26.
 - ~~Home Alone position~~ — set to the Blast order (7, before Jean), John Dec 26.
 - **Astrochart January** — December page covers through Jan 3; email Victoria Martin for the January forecast before the Jan 3 edition.

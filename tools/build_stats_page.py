@@ -463,7 +463,9 @@ def parse_formsubmit(body, subject, date_str):
     # Extract article title from Page field (before " — ")
     title = ''
     if page:
-        title_m = re.match(r'^(.+?)\s*[|—–-]', page)
+        # Titles contain hyphens and en dashes ("Forty-Seven Sundays", "Home Alone – A …"), so split only
+        # on the " | " before the site name, or on the " — " before the URL in older submissions.
+        title_m = re.match(r'^(.+?)\s+\|\s', page) or re.match(r'^(.+?)\s+—\s', page)
         if title_m:
             title = title_m.group(1).strip()
         else:
@@ -924,8 +926,11 @@ def fetch_video_events(client, start, end):
         if not real:  # homepage-fallback address (see real_page); the player only exists on real pages
             continue
         path, title = real
-        page = out.setdefault(path, {"title": title, "events": {}})
+        page = out.setdefault(path, {"title": title, "events": {}, "titles": {}})
         c, u = (int(v.value) for v in row.metric_values)
+        # A reader using a browser translator reports a translated title ("Осторожно"); keep the commonest one.
+        page["titles"][title] = page["titles"].get(title, 0) + c
+        page["title"] = max(page["titles"], key=page["titles"].get)
         oc, ou = page["events"].get(ev, (0, 0))
         page["events"][ev] = (oc + c, max(ou, u))  # a page can appear under two titles; users can't be summed safely
     return out
