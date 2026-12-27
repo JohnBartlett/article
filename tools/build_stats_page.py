@@ -489,6 +489,28 @@ def parse_formsubmit(body, subject, date_str):
     }
 
 
+_TITLE_CACHE = {}
+
+
+def article_title(edition_date, slug):
+    """The article's own <h1> title from the checkout, or '' if the file isn't there.
+    Cached vote records keep whatever title was parsed when they were fetched (some were cut at the
+    first hyphen: "Forty-Seven Sundays" became "Forty"), so the article file is the better source."""
+    key = (edition_date, slug)
+    if key not in _TITLE_CACHE:
+        path = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'editions', edition_date or '', slug or '', 'index.html')
+        title = ''
+        try:
+            with open(path, encoding='utf-8') as f:
+                m = re.search(r'<h1 class="article-title">(.*?)</h1>', f.read(), re.S)
+            if m:
+                title = html_lib.unescape(re.sub(r'<[^>]+>', '', m.group(1))).strip()
+        except OSError:
+            pass
+        _TITLE_CACHE[key] = title
+    return _TITLE_CACHE[key]
+
+
 def tally_votes_comments(records, edition_date=None):
     """
     Returns:
@@ -510,7 +532,7 @@ def tally_votes_comments(records, edition_date=None):
         key = (rec['edition_date'], rec['slug'])
         if key not in by_article:
             by_article[key] = {
-                "title": rec['title'],
+                "title": article_title(rec['edition_date'], rec['slug']) or rec['title'],
                 "edition": rec['edition_date'],
                 "slug": rec['slug'],
                 "url": rec['url'],
@@ -926,11 +948,8 @@ def fetch_video_events(client, start, end):
         if not real:  # homepage-fallback address (see real_page); the player only exists on real pages
             continue
         path, title = real
-        page = out.setdefault(path, {"title": title, "events": {}, "titles": {}})
+        page = out.setdefault(path, {"title": title, "events": {}})
         c, u = (int(v.value) for v in row.metric_values)
-        # A reader using a browser translator reports a translated title ("Осторожно"); keep the commonest one.
-        page["titles"][title] = page["titles"].get(title, 0) + c
-        page["title"] = max(page["titles"], key=page["titles"].get)
         oc, ou = page["events"].get(ev, (0, 0))
         page["events"][ev] = (oc + c, max(ou, u))  # a page can appear under two titles; users can't be summed safely
     return out

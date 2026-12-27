@@ -82,6 +82,7 @@ def parse_status_md(edition_date):
 
     def md_bold_to_html(text):
         text = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', text)
+        text = re.sub(r'~~(.+?)~~', r'<s>\1</s>', text)  # finished items in STATUS.md
         return re.sub(r'`([^`]+)`', r'<code>\1</code>', text)
 
     def extract_bullets(section_name):
