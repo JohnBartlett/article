@@ -2817,6 +2817,6 @@ Texts: could not read chat.db this session (Full Disk Access denied to this term
 | 1006 | Dec 26, 9:14 PM (`1a2b547415989f53`, SENT via gmail_api.py; John: "send it") | John → Judy, Sig; cc Emma, Annie, Ana | "Classic Chicago Magazine: December 27 Edition Is Live": link to chicagoclassicmag.com (live confirmed 9:12 PM, master `d15c44e9`); still to come: Soma's 9 Drive photos (Emma asked to send), Best Books moves to Jan 3. | ✅ |
 
 ### Check — 2026-12-26 21:53 ET (John: Judy's text; branch dev2; cutoff epoch 1798337122)
-- Result: 3 rows
+- Result: 2 rows
 | 1007 | Dec 26, 9:50 PM (`1a2b5681015327cb`) + text 9:52 PM | Judy | Re: live notice: "issue looks terrific." Asks to give the monthly columnists (Philip Vidal, Jill Lowe, Bob Glaze, Susan Aurinko, Biba Roesch) special recognition early in the year-in-review, after the stats; Philip and Bob joined in the earliest years; "in your own words"; they'd be hurt if left out. | ✅ new paragraph before "Our most prolific writers"; later bullet trimmed. dev2 `f56c0a2b`, hotfix master `3ac157df`, dev `411d6138` (#85) |
 | 1008 | Dec 26, 9:19 PM (`1a2b54c0709ab5ef`) | Emma | "My Silk Roads: December Dispatch from Florida -- 12/27/26": her layout of Susan's column (text with "Photo N" markers), after it was already built and published from Judy's forwards. | ⏳ compare with the live build; no Drive photos for Soma yet |
