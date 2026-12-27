@@ -62,9 +62,9 @@ To our photographers, who make this a magazine worth looking at. That includes T
 
 But my deepest thanks this year go to the people whose names rarely appear in a byline.
 
-**Annie Delfosse** builds the DateBook every week and lays out articles for other writers when they need a hand.
+**Annie Delfosse** started as an intern. Today she builds the DateBook every week and lays out articles for other writers when they need a hand.
 
-**Ana Baca** published this magazine on Saturdays for years, before there was a new site. She still lays out stories and gathers Philip Vidal's photos, and she does it with grace and good humor.
+**Ana Baca** started as an intern and published this magazine on Saturdays for years, before there was a new site. She still lays out stories and gathers Philip Vidal's photos, and she does it with grace and good humor.
 
 **Adrian Naves**, who started as an intern, still helps with layouts on his weekends.
 
@@ -90,7 +90,7 @@ And finally, Judy Carmack Bross, our Editor-in-Chief and founder.
 
 This year Judy wrote 104 articles for Classic Chicago, more than two every Sunday. She covered the galas that keep this city's hospitals, museums and charities going, from the Rush Woman's Board to the Breakthrough Ball. She covered openings at the Driehaus, the Newberry and the Smart. She interviewed authors such as Neil Harris and wrote about Dominic Pacyga's Chicago Book Award, and she traveled to Banff, St. Louis and Murray Bay. She did all of it while choosing every story we ran, answering every writer and reading every page before it went out.
 
-I want to add something more personal. Judy is gracious, always considerate and very kind. She is quick to take responsibility when something goes wrong and quicker still to give the credit away when something goes right. She trusts the people she works with, she looks after them, and she never lets a week go by without thanking them. Reading her articles took me back to English Lit, when I learned to write and then put the *Chicago Manual of Style* on a shelf, sure I would never need it again. Judy brought it back to life for me. I respect her deeply, too, for her years in journalism, and it shows in every piece she writes. Working with her this year has been one of the great pleasures of my life, and I am proud to call her my friend.
+I want to add something more personal. Judy is gracious, always considerate and very kind. She is quick to take responsibility when something goes wrong and quicker still to give the credit away when something goes right. She trusts the people she works with, she looks after them, and she never lets a week go by without thanking them. She is an inspiration and a great leader. Reading her articles took me back to English Lit, when I learned to write and then put the *Chicago Manual of Style* on a shelf, sure I would never need it again. Judy brought it back to life for me. I respect her deeply, too, for her years in journalism, and it shows in every piece she writes. Working with her this year has been one of the great pleasures of my life, and I am proud to call her my friend.
 
 There would be no Classic Chicago without her. Thank you, Judy.
 

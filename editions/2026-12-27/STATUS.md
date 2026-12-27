@@ -54,7 +54,7 @@ Nav chain order (banner → hero → last), matched to Judy's Dec 27 Blast order
 |------|-------|--------|------|--------|-------|
 | francesco-new-years-eve-tangier | New Year's Eve in Tangier | Francesco Bianchini | ✓ Built Dec 24 | 6 figures | Hero photo 1; homepage card photo 3; captions verbatim, photo 5 credit kept; placement by subject (no source order). Dradeb and Marshan fixed Dec 26 (John, option B); chorba "Algerian" kept (John) |
 | susan-aurinko-florida | My Silk Roads: December Dispatch from Florida | Susan Aurinko | ✓ Built Dec 26 | hero + 9 figures | docx via Judy (#991), 10 photos from Hightail (#990). Hero Ocean View; card Fit at 97 (her cover/teaser, not in body); only the 98th-birthday photo has a caption (her text); 3 photo blocks carry their own captions. Pete with a glass of white saved upright. Card teaser = her own teaser. Typos fixed Dec 26 by John's call (Judy unavailable) |
-| sig-margaret-honda | Visual Motion | Sigalit Zetouni | ✓ Built Dec 26 | hero + 2 figures | Text #995, credits #996–998. Hero Film Forum (IMG_0645). IMG_0681 Pickpocket is 275×361, ask for larger. More images may follow (Saba, Honda). Typos fixed Dec 26 by John's call (Judy unavailable) |
+| sig-margaret-honda | Visual Motion | Sigalit Zetouni | ✓ Built Dec 26 | hero + 5 figures | Text #995, credits #996–998 and #1000–1002 (Voyage to Italy, Long, Long Trailer, Saba still .WEBP). Hero Film Forum (IMG_0645). Small: IMG_0681 Pickpocket 275×361, IMG_0683 Trailer 250×382, IMG_0682 696×517, Saba still 768×322. A Honda image may still follow. Typos fixed Dec 26 by John's call (Judy unavailable) |
 | this-day-in-history | This Date in History | Scott Holleran | ✓ Built Dec 24 | 3 figures | Yerkes date line fixed Dec 26 (died Dec 29, 1905, London). 11 typos fixed Dec 26 (John, option B); "Skinner" kept as Scott wrote it (John, Dec 26); kept as written (John): "By 1892" after 1895-97 events. Photos small (1009/408/320 px) |
 | nourishment-projects | Humility and Magnanimity: 2027 New Year's Resolutions | Judy Carmack Bross | ✓ Built Dec 26 | hero + 4 figures | docx via Judy (#988); 5 of Soma's 15 photos (attached PNGs, #989). Hero/card = Speakers, caption from Judy's docx. Cover .png unused (Judy). 9 Drive photos (Pam, Responses, High School, Elementary School, Sir Peter, Students, Seconds, Introduction, Reminiscence) not shared with John: 404. 4 CCM questions = 4 in source |
 | ethan-cotton-landscapes | Beyond the Postcard: Landscape Photography with Depth and Emotion | Ethan Cotton | ✓ Built Dec 24 | hero + 14 figures | All 15 placed Dec 25 (`ae37d627`), captions from his filenames (2 untitled IMG_ files uncaptioned); 2 HEIC converted to .jpg; no placement or captions in source; 5 are ~1,200 px. Card: Ronda Spain.jpg. "travler" and captions Fuji / Port Clyde fixed Dec 26 (filenames kept) |
@@ -68,7 +68,7 @@ Nav chain order (banner → hero → last), matched to Judy's Dec 27 Blast order
 - francesco-new-years-eve-tangier: 1a276868f50e2a55
 - this-day-in-history: 1a295ace5d6c5863
 - nourishment-projects: 1a2b3fe6ec589ec3, 1a2b400a630bbb14
-- sig-margaret-honda: 1a2b4dcfb78bde64, 1a2b4e3148d1e0d4, 1a2b4e949a4a935e, 1a2b4ed4edf7febc
+- sig-margaret-honda: 1a2b4dcfb78bde64, 1a2b4e3148d1e0d4, 1a2b4e949a4a935e, 1a2b4ed4edf7febc, 1a2b4f2aa4b34a95, 1a2b4f59eb17b5d5, 1a2b50c2ac8cb902
 - susan-aurinko-florida: 1a2b409111ddc3eb, 1a2b405cdf9182ec
 - ethan-cotton-landscapes: 1a28532b98cc4213
 - jean-colonomos-poems: 1a294c8285b32a10

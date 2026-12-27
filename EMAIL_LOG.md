@@ -2798,3 +2798,6 @@ Texts: could not read chat.db this session (Full Disk Access denied to this term
 | 998 | Dec 26, 7:36 PM (`1a2b4ed4edf7febc`) | Sig | Image and credit 3: `IMG_0681.JPG` (24 KB, likely too small, #80), "Pickpocket" theatrical release poster, Public Domain. More images likely still coming (Saba, Honda). | ✅ placed; ⏳ 275×361, ask Sig for larger |
 | 999 | Dec 26, 7:27 PM (`1a2b4e56f75af0bd`) | Judy | Re: status email: out of the movie (George's birthday); sorry about Emma; "Whatever you think is best to do is fine with me." Praises the year-in-review. | ✅ |
 - Calls/voicemail since noon: John, none (19:40 ET).
+| 1000 | Dec 26, 7:42 PM (`1a2b4f2aa4b34a95`) | Sig | Image and Credit 4: `IMG_0682.JPG` (696×517), "Voyage to Italy" Ingrid Bergman and George Sanders, Public Domain. | ✅ placed after paragraph 1 |
+| 1001 | Dec 26, 7:45 PM (`1a2b4f59eb17b5d5`) | Sig | Credit and image 5: `IMG_0683.JPG` (250×382), "The Long, Long Trailer" theatrical release poster, Public Domain. | ✅ placed after paragraph 1 |
+| 1002 | Dec 26, 8:10 PM (`1a2b50c2ac8cb902`) | Sig | Credit and Image 6: `IMG_0684.WEBP` (768×322), "Saba" 2026, a still from the short. | ✅ placed after the Saba paragraph |
