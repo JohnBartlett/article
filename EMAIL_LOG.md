@@ -2810,3 +2810,6 @@ Texts: could not read chat.db this session (Full Disk Access denied to this term
 - Gmail filtered by internalDate: only John's own automated "Evening wrap" (not magazine mail). Texts: only John's 8:38 PM text to Emma (#1004); nothing from Judy, Sig or Emma.
 - Full source audit (all 8 sourced articles) before publish: every difference is a layout note, an added caption, or an approved typo fix; Ethan "bold" flag is a false positive (PDF renders only the title bold); Jean's poem titles are headings by layout.
 - Result: 0 rows
+
+### Check — 2026-12-26 21:05 ET (John: "last check"; branch dev2; cutoff epoch 1798336923 / this check's start epoch 1798337122)
+- Gmail: 2 non-magazine messages. Texts: none from Judy, Sig or Emma. Result: 0 rows
