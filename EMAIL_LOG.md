@@ -2806,3 +2806,4 @@ Texts: could not read chat.db this session (Full Disk Access denied to this term
 - Gmail filtered by internalDate; no texts from Judy, Sig or Emma since 5:45 PM. Sig's 4–6 logged above (#1000–1002).
 - Result: 1 row
 | 1003 | Dec 26, 8:13 PM (`1a2b50f2ffec6966`) | Sig | Image and credit 7 of 7: `IMG_0587.jpeg` (1200×800), Margaret Honda installation view, "Double Feature with Short Subject (2023,)" Griffin Court, Modern Wing, Courtesy the Art Institute of Chicago. Her last image. | ✅ placed after the Honda paragraph; "(2023,)" → "(2023)," as in her text |
+| 1004 | Dec 26, 8:40 PM (iMessage, Judy+Emma group; John: "send it") | John → Emma (Judy in thread) | No need to lay out the two pieces (built from Judy's forwards); asked her to download Soma's 9 Drive photos (Pam, Responses, High School, Elementary School, Sir Peter, Students, Seconds, Introduction, Reminiscence; shared with her, not John) and email them tonight. | ⏳ awaiting Emma |
