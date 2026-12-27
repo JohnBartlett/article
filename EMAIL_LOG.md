@@ -2801,3 +2801,8 @@ Texts: could not read chat.db this session (Full Disk Access denied to this term
 | 1000 | Dec 26, 7:42 PM (`1a2b4f2aa4b34a95`) | Sig | Image and Credit 4: `IMG_0682.JPG` (696×517), "Voyage to Italy" Ingrid Bergman and George Sanders, Public Domain. | ✅ placed after paragraph 1 |
 | 1001 | Dec 26, 7:45 PM (`1a2b4f59eb17b5d5`) | Sig | Credit and image 5: `IMG_0683.JPG` (250×382), "The Long, Long Trailer" theatrical release poster, Public Domain. | ✅ placed after paragraph 1 |
 | 1002 | Dec 26, 8:10 PM (`1a2b50c2ac8cb902`) | Sig | Credit and Image 6: `IMG_0684.WEBP` (768×322), "Saba" 2026, a still from the short. | ✅ placed after the Saba paragraph |
+
+### Check — 2026-12-26 20:23 ET (John: "check"; branch dev2; cutoff epoch 1798331884 / this check's start epoch 1798334589)
+- Gmail filtered by internalDate; no texts from Judy, Sig or Emma since 5:45 PM. Sig's 4–6 logged above (#1000–1002).
+- Result: 1 row
+| 1003 | Dec 26, 8:13 PM (`1a2b50f2ffec6966`) | Sig | Image and credit 7 of 7: `IMG_0587.jpeg` (1200×800), Margaret Honda installation view, "Double Feature with Short Subject (2023,)" Griffin Court, Modern Wing, Courtesy the Art Institute of Chicago. Her last image. | ✅ placed after the Honda paragraph; "(2023,)" → "(2023)," as in her text |
