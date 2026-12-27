@@ -2784,7 +2784,7 @@ Texts: could not read chat.db this session (Full Disk Access denied to this term
 | 990 | Dec 26, 3:23 PM (`1a2b405cdf9182ec`) | Judy (fwd Susan Aurinko's Dec 21 Hightail) | Susan's My Silk Roads images: Hightail link, 10 files, 22 MB (Pete with a glass of white, 98th birthday with Susan and Sandy, Plaque, WWII Medals, Air Force portrait, +5). Judy also asked Susan to send the text to John. | ✅ downloaded (zip in ~/Downloads), all 10 placed |
 | 991 | Dec 26, 3:26 PM (`1a2b409111ddc3eb`) | Judy (fwd Susan, Dec 20) | Susan's text: `December 2026 Text.docx` (2.7 MB, includes cover/teaser photo). Judy: Emma silent, go ahead. | ✅ built Dec 26 |
 | 992 | Dec 26, 3:41 PM (`1a2b41666e70b86b`) | Susan Aurinko | Reply-all: John should have everything; call or email if not; hopes it runs tomorrow, a new one is coming for January. | ✅ built; ⏳ confirm to Susan |
-| 993 | Dec 26, 5:40 PM (Judy+Emma group text) | Emma | "I will have them done later tonight. I apologize for getting them in late John." | ✅ John: build from Judy's forwards (Dec 26 evening); ⏳ tell Emma |
+| 993 | Dec 26, 5:40 PM (Judy+Emma group text) | Emma | "I will have them done later tonight. I apologize for getting them in late John." | ✅ John: build from Judy’s forwards (Dec 26 evening); told Emma #1004 |
 | 994 | Dec 26, 1:26 PM (`1a2b39af7538e368`, `1a2b39a66fc8f164`) | Reader (prod) | Dec 20 Feast of the Haggis: Quick Vote Yes, and comment "Delightful and how wonderful for the dancers to have the opportunity to learn and perform. !" | ⏳ reader-comments (editors branch) |
 
 ### Check — 2026-12-26 19:38 ET (John: "chcek"; branch dev2; cutoff epoch 1798325892 / this check's start epoch 1798331884)
