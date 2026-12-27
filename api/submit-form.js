@@ -1,5 +1,34 @@
 const nodemailer = require('nodemailer');
 const dns = require('dns').promises;
+const crypto = require('crypto');
+
+// One Quick Vote per article per IP address per day (Dec 20, 2026). Only a
+// one-way hash of (address + article) is stored, in Upstash Redis via its REST
+// API, and it expires after 24 hours; the address itself is never stored.
+// Fails open: no store, a slow store or any error lets the vote through.
+const VOTE_WINDOW_SECONDS = 24 * 60 * 60;
+
+async function isRepeatVote(req, body) {
+  const url = process.env.KV_REST_API_URL;
+  const token = process.env.KV_REST_API_TOKEN;
+  if (!url || !token || typeof body.vote !== 'string') return false;
+  const ip = String(req.headers['x-real-ip'] || req.headers['x-forwarded-for'] || '').split(',')[0].trim();
+  const page = String(body.Page || '').split(' | ')[0].trim();
+  if (!ip || !page) return false;
+  const key = 'vote:' + crypto.createHash('sha256').update(ip + '\n' + page).digest('hex');
+  try {
+    const r = await fetch(`${url}/set/${key}/1/NX/EX/${VOTE_WINDOW_SECONDS}`, {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${token}` },
+      signal: AbortSignal.timeout(1500),
+    });
+    if (!r.ok) return false;
+    const data = await r.json();
+    return data.result === null; // NX refused: this address already voted on this article
+  } catch (err) {
+    return false;
+  }
+}
 
 const MIN_COMMENT_LENGTH = 4;
 
@@ -53,6 +82,10 @@ module.exports = async (req, res) => {
 
   // Reject empty submissions (bots, crawlers, health checks)
   if (!fields.trim()) {
+    return fakeSuccess(req, res, next);
+  }
+
+  if (await isRepeatVote(req, body)) {
     return fakeSuccess(req, res, next);
   }
 
