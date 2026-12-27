@@ -46,7 +46,7 @@ When we started over in February, the goal was simple: put out a complete magazi
 - You can now vote on every article and leave a comment, and the editors read every one.
 - The DateBook, Annie Delfosse's weekly calendar of things worth doing in Chicago, comes out every week. So does Victoria Martin's Astrochart.
 - In June we added the Editors' Page, and in July the subscribe form went live.
-- Week after week, our columnists came back. Besides the writers above, there was Russell Kelley's Letter from Paris, Bob Glaze's road trips, Susan Aurinko's My Silk Roads, Jill Lowe and Philip Vidal's About the Town.
+- Week after week, our columnists came back. Besides the writers above, there was Russell Kelley's Letter from Paris, and every month we could count on our monthly columnists: Philip Vidal's About the Town, Jill Lowe's Facts and Froth, Bob Glaze's road trips, Susan Aurinko's My Silk Roads and Biba Roesch's favorite things. We rely on them more than they know.
 - America's 250th anniversary ran through the whole year, from Peoria to Versailles.
 - New voices kept arriving right up to December. Todd Schwebel sent his first photo essay this month.
 
@@ -68,7 +68,7 @@ But my deepest thanks this year go to the people whose names rarely appear in a 
 
 **Adrian Naves**, who started as an intern, still helps with layouts on his weekends.
 
-**Emma Muhleman** is a UIC student and our intern. She is also, quietly, our production assistant. When a writer's text and photos need gathering, sorting and sending on, it's usually Emma who does it, often on a Saturday, and always with care.
+**Emma Muhleman** started as our intern and is now an outstanding layout editor, and great with photos. When a writer's text and photos need gathering, sorting and sending on, it's usually Emma who does it, often on a Saturday, and always with care.
 
 **Jen Huang, Drake Boehm and Fabrizio E. Paco**, our interns, brought new energy and new stories. They also reminded the rest of us why we started.
 
