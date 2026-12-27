@@ -25,6 +25,8 @@ Our most-read article of the year was "A Blakely Fourth." Close behind it were "
 
 [Photo: a collage of six or eight homepage cards from across the year.]
 
+Every month, five columnists give this magazine its rhythm, and they deserve special recognition: Philip Vidal's About the Town, Jill Lowe's Facts and Froth, Bob Glaze's road trips, Susan Aurinko's My Silk Roads and Biba Roesch's favorite things. Philip and Bob joined us in the magazine's earliest years, and our readers have come to count on all five. We rely on them more than they know.
+
 ## Our most prolific writers
 
 One writer published more than anyone else this year, and I'll come back to her at the end. Behind her, five writers each gave us more than a dozen stories.
@@ -46,7 +48,7 @@ When we started over in February, the goal was simple: put out a complete magazi
 - You can now vote on every article and leave a comment, and the editors read every one.
 - The DateBook, Annie Delfosse's weekly calendar of things worth doing in Chicago, comes out every week. So does Victoria Martin's Astrochart.
 - In June we added the Editors' Page, and in July the subscribe form went live.
-- Week after week, our columnists came back. Besides the writers above, there was Russell Kelley's Letter from Paris, and every month we could count on our monthly columnists: Philip Vidal's About the Town, Jill Lowe's Facts and Froth, Bob Glaze's road trips, Susan Aurinko's My Silk Roads and Biba Roesch's favorite things. We rely on them more than they know.
+- Week after week, our columnists came back. Besides the writers above, there was Russell Kelley's Letter from Paris.
 - America's 250th anniversary ran through the whole year, from Peoria to Versailles.
 - New voices kept arriving right up to December. Todd Schwebel sent his first photo essay this month.
 
