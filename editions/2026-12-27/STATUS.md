@@ -80,3 +80,11 @@ Nav chain order (banner → hero → last), matched to Judy's Dec 27 Blast order
 - Nav chain order (banner → hero → last): year-in-review-2026 → francesco-new-years-eve-tangier → sig-margaret-honda → susan-aurinko-florida → this-day-in-history → nourishment-projects → ethan-cotton-landscapes → lejeune-home-alone → jean-colonomos-poems (Blast order, Dec 26; Best Books moved to Jan 3).
 - Held: Russell Kelley's Letter from Paris (Jan 3; Ana's layout #944), Fabrizio Paco (can wait). Kipper Lance dropped.
 - Homepage: Dec 20 moved into Past Editions (Nov 15 dropped, five kept); Dec 20 landing page built.
+
+## Layout decisions (John: "decide everything", Dec 26 evening)
+
+- Nourishment: Speakers photo is the hero (Judy's caption), not repeated mid-article (#30); Beverage, Mousse and Mrs. Steiner placed by subject ("Photos throughout"); publishes with 5 photos if Soma's 9 Drive photos don't arrive, rest added next week.
+- Susan: only the 98th-birthday photo captioned; photo blocks carry their own captions; the other 4 uncaptioned (her "self-explanatory"). Fit at 97 is card only. Her 6 bare URLs became links on the names they followed (Backus studio/museum, The Highwaymen, Zora Neale Hurston, Adams Ranch, The Ocean Grill, The Lemon Tree); link count unchanged.
+- Sig: title "Visual Motion" (hers); her two URLs kept as written (part of her sentences), spaces inside "( … )" removed.
+- Homepage: teasers for Sig and Nourishment as written Dec 26; order = Blast order without Best Books.
+- Ethan: runs as is if no captions or full-size photos arrive.
