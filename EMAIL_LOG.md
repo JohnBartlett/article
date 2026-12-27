@@ -2788,3 +2788,12 @@ Texts: could not read chat.db this session (Full Disk Access denied to this term
 | 992 | Dec 26, 3:41 PM (`1a2b41666e70b86b`) | Susan Aurinko | Reply-all: John should have everything; call or email if not; hopes it runs tomorrow, a new one is coming for January. | ⏳ build, then confirm to Susan |
 | 993 | Dec 26, 5:40 PM (Judy+Emma group text) | Emma | "I will have them done later tonight. I apologize for getting them in late John." | ⏳ decide: John builds from Judy's forwards, or waits for Emma |
 | 994 | Dec 26, 1:26 PM (`1a2b39af7538e368`, `1a2b39a66fc8f164`) | Reader (prod) | Dec 20 Feast of the Haggis: Quick Vote Yes, and comment "Delightful and how wonderful for the dancers to have the opportunity to learn and perform. !" | ⏳ reader-comments (editors branch) |
+
+### Check — 2026-12-26 19:38 ET (John: "chcek"; branch dev2; cutoff epoch 1798325892 / this check's start epoch 1798331884)
+- Gmail `after:2026/12/26` filtered by internalDate (17 non-magazine skipped); no texts from Judy, Sig or Emma since 5:58 PM.
+- Result: 5 rows
+| 995 | Dec 26, 7:18 PM (`1a2b4dcfb78bde64`) | Sig → Judy and John | "Text": her article, titled **"Visual Motion"** (the lineup's "Margaret Honda" slot): Film Forum's 2019 Scorsese/Cocks double features, Gigi Pritzker's short "Saba" (YouTube link, free until Jan 10), Margaret Honda's "Double Feature with Short Subject (2023)" at the Art Institute's Modern Wing. 2 links in text. | ⏳ build |
+| 996 | Dec 26, 7:25 PM (`1a2b4e3148d1e0d4`) | Sig | Image and Credit 1: `IMG_0645.JPG` (2.8 MB), "A view of Film Forum / New York City / Courtesy Film Forum". | ⏳ build |
+| 997 | Dec 26, 7:31 PM (`1a2b4e949a4a935e`) | Sig | Image and Credit 2: `IMG_0680.JPG` (690 KB), "The Wrong Man" theatrical release poster, Public Domain. | ⏳ build |
+| 998 | Dec 26, 7:36 PM (`1a2b4ed4edf7febc`) | Sig | Image and credit 3: `IMG_0681.JPG` (24 KB, likely too small, #80), "Pickpocket" theatrical release poster, Public Domain. More images likely still coming (Saba, Honda). | ⏳ build; check size |
+| 999 | Dec 26, 7:27 PM (`1a2b4e56f75af0bd`) | Judy | Re: status email: out of the movie (George's birthday); sorry about Emma; "Whatever you think is best to do is fine with me." Praises the year-in-review. | ⏳ John decides Emma's pieces |
