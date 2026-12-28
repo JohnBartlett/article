@@ -27,8 +27,8 @@ def build(date: str, slug: str) -> Path:
     if not src.exists():
         sys.exit(f'no article at {src}')
     s = src.read_text()
-    edition_label = re.search(r'&bull;&nbsp;\s*([A-Z][a-z]+ \d{1,2}, \d{4})', s)
-    edition_label = edition_label.group(1) if edition_label else date
+    edition_label = re.search(r'&bull;&nbsp;\s*([A-Z][a-z]+(?: |&nbsp;)\d{1,2}, \d{4})', s)  # keep_together writes "January&nbsp;3"
+    edition_label = edition_label.group(1).replace('&nbsp;', ' ') if edition_label else date
 
     def sub1(pattern: str, repl: str, text: str, what: str) -> str:
         out, n = re.subn(pattern, repl, text, count=1, flags=re.S)
