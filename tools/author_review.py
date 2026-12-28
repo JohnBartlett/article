@@ -45,7 +45,9 @@ def build(date: str, slug: str) -> Path:
               f"<strong>Author&rsquo;s review.</strong> This is your article as it will appear in the {edition_label} edition "
               'of Classic Chicago Magazine. It is not yet published; please do not share this link.</div>\n')
     s = sub1(r'(</header>\n)', r'\1' + banner.replace('\\', r'\\'), s, 'end of header')
-    s = sub1(r'(<div class="article-meta">By )<a href="[^"]*">([^<]+)</a>', r'\1\2', s, 'byline link')
+    # A byline pointing at the article's own About-the-Author tab (#author-bio) stays; any other byline link goes.
+    if '<div class="article-meta">By <a href="#author-bio">' not in s:
+        s = sub1(r'(<div class="article-meta">By )<a href="[^"]*">([^<]+)</a>', r'\1\2', s, 'byline link')
     s = sub1(r'\n      <!-- About the Author -->.*?<!-- end feedback widget -->\n', '\n', s, 'About the Author + feedback widget')
     s = sub1(r'\n      <!-- Article Navigation.*?<!-- Last article:[^\n]*-->\n', '\n', s, 'article navigation')
     s = sub1(r'\n  <!-- Keyboard nav.*?</script>\n', '\n', s, 'keyboard nav script')
@@ -55,7 +57,7 @@ def build(date: str, slug: str) -> Path:
     s = re.sub(r'\b(src|poster)="(?![a-z]+:|/|\.\./|#)([^"]+)"', lambda m: f'{m.group(1)}="{prefix}{m.group(2)}"', s)
 
     body = s[s.find('<body'):]
-    leftover = [h for h in re.findall(r'href="([^"]+)"', body) if not h.startswith(('http://', 'https://', 'mailto:'))]
+    leftover = [h for h in re.findall(r'href="([^"]+)"', body) if not h.startswith(('http://', 'https://', 'mailto:', '#'))]
     if leftover:
         sys.exit(f'internal links remain: {leftover}')
     out = ROOT / 'review' / date / slug / 'index.html'

@@ -283,6 +283,30 @@
       .article-intro { font-size: 16px; }
       .article-body p { font-size: 16px; }
     }
+
+    /* About-the-Author tab (self-contained articles, Dec 28, 2026) */
+    .author-bio-tab { margin: 0 0 28px; text-align: center; }
+    .author-bio-tab > summary {
+      display: inline-block; cursor: pointer; list-style: none;
+      font-family: 'Lato', sans-serif; font-size: 12px; font-weight: 700;
+      text-transform: uppercase; letter-spacing: 0.1em; color: #b51c20;
+      border: 1px solid #e8e0d5; border-bottom: none; border-radius: 4px 4px 0 0;
+      padding: 7px 16px; background: #fdfaf7;
+    }
+    .author-bio-tab > summary::-webkit-details-marker { display: none; }
+    .author-bio-tab > summary::after { content: ' \25BE'; }
+    .author-bio-tab[open] > summary::after { content: ' \25B4'; }
+    .author-bio-tab .author-bio-body {
+      text-align: left; border: 1px solid #e8e0d5; border-top: 2px solid #b51c20;
+      background: #fdfaf7; padding: 16px 20px; font-family: 'Lato', sans-serif;
+      font-size: 15px; line-height: 1.6; color: #333;
+    }
+    .author-bio-tab .author-bio-body p { margin: 0 0 10px; }
+    .author-bio-tab .author-bio-body p:last-child { margin-bottom: 0; }
+    .author-bio-tab .author-bio-body a { color: #b51c20; }
+    .bio-pointer { font-style: italic; }
+    html.dark .author-bio-tab > summary, html.dark .author-bio-tab .author-bio-body { background: #1a1a1a; border-color: #333; color: #ddd; }
+    html.dark .author-bio-tab .author-bio-body { border-top-color: #b51c20; }
   </style>
   <script src="../../../dark-mode.js"></script>
   <script src="../../../read-depth.js" defer></script>
@@ -323,16 +347,101 @@
 
       <h1 class="article-title">Letter from Paris</h1>
 
-      <div class="article-meta">By <a href="../../../about.html#russell-kelley">Russell Kelley</a> &nbsp;&bull;&nbsp; January 3, 2027</div>
+      <div class="article-meta">By <a href="#author-bio">Russell Kelley</a> &nbsp;&bull;&nbsp; January&nbsp;3, 2027</div>
 
-      <figure class="hero-figure">
-        <img alt="">
-        <figcaption></figcaption>
-      </figure>
+      <details class="author-bio-tab" id="author-bio">
+        <summary>About Russell Kelley</summary>
+        <div class="author-bio-body">
+          <p>Russell Kelley is a travel writer whose dispatches chronicle journeys through history, culture, and landscape. He is the author of <a href="https://www.globepequot.com/9781493094974/walking-through-the-ages-of-paris/" target="_blank" rel="noopener"><i>Walking Through the Ages of Paris</i></a> (Globe Pequot), ten historical walking tours of the city.</p>
+          <p>Starting Thursday, January&nbsp;14, 2027, he teaches &ldquo;The Great Builders of Paris,&rdquo; a five-part Zoom lecture series for the Alliance Fran&ccedil;aise de Chicago on how the building campaigns of four kings, one emperor and one president, undertaken over 800 years, made Paris the most beautiful city in the world. The lectures can be taken individually or as a series of five (with one free lecture); members of the Alliance Fran&ccedil;aise and its partners, the French Heritage Society and The Wolfsonian-FIU, pay a lower rate. Everyone who signs up receives a recording of each lecture. <a href="https://www.af-chicago.org/events/lecture-series-history-heritagethe-great-builders-of-paris/" target="_blank" rel="noopener">Register with the Alliance Fran&ccedil;aise de Chicago</a>.</p>
+        </div>
+      </details>
 
       <div class="article-body">
 
-        <p style="color:#999; font-style:italic;">[Article text coming soon]</p>
+        <p>Dear Friends,</p>
+
+        <h2>Avant et Après</h2>
+
+        <figure style="max-width: 474px; margin-left: auto; margin-right: auto;">
+          <img src="2 Map.jpg" alt="Map of the Philippe-Auguste Wall around medieval Paris">
+          <figcaption>Map of the Philippe-Auguste Wall around medieval Paris. Note the Louvre Fortress at the center left.</figcaption>
+        </figure>
+
+        <p>The first lecture in the series about “The Great Builders of Paris” will be devoted to “The Paris of Philippe-Auguste”, who during his long reign (1180-1223) both expanded the royal domain in France and created medieval Paris.</p>
+
+        <p>And the second walk in <i>Walking Through the Ages of Paris</i> is “A Walk Along the Trace of the Philippe-Auguste Wall” that the king built around Paris between 1190, when he set off for the Third Crusade, and 1215. The wall was a total of 3.2 miles/5.2 km-long, with roughly equal lengths on the Right Bank and Left Bank. The wall was 8 feet/2.7 meters wide at its base, and 20-26 feet/6-8 meters high. It had 25 gates and 71 towers, spaced roughly every 200-260 feet/60-80 meters. Chains supported by pontoons at either end of the wall blocked entry to the city from the river. Philippe built a moat on the Right Bank outside the wall that was filled with water from the Seine. He constructed the Louvre Fortress on the Seine just outside the moat, to protect the western gate to the city.</p>
+
+        <p>The Philippe-Auguste Wall was rendered redundant by the construction of later walls built around the city as it grew. Most of it was demolished, but some vestiges remain. The most impressive was discovered 80 years ago.</p>
+
+        <figure style="max-width: 624px; margin-left: auto; margin-right: auto;">
+          <img src="3 Buildings.jpg" alt="Buildings on the rue des Jardins Saint-Paul before and during the 1946 demolitions">
+        </figure>
+
+        <p>Before World War II, buildings lined both sides of the rue des Jardins Saint-Paul in the Marais. The buildings on the west side originally belonged to the former Ave Maria Convent. In 1946, those buildings were demolished, revealing that they had backed onto a 130-yard/120-meter-long stretch of the Philippe-Auguste Wall.</p>
+
+        <figure>
+          <img src="4 Entrance.jpg" alt="The surviving stretch of the Philippe-Auguste Wall beside the Lycée Charlemagne sports field, with the dome of Saint-Paul-Saint-Louis behind">
+        </figure>
+
+        <p>The area vacated by the demolitions became a sports field for the adjacent Lycée Charlemagne. (The chevet and dome of the Église Saint-Paul-Saint-Louis, whose entrance is on the rue Saint-Antoine, is in the background of the photo above.)</p>
+
+        <h2>Bien Avant:</h2>
+
+        <h2>A Conversation with Jean-Claude Golvin, Architectural Historian Extraordinaire</h2>
+
+        <figure>
+          <img src="5 Reconstruction.jpg" alt="Jean-Claude Golvin’s reconstruction of Gallo-Roman Lutetia">
+          <figcaption>Jean-Claude Golvin’s reconstruction of Gallo-Roman Lutetia, with the new city built around the Forum atop the hill on the Left Bank on the left, and Petit Pont bridge leading to the Île de la Cité in the Seine, and the Grand Pont leading to the marshy Right Bank on the right.</figcaption>
+        </figure>
+
+        <p>More than a thousand years before Philippe-Auguste built his wall, the Romans conquered Gaul and established the new city of Lutetia on the Left Bank of the Seine.Thanks to Jean-Claude Golvin’s remarkable reconstructions, we can see what that city looked like.</p>
+
+        <p>Here is a link to the one-hour-long conversation with the engaging and talented Jean-Claude Golvin, hosted by the Federation of Alliances Françaises USA on November&nbsp;5:</p>
+
+        <p><a href="https://youtu.be/M_rNaPlF56w?si=nkfU216xT_Fo_UCR" target="_blank" rel="noopener">https://youtu.be/M_rNaPlF56w?si=nkfU216xT_Fo_UCR</a></p>
+
+        <p>Jean-Claude’s reconstructions have brought to life hundreds of archaeological locations around the Mediterranean, and particularly in Paris and France. For more information about Jean-Claude and his work, check out his very rich website:</p>
+
+        <p><a href="https://jeanclaudegolvin.com/en/" target="_blank" rel="noopener">https://jeanclaudegolvin.com/en/</a></p>
+
+        <h2>Avant et Après bis</h2>
+
+        <p>With Christmas just around the corner, it is interesting to note the extraordinary rise (and recent fall) of what I call the French “handbag companies,” otherwise known as luxury goods companies for good reason: A standard Hermès Birkin bag starts around $13,500!</p>
+
+        <p>When we moved to Paris in 1987, the five largest French companies measured by market capitalization were:</p>
+
+        <ul>
+          <li><b>Total (Compagnie Française des Pétroles)</b>, a petroleum and energy group, founded by engineer Ernest Mercier in 1924.</li>
+          <li><b>Elf Aquitaine</b>, a state-backed oil and gas group created by the merger of three French oil companies in 1965 (which merged into Total in 2000 to create what is now TotalEnergies – see below).</li>
+          <li><b>Saint-Gobain</b>, a materials and industrial manufacturing group created by Louis XIV’s finance minister Jean-Baptiste Colbert in 1665!</li>
+          <li><b>Rhône-Poulenc</b>, a chemical and pharmaceutical group created in 1928 by the merger of Rhône (1895) and Poulenc (1827).</li>
+          <li><b>Compagnie Générale d'Électricité (CGE)</b>, an industrial group founded by Pierre Azaria in 1898.</li>
+        </ul>
+
+        <p>As of October 2026, the top five French companies by market cap (according to <a href="http://companiesmarketcap.com" target="_blank" rel="noopener">companiesmarketcap.com</a>) were:</p>
+
+        <ul>
+          <li><b>L'Oréal</b>, the world’s largest cosmetics company, founded by chemist Eugène Schueller in 1909, with a market cap of $257 billion.</li>
+          <li><b>LVMH (Louis Vuitton Moët Hennessy)</b>, a luxury and fashion group founded by Bernard Arnault in 1987, with a market capitalization of $215 billion.</li>
+          <li><b>TotalEnergies</b>, an oil &amp; gas group that was founded in 1924 and acquired Elf Aquitaine and its Belgian competitor Petrofina in 1999-2000, with a market cap of $204 billion.</li>
+          <li><b>Schneider Electric</b>, an electrical equipment and industrial group founded by brothers Adolphe and Joseph-Eugène Schneider in 1836, with a market cap of $160 billion.</li>
+          <li><b>Hermès</b>, a luxury and fashion group founded by Thierry Hermès in 1837, with a market cap of $149 billion.</li>
+        </ul>
+
+        <p>So three of the top five companies today are in the beauty, luxury and fashion industry and are all controlled by the founding families. None figured on the list in 1987. They must have sold a lot of handbags since then.</p>
+
+        <figure style="max-width: 451px; margin-left: auto; margin-right: auto;">
+          <img src="6 Luxury.jpg" alt="Chart of the top luxury goods companies by market capitalization">
+        </figure>
+
+        <p>But the luxury market is volatile. As The Economist noted this week, LVMH has lost 45% of its value this year. So has Hermès. (But they still are at the top of the list of the most valuable French companies.) Shares in Kering, which owns Gucci, have dropped by around 80% since their peak in 2021. So maybe buy the handbags, but not the stock.</p>
+
+        <p>Bon shopping, et bonnes fêtes de fin d’année à tous !</p>
+
+        <p>Russell</p>
+
+        <p class="bio-pointer">For more about Russell Kelley&rsquo;s Alliance Fran&ccedil;aise lecture series, &ldquo;The Great Builders of Paris,&rdquo; and his book <i>Walking Through the Ages of Paris</i>, <a href="#author-bio">read his bio</a>.</p>
 
       </div><!-- end article-body -->
 
@@ -522,5 +631,15 @@
 
 <script>/* one submission per click: grey out Send once a comment is on its way (Nov 8, 2026) */document.addEventListener("submit",function(e){var f=e.target;if(!f||!f.action||f.action.indexOf("/api/submit-form")<0)return;setTimeout(function(){if(e.defaultPrevented)return;var b=f.querySelector("button[type=submit],input[type=submit]");if(b){b.disabled=true;b.style.opacity="0.6";b.style.cursor="default";if(b.tagName==="BUTTON")b.textContent="Sending\u2026";else b.value="Sending\u2026";}},0);},true);</script>
 <script>/* one vote per article per browser (Dec 20, 2026) */(function(){var K="ccm-vote:"+location.pathname.replace(/index\.html$/,"").replace(/\/?$/,"/");function g(){try{return localStorage.getItem(K)}catch(e){return null}}function s(v){try{localStorage.setItem(K,v)}catch(e){}}var Q='button[onclick*="submitVote"]';function lock(v){document.querySelectorAll(Q).forEach(function(b){var m=(b.getAttribute("onclick")||"").indexOf("'"+v+"'")>-1;b.disabled=true;b.style.opacity=m?"1":"0.35";b.style.cursor="default"});var c=document.getElementById("voteConfirm");if(c)c.style.display="block"}document.addEventListener("click",function(e){var b=e.target&&e.target.closest?e.target.closest(Q):null;if(!b)return;if(g()){e.preventDefault();e.stopImmediatePropagation();return}var m=(b.getAttribute("onclick")||"").match(/submitVote\('(\w+)'\)/);if(m)s(m[1])},true);function init(){var v=g();if(v)lock(v)}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);else init()})();</script>
+
+  <script>
+  (function(){
+    function openBio(e){
+      var d=document.getElementById('author-bio'); if(!d) return;
+      e.preventDefault(); d.open=true; d.scrollIntoView({behavior:'smooth', block:'start'});
+    }
+    document.querySelectorAll('a[href="#author-bio"]').forEach(function(a){ a.addEventListener('click', openBio); });
+  })();
+  </script>
 </body>
 </html>
