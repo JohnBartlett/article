@@ -2879,3 +2879,4 @@ Texts: could not read chat.db this session (Full Disk Access denied to this term
 | 1042 | Dec 28 9:06 PM – Dec 29 11:21 AM (`1a2bf8c6f2b04092`, `1a2bf8c24cd73114`, `1a2bf9293acfce97`, `1a2c29bc431313d7`) | Reader forms (prod) | Ethan Cotton: Yes vote + "Fantastic work!" (anonymous). Nourishment Projects: two comments praising Soma Roy's work (named readers). | ⏳ reader-comments.html (editors branch) |
 
 Texts (Judy, Sig, Judy+Emma group) since cutoff: none.
+| 1043 | Dec 29, 11:41 AM (`1a2c2adee591649b`, SENT) | John → Judy, Sig | "McGregor, Iowa story is live in the Dec 27 edition": link, last after Jean with a homepage card, Theresa listed as Contributing Writer until Lauren's bio arrives, no reader email yet; asks Judy whether Joe should send a note before Thursday. | ⏳ Judy on Joe note; Theresa's bio |
