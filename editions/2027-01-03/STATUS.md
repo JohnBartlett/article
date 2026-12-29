@@ -31,12 +31,12 @@ Not stubbed (Pending Clarification): Judy's #5 Tim Long and Chicago Style, "by J
 - **Best Books of 2026** (Judy, Roberta Rubin interview): Annie. Not received.
 - **Fabrizio E. Paco feature**: Fabrizio to John. Not received.
 - **Drake Boehm feature**: Drake to John; subject still being chosen.
-- **Theresa DeMaria's bio**: needed for about.html if the McGregor story runs; byline anchor `#theresa-demaria` does not exist.
+- **Theresa DeMaria's bio**: McGregor moved to Dec 27; tracked there.
 
 ## Blockers
 
 - **State of the Magazine**: the year-in-review promised it for Jan 3; not in Judy's draft. Ask Judy.
-- **McGregor, Iowa story** (Theresa DeMaria via Lauren DeMaria, #1025): built and unlinked; Judy to decide Jan 3 (Lauren would refocus on the ice rink) or sooner.
+- ~~McGregor, Iowa story~~: moved to the Dec 27 edition (Judy, #1030; John, Dec 29).
 - **Tim Long and Chicago Style**: author unclear ("by Judy (?)"); Emma coordinating.
 - **Writer-applicant submission**: which applicant not named.
 - **Astrochart January**: email Victoria Martin (`viccimartin@gmail.com`); current data ends Jan 3.
@@ -50,13 +50,11 @@ Not stubbed (Pending Clarification): Judy's #5 Tim Long and Chicago Style, "by J
 | letter-from-paris | Letter from Paris | Russell Kelley | Placeholder | — | Ana's layout in hand (`1a29f224e58fad5b`, #944): text with markers, 6 photos + cover; to build |
 | fabrizio-paco-feature | Fabrizio E. Paco Feature | Fabrizio E. Paco | Placeholder | — | Awaiting Fabrizio |
 | drake-boehm-feature | Drake Boehm Feature | Drake Boehm | Placeholder | — | Awaiting Drake |
-| mcgregor-iowa-new-years-eve | Ring in the New Year on the Mississippi in McGregor, Iowa | Theresa DeMaria | Built (unlinked) | 8 + hero | From docx; photos chosen by CCM from Lauren's 4 Dropbox folders (19 stills), caption = her requested credit "Columbia Hospitality". Author's proof: `review/2027-01-03/mcgregor-iowa-new-years-eve/` |
 | datebook | DateBook | Annie Delfosse | Copied | — | From Dec 27; 8 past December entries removed, 3 running through Jan 3 kept under "Through January 3" |
 | daily-star-december | Astrochart | Victoria Martin | Copied | — | Only Jan 3 left; January needed |
 
 ## Sources
 
-- mcgregor-iowa-new-years-eve: 1a2bd50ea96315d8
 
 ## Notes
 

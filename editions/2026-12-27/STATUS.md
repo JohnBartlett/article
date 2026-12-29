@@ -29,6 +29,7 @@ Nav chain order (banner → hero → last), matched to Judy's Dec 27 Blast order
 | 4 | this-day-in-history | This Date in History | Scott Holleran | Judy to John |
 | 5 | nourishment-projects | Humility and Magnanimity: 2027 New Year's Resolutions | Judy Carmack Bross | Judy (fwd) |
 | 6 | ethan-cotton-landscapes | Beyond the Postcard: Landscape Photography with Depth and Emotion | Ethan Cotton | Ethan to John |
+| mcgregor-iowa-new-years-eve | Ring in the New Year on the Mississippi in McGregor, Iowa | Theresa DeMaria | ✓ Built Dec 28 (Jan 3 folder), moved Dec 29 | hero + 8 figures | Lauren DeMaria's docx (#1025); photos chosen by CCM from her 4 Dropbox folders, credit Columbia Hospitality. Added after publishing, last in nav after Jean (John, Dec 29) |
 | 7 | lejeune-home-alone | Home Alone – A Comfortable Chicago Christmas Classic | Jackson LeJeune | Judy to John |
 | 8 | jean-colonomos-poems | Ringing out 2026, with wisdom from our poet Jean Colonomos | Jean Colonomos | Judy to John |
 
@@ -41,6 +42,8 @@ Nav chain order (banner → hero → last), matched to Judy's Dec 27 Blast order
 - ~~Ethan Cotton's bio~~ — Judy's new bio placed in about.html Dec 26 (#969); "Clybourne" is her spelling (street is Clybourn), flagged.
 
 ## Blockers
+
+- **Theresa DeMaria's bio** (McGregor, added Dec 29): no about.html card; byline anchor `#theresa-demaria` missing. Asked Judy Dec 28 (#1025).
 
 - ~~Scott's Yerkes date line~~ — changed to "Died on December 29th, 1905 in London" from his own text (John, Dec 26); reported to Judy in the Dec 26 status email (#981).
 - ~~Typo list (#957)~~ — option B applied Dec 26 (22 fixes); Jean item 8 period added (#983).
@@ -73,11 +76,12 @@ Nav chain order (banner → hero → last), matched to Judy's Dec 27 Blast order
 - ethan-cotton-landscapes: 1a28532b98cc4213
 - jean-colonomos-poems: 1a294c8285b32a10
 - lejeune-home-alone: 1a2a7c856cb872a7
+- mcgregor-iowa-new-years-eve: 1a2bd50ea96315d8
 - year-in-review-2026: John's own draft, john-article-ideas/11-year-in-review-2026-draft.md (no email source)
 
 ## Notes
 
-- Nav chain order (banner → hero → last): year-in-review-2026 → francesco-new-years-eve-tangier → sig-margaret-honda → susan-aurinko-florida → this-day-in-history → nourishment-projects → ethan-cotton-landscapes → lejeune-home-alone → jean-colonomos-poems (Blast order, Dec 26; Best Books moved to Jan 3).
+- Nav chain order (banner → hero → last): year-in-review-2026 → francesco-new-years-eve-tangier → sig-margaret-honda → susan-aurinko-florida → this-day-in-history → nourishment-projects → ethan-cotton-landscapes → lejeune-home-alone → jean-colonomos-poems → mcgregor-iowa-new-years-eve (Blast order, Dec 26; Best Books moved to Jan 3; McGregor added after publishing, Dec 29, no reader email per Judy #1030).
 - Held: Russell Kelley's Letter from Paris (Jan 3; Ana's layout #944), Fabrizio Paco (can wait). Kipper Lance dropped.
 - Homepage: Dec 20 moved into Past Editions (Nov 15 dropped, five kept); Dec 20 landing page built.
 
