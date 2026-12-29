@@ -2880,3 +2880,6 @@ Texts: could not read chat.db this session (Full Disk Access denied to this term
 
 Texts (Judy, Sig, Judy+Emma group) since cutoff: none.
 | 1043 | Dec 29, 11:41 AM (`1a2c2adee591649b`, SENT) | John → Judy, Sig | "McGregor, Iowa story is live in the Dec 27 edition": link, last after Jean with a homepage card, Theresa listed as Contributing Writer until Lauren's bio arrives, no reader email yet; asks Judy whether Joe should send a note before Thursday. | ⏳ Judy on Joe note; Theresa's bio |
+| 1044 | Dec 29, 12:28 PM (`1a2c2d875cdcc2cf`) | Judy → John (re #1043) | No reader email for McGregor ("might be confusing"); do one for a major story. Glad it's added; Lauren's side can forward it. | ✅ no Joe note |
+| 1045 | Dec 29, 12:33 PM (text, chat72) | Judy → John | "The Iowa article looks so good… I will look forward to more stories from there." | ✅ |
+| 1046 | Dec 29 (John) | Group text Judy + Sig | John approved a group text (new group, Judy and Sig only). Messages scripting can't create groups; computer use blocked (Claude desktop app lacks Accessibility/Screen Recording). Prefilled compose window opened via sms:// for John to send. | ⏳ not yet sent (chat.db shows nothing) |
