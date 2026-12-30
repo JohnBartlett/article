@@ -2883,3 +2883,20 @@ Texts (Judy, Sig, Judy+Emma group) since cutoff: none.
 | 1044 | Dec 29, 12:28 PM (`1a2c2d875cdcc2cf`) | Judy → John (re #1043) | No reader email for McGregor ("might be confusing"); do one for a major story. Glad it's added; Lauren's side can forward it. | ✅ no Joe note |
 | 1045 | Dec 29, 12:33 PM (text, chat72) | Judy → John | "The Iowa article looks so good… I will look forward to more stories from there." | ✅ |
 | 1046 | Dec 29 (John) | Group text Judy + Sig | John approved a group text (new group, Judy and Sig only). Messages scripting can't create groups; computer use blocked (Claude desktop app lacks Accessibility/Screen Recording). Prefilled compose window opened via sms:// for John to send. | ⏳ not yet sent (chat.db shows nothing) |
+
+### Check — 2026-12-29 21:05 ET (John: "status"; branch dev2; cutoff epoch 1798562067 / this check's start epoch 1798596300). Also catches Dec 28 evening mail the 11:48 check missed.
+| # | When (ET) | From → To | Summary | Status |
+|---|---|---|---|---|
+| 1047 | Dec 28, 7:25 PM (`1a2bf30a11dd0d39`) | Judy → Annie, John | Only one Milwaukee photo came through for her; asks David to resend. | ✅ John has all 10 (built #1036) |
+| 1048 | Dec 28, 7:29 PM (`1a2bf33da8dae757`) | Judy → John (fwd Alliance Française mailing) | Example of an Alliance update; could write to its director and program director; "could gain readers, great idea". | ⏳ FYI, no action asked |
+| 1049 | Dec 28, 7:32 PM (`1a2bf368613e5437`) | Judy → Lauren DeMaria, cc John, Annie | McGregor goes in this week's publication; plan the getaway piece later. | ✅ (#1037) |
+| 1050 | Dec 28, 7:39 PM (`1a2bf3cac43ea26f`) | Judy → Drake, cc John | Drake confirmed (Dec 26) a Jan 3 story; Judy wants a photo + teaser by Dec 29, story/captions/photos to John and Judy by Thursday Dec 31. | ⏳ Drake |
+| 1051 | Dec 28, 8:32 PM (`1a2bf6d05eded512`) | David Pierce → Judy, cc John, Annie | Monet addition for the end of the RiverWalk/Art Museum paragraph (after the grain-elevator sentence); updated bio with Urban Odyssey and guide links. Wants to write more on Milwaukee. | ⏳ apply to `milwaukee-road-trip` (text + About tab) |
+| 1052 | Dec 29, 12:54 PM (`1a2c2f0cc581fae0`) | Fabrizio → Judy, cc John | Apologizes; El Condor too thin for full length; proposes Out of the Closet (AIDS Healthcare Foundation history) instead. | ⏳ Judy to choose; article due Thursday |
+| 1053 | Dec 29, 1:15 PM (`1a2c30425780e30f`) | Lauren DeMaria → Judy, cc John | Theresa DeMaria bio ("Travel Writer & Editor"). | ⏳ add to Theresa's about.html card (live: dev + master) |
+| 1054 | Dec 29, 2:55 PM (`1a2c35f3989e99fc`) | Ana → Judy, cc John | Supports Judy's Editor's Note layout for Kelley (#1033). | ⏳ see #1055 |
+| 1055 | Dec 29, 3:48 PM (`1a2c38f96b84f380`, SENT) | John → Ana, cc Judy | "I'll make the changes you describe as soon as I get to my desktop." | ⏳ rebuild Letter from Paris with Judy's Editor's Note top + registration note at bottom (replaces the #1036 About-tab approach) |
+| 1056 | Dec 29, 3:58 PM (`1a2c39979f16e89c`) | Judy → Emma, John | Tim Long moves later in January; Emma's Jan 3 slot becomes a Winnetka Community House article. Updated schedule to follow. | ⏳ stub when the schedule arrives |
+| 1057 | Dec 29, 4:00 PM (`1a2c39adaa9f0795`) | Ana → John, Judy | About the Town in January (Philip Vidal), layout with COVER January.jpg; ~28 MB of photos. | ⏳ build `about-the-town-january` |
+| 1058 | Dec 29, 4:12–4:21 PM | Reader forms (prod) | 2 Yes votes: Tangier, Francesco Bianchini's 100th. | ✅ dashboard |
+Texts (Judy, Sig) since 12:33 PM: none.
