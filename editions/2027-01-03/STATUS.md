@@ -47,7 +47,7 @@ Not stubbed (Pending Clarification): Judy's #5 Tim Long and Chicago Style, "by J
 |------|-------|--------|------|--------|-------|
 | about-the-town-january | About the Town in January | Philip Vidal | Placeholder | — | Awaiting Ana |
 | roberta-rubin-best-books | Best Books of 2026 | Judy Carmack Bross | Placeholder | — | Awaiting Annie; moved from Dec 27 (#982) |
-| letter-from-paris | Letter from Paris | Russell Kelley | Placeholder | — | Ana's layout in hand (`1a29f224e58fad5b`, #944): text with markers, 6 photos + cover; to build |
+| letter-from-paris | Letter from Paris | Russell Kelley | Built | 7 | Rebuilt Dec 29 to Judy's layout (#1033; Ana agreed, #1054): Editor's Note + Photo 1 at top, registration note at bottom; bio tab is bio only. Proof: review/2027-01-03/letter-from-paris/ |
 | fabrizio-paco-feature | Fabrizio E. Paco Feature | Fabrizio E. Paco | Placeholder | — | Awaiting Fabrizio |
 | drake-boehm-feature | Drake Boehm Feature | Drake Boehm | Placeholder | — | Awaiting Drake |
 | datebook | DateBook | Annie Delfosse | Copied | — | From Dec 27; 8 past December entries removed, 3 running through Jan 3 kept under "Through January 3" |
