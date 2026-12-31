@@ -2922,3 +2922,13 @@ Texts (Judy, Sig) since 12:33 PM: none.
 | 1072 | Dec 30, 11:10 PM (`1a2ca4ad6416199a`) | Jill Lowe → John | Embroidery photos "in correct order": 26 attachments + iCloud full-res Images.zip (97 MB, link expires Jan 30). | ⏳ Jan 10; take full-res from zip |
 | 1073 | Dec 30–31 | Reader forms (prod) | 5 Yes votes (Forty-Seven Sundays 3, Tangier 1, Ottawa 1). Comments: Ottawa ("quite impressive... educative"), YIR (a former colleague of Megan McKinney sends New Year wishes), YIR (long praise, signed MMMHayes). | ⏳ editors/comments |
 Texts: Sig (Dec 29 9:19–9:32 PM): visiting the Norton again for the Jan 10 Gertrude Abercrombie piece (about 80 paintings); can interview PR manager Scott Simmons, who would email the live article to his contacts. Judy (Dec 30): call set for 4:30 Chicago time, missed; Dec 31 7:46 AM "we can talk whenever you want." ⏳ call Judy.
+
+### Check — 2026-12-31 15:41 ET (John: "check"; branch dev2; cutoff epoch 1798727051 / this check's start epoch 1798749675)
+
+No new contributor or editor email since 8:44 AM.
+
+| # | Received (ET) | From | Summary | Status |
+|---|---|---|---|---|
+| 1074 | Dec 31, 11:07 AM–12:52 PM (`1a2ccdaeb836cba5`, `1a2ccde926569f47`, `1a2cd3b0fa31cc8b`) | Reader forms (prod) | 3 Yes votes: Newberry grasshoppers 1, McGregor 2. No comments. | ✅ tally only |
+
+Texts: Judy (Dec 31, 9:59 AM–12:31 PM), on John's draft CCM editorial policy: "truly comprehensive." Her points: (1) what counts as a factual claim (John: dates, sums raised, "voted best"); (2) say outright that we don't accept AI-generated pieces (John: yes, though AI as a subject is fine); (3) describe photos owned by others; (4) no need to mention deadlines (John: keep that CCM chooses the publication date); (5) watch Getty images, since CCM was once sued over one (not for the policy itself). Section 8 on contributors and attribution was revised to require IP clearance and credit; Judy: "This is great." John plans to fold in her suggestions, share it with the Instagram poet, then post it on the website if she agrees. ⏳ revise policy; ⏳ add a website page once Judy approves.
