@@ -2900,3 +2900,25 @@ Texts (Judy, Sig, Judy+Emma group) since cutoff: none.
 | 1057 | Dec 29, 4:00 PM (`1a2c39adaa9f0795`) | Ana → John, Judy | About the Town in January (Philip Vidal), layout with COVER January.jpg; ~28 MB of photos. | ⏳ build `about-the-town-january` |
 | 1058 | Dec 29, 4:12–4:21 PM | Reader forms (prod) | 2 Yes votes: Tangier, Francesco Bianchini's 100th. | ✅ dashboard |
 Texts (Judy, Sig) since 12:33 PM: none.
+
+### Check — 2026-12-31 08:44 ET (John: "check"; branch dev2; cutoff epoch 1798596300 / this check's start epoch 1798727051)
+- Sources: Tier 1 addresses, Tier 2 keywords, Drake/David Pierce/Lauren DeMaria/Sydney Armstrong by sender, reader forms; texts from chat.db (Judy, Sig).
+- Found: 16 Tier 1 messages, 8 reader forms, 0 unknown writers. All new (IDs grep-checked).
+| # | When (ET) | From → To | Summary | Status |
+|---|---|---|---|---|
+| 1059 | Dec 30, 5:52 AM (`1a2c694694812c9c`) | Judy → John, Annie | Roberta Rubin book article: cover photo `IMG_1367 2.jpeg`; Annie has the article and other photos. | ⏳ cover for `roberta-rubin-best-books`; text from Annie |
+| 1060 | Dec 30, 7:17 AM (`1a2c6e2850c90569`) | Judy → Emma, John | Cover photo of the Community House; story and photos to follow. | ⏳ new slug (Community House) |
+| 1061 | Dec 30, 12:26 PM (`1a2c7fd1c69aee4a`) | Judy → Emma, John | Community House story (`Winnetka Community House.docx`). Name is just "the Community House" (no Winnetka). Captions with event photos; use 2 or 3 renderings later in the article. Photo links are list-manage (Mailchimp) redirects (#70). | 🔁 superseded by #1066 final draft; Emma laying out |
+| 1062 | Dec 30, 12:28 PM (`1a2c7ff78710efbb`) | Judy → Fabrizio, cc John | Out of the Closet thrift shop for Jan 3; article + captioned photos to John by Friday. | ⏳ Fabrizio, due Fri Jan 1 |
+| 1063 | Dec 30, 12:32 PM (`1a2c802e66511cb0`) | Judy → Drake, cc John | Drake's piece is Filament Theater / FORTS! (Portage Park). Quotes his opening paragraphs + `FORTS!.png` cover. Final article + captioned photos to John by Thu or early Fri. | ⏳ Drake |
+| 1064 | Dec 30, 12:47 PM (`1a2c81055f857db7`) | Judy → all, cc Fabrizio, Drake | **FINAL Jan 3 lineup** (replaces earlier list): 1 About the Town (Philip Vidal/Ana), 2 Roberta Rubin books (Judy/Annie), 3 Filament Theater (Drake), 4 Out of the Closet (Fabrizio), 5 Community House (Judy/Emma), 6 Shedd Aquarium (Sydney Armstrong), 7 Milwaukee (David Pierce), 8 Letter from Paris (Russell Kelley). Tim Long postponed. Asks John to double-check the Milwaukee photos open. | ⏳ re-order nav, add Community House + Shedd slugs |
+| 1065 | Dec 30, 12:51 PM (`1a2c8147e0a10624`) | Judy → John | Shedd Aquarium cover photo (Sydney Armstrong). | ⏳ new slug (Shedd) |
+| 1066 | Dec 30, 1:22 PM (`1a2c83089d198bf4`) | Judy → John (fwd David Sweet) | The Sporting Life: School of Hard Knucks (docx) + 3 photos with captions. **Hold for Jan 10.** | ⏳ Jan 10 |
+| 1067 | Dec 30, 3:57 PM (`1a2c8bea48009deb`) | Judy → John (fwd) | Sydney Armstrong's Shedd article (`BY SYDNEY ARMSTRONG.docx`) + cover `20261224_122016.jpeg`. | ⏳ build Shedd |
+| 1068 | Dec 30, 3:58 PM (`1a2c8bf24d260ea2`) | Judy → John (fwd Sydney) | 2 Shedd photos (`20261224_122238 2.jpeg`, `20261224_124431.jpeg`), beluga whale. No captions yet. | ⏳ captions needed |
+| 1069 | Dec 30, 4:57 PM (`1a2c8f53eb3697b4`) | Judy → Emma, John | FINAL DRAFT Community House (`FINAL DRAFT Winnetka Community House.docx`). | ⏳ build from this draft (or Emma's layout) |
+| 1070 | Dec 30, 9:27 PM (`1a2c9eefe73e4f1e`) | Victoria → John, Judy | January Astro-Chart (`JAN 2027 CCM.docx`). Judy replied warmly 5:59 AM Dec 31 (`1a2cbc1b7c909b54`, FYI). | ⏳ build `daily-star-january` |
+| 1071 | Dec 30, 11:08 PM (`1a2ca4a21dab3c8f`) | Jill Lowe → Judy, cc John | Jan 10: "A Stitch in Time: the Embroiderers behind Bespoke Embellishment" (PDF). Judy accepted for Jan 10 Dec 31 6:04 AM (`1a2cbc6589fc2d83`). | ⏳ Jan 10 |
+| 1072 | Dec 30, 11:10 PM (`1a2ca4ad6416199a`) | Jill Lowe → John | Embroidery photos "in correct order": 26 attachments + iCloud full-res Images.zip (97 MB, link expires Jan 30). | ⏳ Jan 10; take full-res from zip |
+| 1073 | Dec 30–31 | Reader forms (prod) | 4 Yes votes (Forty-Seven Sundays ×3, Tangier, Ottawa ×1 = 5 total: YIR 3, Tangier 1, Ottawa 1). Comments: Ottawa ("quite impressive... educative"), YIR (a former colleague of Megan McKinney sends New Year wishes), YIR (long praise, signed MMMHayes). | ⏳ editors/comments |
+Texts: Sig (Dec 29 9:19–9:32 PM): visiting the Norton again for the Jan 10 Gertrude Abercrombie piece (about 80 paintings); can interview PR manager Scott Simmons, who would email the live article to his contacts. Judy (Dec 30): call set for 4:30 Chicago time, missed; Dec 31 7:46 AM "we can talk whenever you want." ⏳ call Judy.
