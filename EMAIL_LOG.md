@@ -2951,3 +2951,7 @@ Texts: Judy (Dec 31, 9:59 AM–12:31 PM), on John's draft CCM editorial policy: 
 
 Texts: New Year wishes exchanged with Judy (Dec 31 evening; she will hunt story ideas at a dinner party) and Sig (Dec 31). Sig group chat Jan 1: personal, plus two image attachments at 4:26 and 4:39 PM with no text (content not read). Nothing actionable.
 | 1086 | Jan 1, 9:21 PM (`1a2d4342d5237be1`, sent) | John → Judy, cc Sig | "January 3 edition: six of eight articles laid out": dev2 link; done list (6 built, Monet + bio, "Christmas just behind us", January Astrochart); still coming (Fabrizio text Sat, Emma's Community House); State of the Magazine will run Jan 3 (John writing); questions: Shedd captions, typo list, Filament cover size, Community House photos if Emma needs help. Answers #1082 and the Letter from Paris proof owed. | ⏳ Judy's answers; ⏳ John writes State of the Magazine; ⏳ add its slot to nav/homepage |
+
+### Check — 2027-01-01 21:56 ET (John: "check"; branch dev2; cutoff epoch 1798854837 / this check's start epoch 1798858582)
+
+Nothing new: no email from contributors, editors or reader forms since the 6:53 PM check (the only later message is John's own #1086), and no texts from Judy or Sig.
